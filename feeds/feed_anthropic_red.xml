@@ -13,7 +13,7 @@
       <link>https://www.anthropic.com/research/team/frontier-red-team</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:02:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:03:01 +0000</lastBuildDate>
     <item>
       <title>Finding and fixing an 18-year-old vulnerability in server firmware</title>
       <link>https://www.anthropic.com/research/server-firmware-vulnerability</link>
@@ -101,7 +101,7 @@
     <item>
       <title>Patterns and problems in emerging multiagent systems</title>
       <link>https://www.anthropic.com/research/multiagent-systems</link>
-      <description>Here, we identify a few examples of behavioral tendencies in current frontier models and show how they can produce unexpected systemic failures, in hopes of starting a conversation about mitigating these risks.</description>
+      <description>We identify a few examples of behavioral tendencies in current frontier models and show how they can produce unexpected systemic failures, in hopes of starting a conversation about mitigating these risks.</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/multiagent-systems</guid>
       <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
     </item>
