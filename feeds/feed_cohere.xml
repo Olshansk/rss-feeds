@@ -13,7 +13,15 @@
       <link>https://cohere.com/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:04:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:04:21 +0000</lastBuildDate>
+    <item>
+      <title>What is an agent harness and why does it matter?</title>
+      <link>https://cohere.com/blog/what-is-an-agent-harness</link>
+      <description>What is an agent harness and why does it matter?</description>
+      <guid isPermaLink="false">https://cohere.com/blog/what-is-an-agent-harness</guid>
+      <category>Blog</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>AI readiness assessment: Is your enterprise prepared?</title>
       <link>https://cohere.com/blog/ai-readiness-assessment</link>
@@ -33,7 +41,7 @@
     <item>
       <title>Video intelligence: Make every moment in your video library searchable</title>
       <link>https://cohere.com/blog/video-intelligence-preview</link>
-      <description>Introducing precise, timestamped video retrieval for enterprise search and AI agents.</description>
+      <description>Video intelligence: Make every moment in your video library searchable</description>
       <guid isPermaLink="false">https://cohere.com/blog/video-intelligence-preview</guid>
       <category>Blog</category>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
