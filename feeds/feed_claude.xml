@@ -8,7 +8,23 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 20:02:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:03:11 +0000</lastBuildDate>
+    <item>
+      <title>Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud</title>
+      <link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
+      <description>Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).</description>
+      <guid isPermaLink="false">https://claude.com/blog/claude-mythos-5-2-in-aws-govcloud</guid>
+      <category>Product updates</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Migrating our Messages API to Rust</title>
+      <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
+      <description>How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/migrating-api-to-rust</guid>
+      <category>Insights</category>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>MCP servers can now ship skills, run tasks, and more with Claude</title>
       <link>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</link>
