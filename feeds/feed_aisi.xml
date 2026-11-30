@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 18:03:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:02:38 +0000</lastBuildDate>
+    <item>
+      <title>Technical primer: how AI is being used to build AI</title>
+      <link>https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai</link>
+      <description>An introduction to AI R&amp;D automation and recursive self-improvement (RSI): what it is, how it could change the pace of AI progress, what actions developers could take, and what evidence would help governments and the public keep track.</description>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Attack policy selection can make monitor evaluations misleading</title>
       <link>https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading</link>
@@ -701,13 +708,6 @@
       <description>The UK AI Safety Institute and France’s Inria (The National Institute for Research in Digital Science and Technology) are partnering to advance AI safety research.</description>
       <guid isPermaLink="false">https://www.aisi.gov.uk/blog/announcing-the-uk-and-france-ai-research-institutes-collaboration</guid>
       <pubDate>Thu, 29 Feb 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Our approach to evaluations</title>
-      <link>https://www.aisi.gov.uk/blog/our-approach-to-evaluations</link>
-      <description>This post offers an overview of why we are doing this work, what we are testing for, how we select models, our recent demonstrations and some plans for our future work.</description>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/our-approach-to-evaluations</guid>
-      <pubDate>Fri, 09 Feb 2024 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

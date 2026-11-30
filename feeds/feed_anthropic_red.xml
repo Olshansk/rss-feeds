@@ -13,7 +13,14 @@
       <link>https://www.anthropic.com/research/team/frontier-red-team</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 16 Nov 2026 15:02:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:02:40 +0000</lastBuildDate>
+    <item>
+      <title>Finding and fixing an 18-year-old vulnerability in server firmware</title>
+      <link>https://www.anthropic.com/research/server-firmware-vulnerability</link>
+      <description>Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/server-firmware-vulnerability</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Updating our coordinated vulnerability disclosure policy timelines</title>
       <link>https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</link>
