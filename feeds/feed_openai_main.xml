@@ -8,7 +8,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 25 Nov 2026 00:08:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:03:27 +0000</lastBuildDate>
+    <item>
+      <title>Netomi unlocks the agentic web for the enterprise</title>
+      <link>https://openai.com/business/customer-stories/netomi-2026</link>
+      <description>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/netomi-2026</guid>
+      <category>Startup</category>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Smart Biz iT builds a cyber coach for small businesses with dots</title>
+      <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
+      <description>Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/smart-biz-it-dots</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
       <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
