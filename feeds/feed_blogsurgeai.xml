@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 18:03:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:03:50 +0000</lastBuildDate>
     <item>
       <title>Glimmers of RSI: Coding Agents Are on an Exponential Curve</title>
       <link>https://www.surgehq.ai/blog/glimmers-of-rsi</link>
@@ -456,6 +456,13 @@
       <description>Data-centric AI requires radically rethinking the data that goes into your models. Surge AI provides data labelers with the skills you need to get context-sensitive labels.</description>
       <guid isPermaLink="false">https://www.surgehq.ai/blog/why-context-aware-datasets-are-crucial-for-data-centric-ai</guid>
       <pubDate>Fri, 19 Nov 2021 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Newtonometry: Could AI Have Discovered Gravity Too?</title>
+      <link>https://www.surgehq.ai/blog/newtonometry</link>
+      <description>Newtonometry, Surge AI's new applied science benchmark testing whether AI agents can do the work of real scientists.</description>
+      <guid isPermaLink="false">https://www.surgehq.ai/blog/newtonometry</guid>
+      <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Better Judgment, Not Just Better Tool Use: What Nemotron Learned From RL</title>
