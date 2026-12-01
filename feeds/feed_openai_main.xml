@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:03:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:04:37 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI and AWS expand partnership at re:Invent</title>
+      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+      <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
+      <guid isPermaLink="false">https://openai.com/index/openai-aws-reinvent-2026</guid>
+      <category>Company</category>
+      <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>Netomi unlocks the agentic web for the enterprise</title>
       <link>https://openai.com/business/customer-stories/netomi-2026</link>
