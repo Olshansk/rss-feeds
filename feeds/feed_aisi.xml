@@ -8,12 +8,26 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:02:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:03:42 +0000</lastBuildDate>
+    <item>
+      <title>GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date</title>
+      <link>https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date</link>
+      <description>We share results from our hardest cyber range test yet, their implications and what they mean for measuring AI cyber capabilities</description>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Technical primer: how AI is being used to build AI</title>
       <link>https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai</link>
       <description>An introduction to AI R&amp;D automation and recursive self-improvement (RSI): what it is, how it could change the pace of AI progress, what actions developers could take, and what evidence would help governments and the public keep track.</description>
       <guid isPermaLink="false">https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Letter to Prime Minister Andy Burnham from AI Security Institute: 29 November 2026</title>
+      <link>https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</link>
+      <description>Letter to Prime Minister Andy Burnham from AI Security Institute: 29 November 2026</description>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -694,20 +708,6 @@
       <description>We open-sourced our framework for large language model evaluation, which provides facilities for prompt engineering, tool usage, multi-turn dialogue, and model-graded evaluations.</description>
       <guid isPermaLink="false">https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect</guid>
       <pubDate>Sun, 21 Apr 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Announcing the UK and US AISI partnership</title>
-      <link>https://www.aisi.gov.uk/blog/announcing-the-uk-and-us-aisi-partnership</link>
-      <description>The UK and US AI Safety Institutes signed a landmark agreement to jointly test advanced AI models, share research insights, share model access and enable expert talent transfers.</description>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/announcing-the-uk-and-us-aisi-partnership</guid>
-      <pubDate>Tue, 02 Apr 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Announcing the UK and France AI Research Institutes’ collaboration</title>
-      <link>https://www.aisi.gov.uk/blog/announcing-the-uk-and-france-ai-research-institutes-collaboration</link>
-      <description>The UK AI Safety Institute and France’s Inria (The National Institute for Research in Digital Science and Technology) are partnering to advance AI safety research.</description>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/announcing-the-uk-and-france-ai-research-institutes-collaboration</guid>
-      <pubDate>Thu, 29 Feb 2024 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
