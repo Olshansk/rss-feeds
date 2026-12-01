@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:03:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:04:49 +0000</lastBuildDate>
+    <item>
+      <title>Voxtral Transcribe 3: Under the hood.</title>
+      <link>https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive</link>
+      <description>Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.</description>
+      <guid isPermaLink="false">https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/</guid>
+      <category>News</category>
+      <pubDate>Tue, 01 Dec 2026 12:00:23 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing Mistral Multimodal Embed</title>
       <link>https://mistral.ai/news/mistral-multimodal-embed</link>
