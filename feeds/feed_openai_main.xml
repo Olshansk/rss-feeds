@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:04:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:04:57 +0000</lastBuildDate>
     <item>
       <title>Bringing dots to more people in ChatGPT</title>
       <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
@@ -379,7 +379,7 @@
       <link>https://openai.com/index/our-first-phase-of-embedded-assessments</link>
       <description>OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.</description>
       <guid isPermaLink="false">https://openai.com/index/our-first-phase-of-embedded-assessments</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
@@ -596,7 +596,7 @@
       <link>https://openai.com/index/control-room</link>
       <description>Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.</description>
       <guid isPermaLink="false">https://openai.com/index/control-room</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 09 Nov 2026 13:00:00 +0000</pubDate>
     </item>
     <item>
@@ -7905,7 +7905,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent</link>
       <description>OpenAI banned likely China-origin accounts using AI to generate English social posts and Spanish-language articles.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
