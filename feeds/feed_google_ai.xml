@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:04:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:04:34 +0000</lastBuildDate>
+    <item>
+      <title>How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button</title>
+      <link>https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_77ppvq77ppv.2e16d0ba.fill-800x400.jpg" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image assets and translation files. Developers can implement the feature seamlessly on Android using Jetpack Compose or on the Web via open-source wrappers.</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</guid>
+      <category>Pay</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance</title>
       <link>https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</link>
@@ -72,14 +80,6 @@
       <guid isPermaLink="false">https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/</guid>
       <category>AI</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Build full-stack Android apps with Gemini in Google AI Studio</title>
-      <link>https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_41reuz41reu.2e16d0ba.fill-800x400.jpg" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Google AI Studio now lets developers build, test, and ship full-stack Kotlin Android apps from a single prompt—complete with Cloud Firestore, Firebase Authentication, Firebase AI Logic, a faster HD emulator with audio, visual screenshot debugging, and direct publishing to your personal Google Play library.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/</guid>
-      <category>Web</category>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Accelerating development for massive Git repositories</title>
