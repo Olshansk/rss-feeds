@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:04:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:04:06 +0000</lastBuildDate>
+    <item>
+      <title>Technical primer: The monitorability of frontier AI systems</title>
+      <link>https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems</link>
+      <description>An introduction to AI monitorability: how we oversee what AI systems are doing, the challenges, and how best practice can help.</description>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How AI systems are becoming harder to monitor</title>
+      <link>https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor</link>
+      <description>Our pre-deployment testing indicates that several of the properties that make AI systems monitorable are weakening. We set out what we’ve found, what others are reporting, and what it means for oversight.</description>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date</title>
       <link>https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date</link>
@@ -694,20 +708,6 @@
       <description>We tested leading AI models for cyber, chemical, biological, and agent capabilities and safeguards effectiveness. Our first technical blog post shares a snapshot of our methods and results.</description>
       <guid isPermaLink="false">https://www.aisi.gov.uk/blog/advanced-ai-evaluations-may-update</guid>
       <pubDate>Mon, 20 May 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>International Scientific Report on the Safety of Advanced AI: Interim Report</title>
-      <link>https://www.aisi.gov.uk/blog/international-scientific-report-on-the-safety-of-advanced-ai-interim-report</link>
-      <description>This is an up-to-date, evidence-based report on the science of advanced AI safety. It highlights findings about AI progress, risks, and areas of disagreement in the field. The report is chaired by Yoshua Bengio and coordinated by AISI.</description>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/international-scientific-report-on-the-safety-of-advanced-ai-interim-report</guid>
-      <pubDate>Fri, 17 May 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Open sourcing our testing framework Inspect</title>
-      <link>https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect</link>
-      <description>We open-sourced our framework for large language model evaluation, which provides facilities for prompt engineering, tool usage, multi-turn dialogue, and model-graded evaluations.</description>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect</guid>
-      <pubDate>Sun, 21 Apr 2024 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
