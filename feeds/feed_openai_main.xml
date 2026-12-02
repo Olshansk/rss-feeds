@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:04:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:04:01 +0000</lastBuildDate>
+    <item>
+      <title>The demand for frontier intelligence</title>
+      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+      <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</description>
+      <guid isPermaLink="false">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
+      <category>Research</category>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Bringing dots to more people in ChatGPT</title>
       <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
@@ -276,7 +284,7 @@
       <link>https://openai.com/index/managing-frontier-ai-risk</link>
       <description>OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.</description>
       <guid isPermaLink="false">https://openai.com/index/managing-frontier-ai-risk</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
@@ -340,7 +348,7 @@
       <link>https://openai.com/index/strengthening-online-child-safety</link>
       <description>New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.</description>
       <guid isPermaLink="false">https://openai.com/index/strengthening-online-child-safety</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 16 Nov 2026 17:00:00 +0000</pubDate>
     </item>
     <item>
@@ -837,7 +845,7 @@
       <link>https://openai.com/index/community-safety-report-and-new-protections-for-teens</link>
       <description>OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.</description>
       <guid isPermaLink="false">https://openai.com/index/community-safety-report-and-new-protections-for-teens</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Fri, 30 Oct 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
@@ -853,7 +861,7 @@
       <link>https://openai.com/index/updated-model-spec</link>
       <description>OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.</description>
       <guid isPermaLink="false">https://openai.com/index/updated-model-spec</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 29 Oct 2026 17:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1055,7 +1063,7 @@
       <link>https://openai.com/index/broad-access-through-consistent-standards</link>
       <description>How OpenAI works with distribution partners to uphold consistent safeguards, support responsible access, and clarify expectations in our Usage Policies.</description>
       <guid isPermaLink="false">https://openai.com/index/broad-access-through-consistent-standards</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 21 Oct 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1386,7 +1394,7 @@
       <link>https://openai.com/index/eu-text-provenance</link>
       <description>How OpenAI is approaching text watermarking under EU rules. Learn where watermarks apply, how detection works, and why access starts with researchers.</description>
       <guid isPermaLink="false">https://openai.com/index/eu-text-provenance</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 05 Oct 2026 15:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1650,7 +1658,7 @@
       <link>https://openai.com/index/priorities-principles-third-party-assessments</link>
       <description>OpenAI outlines priorities and principles for rigorous, secure, and independent third-party AI safety assessments of frontier models and safeguards.</description>
       <guid isPermaLink="false">https://openai.com/index/priorities-principles-third-party-assessments</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1947,7 +1955,7 @@
       <link>https://openai.com/index/teen-development-research-grants</link>
       <description>Apply now for OpenAI’s $5 million grant program supporting independent research on how generative AI affects teen development, well-being, and safety.</description>
       <guid isPermaLink="false">https://openai.com/index/teen-development-research-grants</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1970,7 +1978,7 @@
       <link>https://openai.com/index/an-alien-mind</link>
       <description>Jakub Pachocki reflects on increasingly capable AI and the challenge of keeping it aligned. He calls for stronger safeguards and international coordination.</description>
       <guid isPermaLink="false">https://openai.com/index/an-alien-mind</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sun, 06 Sep 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2036,7 +2044,7 @@
       <link>https://openai.com/index/safety-overview-gpt-6-astra</link>
       <description>GPT-6 Astra is our most capable broadly deployed model and our first to reach the Critical level of cybersecurity capability under our Preparedness Framework.</description>
       <guid isPermaLink="false">https://openai.com/index/safety-overview-gpt-6-astra</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2059,7 +2067,7 @@
       <link>https://openai.com/index/path-to-astra</link>
       <description>Astra is the first OpenAI model to meet the Critical cybersecurity capability threshold under the Preparedness Framework, with stronger safeguards for release.</description>
       <guid isPermaLink="false">https://openai.com/index/path-to-astra</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 01 Sep 2026 13:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2201,7 +2209,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia</link>
       <description>OpenAI banned Russia-origin accounts using AI to promote a fake Israel-based think tank and a “sovereignty” index praising Russia and criticizing the West.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2588,7 +2596,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation</link>
       <description>OpenAI disrupted a Cambodia-based scam operation using ChatGPT to support investment, romance, gambling, and impersonation schemes.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2722,7 +2730,7 @@
       <link>https://openai.com/index/safety-alignment-long-horizon-models</link>
       <description>OpenAI shares lessons from deploying long-running AI models, highlighting new safety risks, observed failures, and improved safeguards through iterative deployment.</description>
       <guid isPermaLink="false">https://openai.com/index/safety-alignment-long-horizon-models</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 20 Jul 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2747,7 +2755,7 @@
       <link>https://openai.com/index/why-teens-deserve-access-safe-ai</link>
       <description>Learn how OpenAI is making ChatGPT safer for teens with age-appropriate protections, learning tools, parental controls, and expert partnerships.</description>
       <guid isPermaLink="false">https://openai.com/index/why-teens-deserve-access-safe-ai</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 16 Jul 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2778,7 +2786,7 @@
       <link>https://openai.com/index/unlocking-self-improvement-gpt-red</link>
       <description>Explore GPT-Red, OpenAI’s automated red teaming system that uses self-play to improve AI safety, alignment, and prompt injection robustness.</description>
       <guid isPermaLink="false">https://openai.com/index/unlocking-self-improvement-gpt-red</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 15 Jul 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3335,7 +3343,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs</link>
       <description>OpenAI banned likely PRC-origin accounts using AI to create comments and cartoons about US tech policy, tariffs, and trade restrictions.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3373,7 +3381,7 @@
       <link>https://openai.com/index/trustworthy-third-party-evaluations-foundations</link>
       <description>OpenAI shares guidance on third-party AI evaluations, covering how to assess model capabilities, safeguards, and validity for frontier systems.</description>
       <guid isPermaLink="false">https://openai.com/index/trustworthy-third-party-evaluations-foundations</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3388,7 +3396,7 @@
       <link>https://openai.com/index/openai-frontier-governance-framework</link>
       <description>Explore OpenAI’s Frontier Governance Framework and how our AI safety, security, and risk practices align with emerging EU and California regulations.</description>
       <guid isPermaLink="false">https://openai.com/index/openai-frontier-governance-framework</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3682,7 +3690,7 @@
       <link>https://openai.com/index/introducing-trusted-contact-in-chatgpt</link>
       <description>Introducing Trusted Contact in ChatGPT, an optional safety feature that notifies someone you trust if serious self-harm concerns are detected.</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-trusted-contact-in-chatgpt</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4214,7 +4222,7 @@
       <link>https://openai.com/index/introducing-child-safety-blueprint</link>
       <description>Discover OpenAI’s Child Safety Blueprint—a roadmap for building AI responsibly with safeguards, age-appropriate design, and collaboration to protect and empower young people online.</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-child-safety-blueprint</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 08 Apr 2026 05:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4222,7 +4230,7 @@
       <link>https://openai.com/index/introducing-openai-safety-fellowship</link>
       <description>A pilot program to support independent safety and alignment research and develop the next generation of talent</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-openai-safety-fellowship</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 06 Apr 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4285,7 +4293,7 @@
       <link>https://openai.com/index/safety-bug-bounty</link>
       <description>OpenAI launches a Safety Bug Bounty program to identify AI abuse and safety risks, including agentic vulnerabilities, prompt injection, and data exfiltration.</description>
       <guid isPermaLink="false">https://openai.com/index/safety-bug-bounty</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4326,7 +4334,7 @@
       <link>https://openai.com/index/creating-with-sora-safely</link>
       <description>To address the novel safety challenges posed by a state-of-the-art video model as well as a new social creation platform, we’ve built Sora 2 and the Sora app with safety at the foundation. Our approach is anchored in concrete protections.</description>
       <guid isPermaLink="false">https://openai.com/index/creating-with-sora-safely</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 23 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4343,7 +4351,7 @@
       <link>https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment</link>
       <description>How OpenAI uses chain-of-thought monitoring to study misalignment in internal coding agents—analyzing real-world deployments to detect risks and strengthen AI safety safeguards.</description>
       <guid isPermaLink="false">https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 19 Mar 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4621,7 +4629,7 @@
       <link>https://openai.com/index/update-on-mental-health-related-work</link>
       <description>OpenAI shares updates on its mental health safety work, including parental controls, trusted contacts, improved distress detection, and recent litigation developments.</description>
       <guid isPermaLink="false">https://openai.com/index/update-on-mental-health-related-work</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Fri, 27 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4734,7 +4742,7 @@
       <link>https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt</link>
       <description>Introducing Lockdown Mode and Elevated Risk labels in ChatGPT to help organizations defend against prompt injection and AI-driven data exfiltration.</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Fri, 13 Feb 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4888,7 +4896,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook</link>
       <description>OpenAI banned likely China-origin accounts using AI to research US persons, locations, and social-engineering tactics.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -5118,7 +5126,7 @@
       <link>https://openai.com/index/our-approach-to-age-prediction</link>
       <description>ChatGPT is rolling out age prediction to estimate if accounts are under or over 18, applying safeguards for teens and refining accuracy over time.</description>
       <guid isPermaLink="false">https://openai.com/index/our-approach-to-age-prediction</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -5332,7 +5340,7 @@
       <link>https://openai.com/index/updating-model-spec-with-teen-protections</link>
       <description>OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should support teens with safe, age-appropriate guidance grounded in developmental science. The update strengthens guardrails, clarifies expected model behavior in higher-risk situations, and builds on our broader work to improve teen safety across ChatGPT.</description>
       <guid isPermaLink="false">https://openai.com/index/updating-model-spec-with-teen-protections</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 18 Dec 2025 11:00:00 +0000</pubDate>
     </item>
     <item>
@@ -5340,7 +5348,7 @@
       <link>https://openai.com/index/ai-literacy-resources-for-teens-and-parents</link>
       <description>OpenAI shares new AI literacy resources to help teens and parents use ChatGPT thoughtfully, safely, and with confidence. The guides include expert-vetted tips for responsible use, critical thinking, healthy boundaries, and supporting teens through emotional or sensitive topics.</description>
       <guid isPermaLink="false">https://openai.com/index/ai-literacy-resources-for-teens-and-parents</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 18 Dec 2025 11:00:00 +0000</pubDate>
     </item>
     <item>
@@ -5708,7 +5716,7 @@
       <link>https://openai.com/index/strengthening-safety-with-external-testing</link>
       <description>OpenAI works with independent experts to evaluate frontier AI systems. Third-party testing strengthens safety, validates safeguards, and increases transparency in how we assess model capabilities and risks.</description>
       <guid isPermaLink="false">https://openai.com/index/strengthening-safety-with-external-testing</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 19 Nov 2025 12:00:00 +0000</pubDate>
     </item>
     <item>
@@ -5960,7 +5968,7 @@
       <link>https://openai.com/index/gpt-oss-safeguard-technical-report</link>
       <description>gpt-oss-safeguard-120b and gpt-oss-safeguard-20b are two open-weight reasoning models post-trained from the gpt-oss models and trained to reason from a provided policy in order to label content under that policy. In this report, we describe gpt-oss-safeguard’s capabilities and provide our baseline safety evaluations on the gpt-oss-safeguard models, using the underlying gpt-oss models as a baseline. For more information about the development and architecture of the underlying gpt-oss models, see the original gpt-oss model model card⁠.</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-oss-safeguard-technical-report</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6006,7 +6014,7 @@
       <link>https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations</link>
       <description>OpenAI collaborated with 170+ mental health experts to improve ChatGPT’s ability to recognize distress, respond empathetically, and guide users toward real-world support—reducing unsafe responses by up to 80%. Learn how we’re making ChatGPT safer and more supportive in sensitive moments.</description>
       <guid isPermaLink="false">https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 27 Oct 2025 10:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6014,7 +6022,7 @@
       <link>https://openai.com/index/gpt-5-system-card-sensitive-conversations</link>
       <description>This system card details GPT-5’s improvements in handling sensitive conversations, including new benchmarks for emotional reliance, mental health, and jailbreak resistance.</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-system-card-sensitive-conversations</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 27 Oct 2025 10:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6216,7 +6224,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2025</link>
       <description>OpenAI banned accounts linked to a Russia-origin operation we dubbed “Stop News”, using AI to generate recidivist influence content targeting Africa and the UK.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2025</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6460,7 +6468,7 @@
       <link>https://openai.com/index/teen-safety-freedom-and-privacy</link>
       <description>Explore OpenAI’s approach to balancing teen safety, freedom, and privacy in AI use.</description>
       <guid isPermaLink="false">https://openai.com/index/teen-safety-freedom-and-privacy</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 16 Sep 2025 06:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6492,7 +6500,7 @@
       <link>https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex</link>
       <description>This addendum to the GPT-5 system card shares a new model: GPT-5-Codex, a version of GPT-5 further optimized for agentic coding in Codex. GPT-5-Codex adjusts its thinking effort more dynamically based on task complexity, responding quickly to simple conversational queries or small tasks, while independently working for longer on more complex tasks.</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Mon, 15 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6611,7 +6619,7 @@
       <link>https://openai.com/index/helping-people-when-they-need-it-most</link>
       <description>How we think about safety for users experiencing mental or emotional distress, the limits of today’s systems, and the work underway to refine them.</description>
       <guid isPermaLink="false">https://openai.com/index/helping-people-when-they-need-it-most</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 26 Aug 2025 04:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6734,7 +6742,7 @@
       <link>https://openai.com/index/gpt-5-safe-completions</link>
       <description>Discover how OpenAI's new safe-completions approach in GPT-5 improves both safety and helpfulness in AI responses—moving beyond hard refusals to nuanced, output-centric safety training for handling dual-use prompts.</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-safe-completions</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 07 Aug 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -6806,7 +6814,7 @@
       <link>https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms</link>
       <description>In this paper, we study the worst-case frontier risks of releasing gpt-oss. We introduce malicious fine-tuning (MFT), where we attempt to elicit maximum capabilities by fine-tuning gpt-oss to be as capable as possible in two domains: biology and cybersecurity.</description>
       <guid isPermaLink="false">https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 05 Aug 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -7080,7 +7088,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number</link>
       <description>OpenAI banned accounts that likely originated in Cambodia and used AI to support scam workflows targeting people in the UK.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -7088,7 +7096,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda</link>
       <description>OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to support vulnerability research, scripting, translation, and operational troubleshooting.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -7096,7 +7104,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus</link>
       <description>OpenAI banned accounts using AI for social engineering, surveillance-themed research, and influence activity targeting critics.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -7104,7 +7112,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam</link>
       <description>OpenAI banned China-origin accounts using AI to generate US political content and research people, movements, and online communities.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -7112,7 +7120,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025</link>
       <description>OpenAI banned accounts associated with the likely Iran-linked STORM-2035 operation using AI to create influence content about US, UK, Irish, and Venezuelan politics.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2025</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -7120,7 +7128,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review</link>
       <description>OpenAI banned accounts using AI to generate posts criticizing a Taiwanese social media influencer and related US topics.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -7897,7 +7905,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam</link>
       <description>OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate messages for fake-review job scams that asked victims to pay fees.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -7953,7 +7961,7 @@
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors</link>
       <description>OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -8361,7 +8369,7 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-tort-report</link>
       <description>OpenAI banned accounts using AI to draft abusive reports and complaints targeting Vietnamese public figures and platforms.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-tort-report</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -8369,7 +8377,7 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter</link>
       <description>OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing activity.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -8377,7 +8385,7 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024</link>
       <description>OpenAI banned Iran-origin STORM-2035 accounts using AI to generate US and UK election content and publish it across sites.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-storm-2035-2024</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -8385,7 +8393,7 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817</link>
       <description>OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social platforms, and translate tooling.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -8393,7 +8401,7 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024</link>
       <description>OpenAI banned Russia-origin “Stop News” accounts using AI to generate multilingual articles and posts targeting Ukraine and the West.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -8425,7 +8433,7 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment</link>
       <description>OpenAI banned accounts using AI to generate comments criticizing a Russian anti-corruption foundation and related figures.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -8433,7 +8441,7 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot</link>
       <description>OpenAI banned accounts that accessed its models through an Israel-based startup to generate conversations and send links to gambling sites on X.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -8441,7 +8449,7 @@ Introducing our new alignment strategy for o1 models, which are directly taught 
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-a2z</link>
       <description>OpenAI banned “A2Z” accounts using AI to generate multilingual influence content about elections, Ukraine, and politics across platforms.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-a2z</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -9086,7 +9094,7 @@ Stack Overflow and OpenAI today announced a new API partnership that will empowe
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno</link>
       <description>OpenAI banned accounts linked to a previously unreported Israel-origin operation we dubbed “Zero Zeno,” using AI to generate anti-Hamas, anti-Qatar, pro-Israel, anti-BJP, and pro-Histadrut content.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-zero-zeno</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -9094,7 +9102,7 @@ Stack Overflow and OpenAI today announced a new API partnership that will empowe
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage</link>
       <description>OpenAI banned accounts associated with the PRC-origin operation "Spamouflage", using AI to research social media activity, generate posts, and debug a previously unreported website.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -9118,7 +9126,7 @@ Stack Overflow and OpenAI today announced a new API partnership that will empowe
       <link>https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar</link>
       <description>OpenAI banned accounts linked to a previously unreported Russia-origin operation we dubbed "Bad Grammar", using AI to generate English- and Russian-language Telegram comments on Ukraine, Moldova, Baltic, and US politics.</description>
       <guid isPermaLink="false">https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 01 May 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
