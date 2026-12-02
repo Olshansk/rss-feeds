@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:04:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:04:17 +0000</lastBuildDate>
     <item>
       <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
       <link>https://mistral.ai/news/keyrings-textorca-watermark</link>
@@ -24,6 +24,14 @@
       <guid isPermaLink="false">https://mistral.ai/news/content-authenticity/</guid>
       <category>News</category>
       <pubDate>Wed, 02 Dec 2026 10:43:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>GLM-5.4 is now available on Mistral Cloud, on day zero.</title>
+      <link>https://mistral.ai/news/glm-5-4</link>
+      <description>Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.</description>
+      <guid isPermaLink="false">https://mistral.ai/news/glm-5-4/</guid>
+      <category>News</category>
+      <pubDate>Wed, 02 Dec 2026 05:19:19 +0000</pubDate>
     </item>
     <item>
       <title>Voxtral Transcribe 3: Under the hood.</title>
