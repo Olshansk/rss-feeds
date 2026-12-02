@@ -8,7 +8,23 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:04:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:04:34 +0000</lastBuildDate>
+    <item>
+      <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
+      <link>https://mistral.ai/news/keyrings-textorca-watermark</link>
+      <description>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</description>
+      <guid isPermaLink="false">https://mistral.ai/news/keyrings-textorca-watermark/</guid>
+      <category>News</category>
+      <pubDate>Wed, 02 Dec 2026 10:46:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Content authenticity and detection tools for generative AI transparency</title>
+      <link>https://mistral.ai/news/content-authenticity</link>
+      <description>Content authenticity and detection tools for generative AI transparency</description>
+      <guid isPermaLink="false">https://mistral.ai/news/content-authenticity/</guid>
+      <category>News</category>
+      <pubDate>Wed, 02 Dec 2026 10:43:32 +0000</pubDate>
+    </item>
     <item>
       <title>Voxtral Transcribe 3: Under the hood.</title>
       <link>https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive</link>
