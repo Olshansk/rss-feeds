@@ -8,7 +8,31 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:02:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:04:01 +0000</lastBuildDate>
+    <item>
+      <title>Run Claude on premises via AWS AI Factories</title>
+      <link>https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories</link>
+      <description>Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.</description>
+      <guid isPermaLink="false">https://claude.com/blog/run-claude-on-premises-via-AWS-AI-factories</guid>
+      <category>Product updates</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>New ways to build with Claude on AWS</title>
+      <link>https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws</link>
+      <description>Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.</description>
+      <guid isPermaLink="false">https://claude.com/blog/new-ways-to-build-with-claude-on-aws</guid>
+      <category>Enterprise announcements</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Managed Agents for Amazon Bedrock is now available in public preview</title>
+      <link>https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock</link>
+      <description>Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.</description>
+      <guid isPermaLink="false">https://claude.com/blog/claude-managed-agents-for-amazon-bedrock</guid>
+      <category>Product updates</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Claude projects are now in beta on Team and Enterprise plans</title>
       <link>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</link>

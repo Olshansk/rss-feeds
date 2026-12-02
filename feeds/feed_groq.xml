@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:10:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:04:29 +0000</lastBuildDate>
+    <item>
+      <title>Letter from the CEO: Building the new Groq as the fast AI cloud</title>
+      <link>https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud</link>
+      <description>Letter from the CEO: Building the new Groq as the fast AI cloud</description>
+      <guid isPermaLink="false">https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Meta's Muse Spark open-weight release is now in limited preview on GroqCloud</title>
       <link>https://groq.com/blog/meta-s-muse-spark-open-release-is-now-in-limited-preview-on-groqcloud</link>
