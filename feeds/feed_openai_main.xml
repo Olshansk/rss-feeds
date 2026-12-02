@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:04:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:04:42 +0000</lastBuildDate>
     <item>
       <title>The demand for frontier intelligence</title>
       <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
@@ -16,6 +16,14 @@
       <guid isPermaLink="false">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
       <category>Research</category>
       <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
+      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
+      <description>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</description>
+      <guid isPermaLink="false">https://openai.com/index/expanding-our-salesforce-partnership</guid>
+      <category>Company</category>
+      <pubDate>Wed, 02 Dec 2026 01:05:00 +0000</pubDate>
     </item>
     <item>
       <title>Bringing dots to more people in ChatGPT</title>
