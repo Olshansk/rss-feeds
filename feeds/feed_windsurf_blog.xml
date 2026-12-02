@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 23:04:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:06:24 +0000</lastBuildDate>
+    <item>
+      <title>Devin Gets a GPU</title>
+      <link>https://devin.ai/blog/devin-gets-a-gpu</link>
+      <description>Today, we’re launching GPU support for Devin’s Cloud VMs. Teams working on graphics, game development, machine learning, or scientific workloads can use NVIDIA T4s directly in Devin Cloud.</description>
+      <guid isPermaLink="false">https://devin.ai/blog/devin-gets-a-gpu</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Devin for Databricks Migrations: Less time migrating, more time building</title>
       <link>https://devin.ai/blog/devin-for-databricks-migrations</link>

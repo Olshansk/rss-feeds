@@ -13,7 +13,14 @@
       <link>https://www.anthropic.com/research/team/frontier-red-team</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:03:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:04:09 +0000</lastBuildDate>
+    <item>
+      <title>Finding logic bugs without general-purpose bug oracles</title>
+      <link>https://www.anthropic.com/research/finding-logic-bugs</link>
+      <description>Logic bugs rarely trigger the failures that automated tools detect. We tested four ways of using LLMs to find them, and found that the simplest methods worked best.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/finding-logic-bugs</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Finding and fixing an 18-year-old vulnerability in server firmware</title>
       <link>https://www.anthropic.com/research/server-firmware-vulnerability</link>
