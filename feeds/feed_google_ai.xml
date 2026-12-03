@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:04:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:03:06 +0000</lastBuildDate>
+    <item>
+      <title>Catch token misuse with Agent Anomaly Detection</title>
+      <link>https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_draft_1600x900.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/</guid>
+      <category>Gemini</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
       <link>https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/</link>
@@ -78,14 +86,6 @@
       <link>https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/</link>
       <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Ai-1-meta_4.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO) and asynchronous vLLM rollouts, the approach significantly improves complex reasoning and tool compliance in interactive environments.</description>
       <guid isPermaLink="false">https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/</guid>
-      <category>AI</category>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText</title>
-      <link>https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Dilco_header.2e16d0ba.fill-800x400.jpg" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Streaming DiLoCo in MaxText enables developers to efficiently train large language models across geographically distributed TPU slices by streaming parameter fragments instead of synchronizing full models at every step. This approach slashes cross-slice communication volume by over 60× and eliminates network stalls, allowing seamless multi-datacenter scaling without degrading model convergence or quality.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/</guid>
       <category>AI</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
