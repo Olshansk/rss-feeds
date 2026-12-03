@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:17:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:07:48 +0000</lastBuildDate>
     <item>
       <title>The demand for frontier intelligence</title>
       <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
@@ -38,6 +38,21 @@
       <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</description>
       <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
       <category>Product</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Momentic builds software tests that adapt as products change</title>
+      <link>https://openai.com/business/customer-stories/momentic</link>
+      <description>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/momentic</guid>
+      <category>Startup</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How GoDaddy brings OpenAI Daybreak into everyday security work</title>
+      <link>https://openai.com/business/customer-stories/godaddy</link>
+      <description>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/godaddy</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
