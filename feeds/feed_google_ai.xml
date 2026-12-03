@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 19:04:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:04:21 +0000</lastBuildDate>
+    <item>
+      <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
+      <link>https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/antigravity-eclipse-hero-light-div.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/</guid>
+      <category>AI</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button</title>
       <link>https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</link>
@@ -80,14 +88,6 @@
       <guid isPermaLink="false">https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/</guid>
       <category>AI</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Accelerating development for massive Git repositories</title>
-      <link>https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/ABFS-Header-Meta.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Meet Another Build File Service (ABFS), Google's open-source content-addressable filesystem and build cache that cuts Android checkouts to &lt;8s and builds to ~2m.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/</guid>
-      <category>Mobile</category>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
