@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:03:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:04:43 +0000</lastBuildDate>
     <item>
       <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
       <link>https://openai.com/business/customer-stories/intuit</link>
@@ -23,6 +23,13 @@
       <guid isPermaLink="false">https://openai.com/index/how-we-measure-alignment</guid>
       <category>Safety and Alignment</category>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pillsbury is rethinking access to its collective legal knowledge</title>
+      <link>https://openai.com/business/customer-stories/pillsbury</link>
+      <description>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/pillsbury</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The demand for frontier intelligence</title>
