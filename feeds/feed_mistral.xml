@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:04:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:04:30 +0000</lastBuildDate>
+    <item>
+      <title>Introducing Mistral Crash Dynamics.</title>
+      <link>https://mistral.ai/news/mistral-crash-dynamics</link>
+      <description>Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.</description>
+      <guid isPermaLink="false">https://mistral.ai/news/mistral-crash-dynamics/</guid>
+      <category>News</category>
+      <pubDate>Thu, 03 Dec 2026 12:00:09 +0000</pubDate>
+    </item>
     <item>
       <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
       <link>https://mistral.ai/news/keyrings-textorca-watermark</link>
