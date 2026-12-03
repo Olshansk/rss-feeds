@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:10:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:03:19 +0000</lastBuildDate>
+    <item>
+      <title>DAYJOB: Accounting — Can AI Agents Be Trusted With the Books?</title>
+      <link>https://www.surgehq.ai/blog/dayjob-accounting</link>
+      <description>DAYJOB: Accounting tests whether they can do the work of professional accountants: investigating messy evidence, catching issues nobody explicitly flagged, and knowing when not to make a change.</description>
+      <guid isPermaLink="false">https://www.surgehq.ai/blog/dayjob-accounting</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Newtonometry: Could AI Have Discovered Gravity Too?</title>
       <link>https://www.surgehq.ai/blog/newtonometry</link>
@@ -463,13 +470,6 @@
       <description>Data-centric AI requires radically rethinking the data that goes into your models. Surge AI provides data labelers with the skills you need to get context-sensitive labels.</description>
       <guid isPermaLink="false">https://www.surgehq.ai/blog/why-context-aware-datasets-are-crucial-for-data-centric-ai</guid>
       <pubDate>Fri, 19 Nov 2021 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>DAYJOB: Accounting — Can AI Agents Be Trusted With the Books?</title>
-      <link>https://www.surgehq.ai/blog/dayjob-accounting</link>
-      <description>DAYJOB: Accounting tests whether they can do the work of professional accountants: investigating messy evidence, catching issues nobody explicitly flagged, and knowing when not to make a change.</description>
-      <guid isPermaLink="false">https://www.surgehq.ai/blog/dayjob-accounting</guid>
-      <pubDate>Thu, 03 Dec 2020 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Better Judgment, Not Just Better Tool Use: What Nemotron Learned From RL</title>
