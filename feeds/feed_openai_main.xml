@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:04:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:04:11 +0000</lastBuildDate>
+    <item>
+      <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
+      <link>https://openai.com/business/customer-stories/intuit</link>
+      <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/intuit</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The demand for frontier intelligence</title>
       <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
