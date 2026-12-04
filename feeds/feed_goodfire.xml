@@ -8,347 +8,347 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 24 Nov 2026 18:03:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:13:19 +0000</lastBuildDate>
     <item>
       <title>Building stronger biological reasoning models</title>
-      <link>https://www.goodfire.ai/research/building-stronger-biological-reasoning-models</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/building-stronger-biological-reasoning-models</link>
+      <description>Working with NVIDIA and the Arc Institute, we used interpretability to improve how a multimodal biological reasoning model uses protein information and test the evidence behind its predictions.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/building-stronger-biological-reasoning-models</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Interpreting Inkling 2 Mini</title>
-      <link>https://www.goodfire.ai/research/interpreting-inkling-2-mini</link>
-      <description>Interpreting Inkling 2 Mini</description>
+      <link>https://www.goodfire.com/research/interpreting-inkling-2-mini</link>
+      <description>We studied how this looped model propagates information across blocks and loops. Decomposing the inputs at each layer allows us to easily understand which layers, blocks, and loops communicate with one another.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/interpreting-inkling-2-mini</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Discovering Neuron Communities in Language Models</title>
-      <link>https://www.goodfire.ai/research/neuron-communities</link>
-      <description>Fundamental Research, Neuron Interpretability</description>
+      <link>https://www.goodfire.com/research/neuron-communities</link>
+      <description>We introduce neuron community discovery, an unsupervised method for finding neuron groups that repeatedly work together to implement common behaviours in a model. Applying it to Llama-3.1-8B, we find thousands of small and interpretable groups of neurons that are causally necessary and sufficient for tasks like grammatical agreement, arithmetic, in-context copying and text formatting.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/neuron-communities</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Neuron Atlas - Qwen3.6</title>
-      <link>https://www.goodfire.ai/research/public_neuron_atlas/all_labels</link>
-      <description>Fundamental Research, Neuron Interpretability</description>
+      <link>https://www.goodfire.com/research/public_neuron_atlas/all_labels</link>
+      <description>Explore language model neurons through interactive overviews, mode landscapes, and circuits.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/public_neuron_atlas/all_labels</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Neurons as an Interpretable Basis</title>
-      <link>https://www.goodfire.ai/research/neurons-as-an-interpretable-basis</link>
-      <description>Fundamental Research, Neuron Interpretability</description>
+      <link>https://www.goodfire.com/research/neurons-as-an-interpretable-basis</link>
+      <description>Neural networks have long been regarded as opaque black boxes, in part because their neurons seemed inscrutable. This article makes the case that language model neurons—the hidden units of MLPs—are interpretable units of computation.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/neurons-as-an-interpretable-basis</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Shaping and Monitoring Models Through Their Internal Representations</title>
-      <link>https://www.goodfire.ai/research/mechanistic-shaping</link>
-      <description>Fundamental Research, Mechanistic Alignment</description>
+      <link>https://www.goodfire.com/research/mechanistic-shaping</link>
+      <description>We currently reward AI models for succeeding in training, but don’t specify how they should get there – leading to misgeneralization and misalignment. Our latest paper introduces mechanistic shaping, a way to teach models to be “right for the right reasons”, and studies its effects on monitorability.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/mechanistic-shaping</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Neural Networks Are Already Clean</title>
-      <link>https://www.goodfire.ai/research/already-clean</link>
-      <description>Fundamental Research, Neuron Interpretability</description>
+      <link>https://already-clean.goodfire.com/</link>
+      <description>The cause of polysemanticity in early model organisms wasn’t superposition, but several ordinary, mostly fixable issues. We can now understand most neurons in models up to trillions of parameters, and think the outlook for mechanistic interpretability may be far better than we thought.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/already-clean</guid>
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Training and Deploying Production Cyber Monitors on Kimi K3</title>
-      <link>https://www.goodfire.ai/research/production-cyber-monitors-on-kimi-k3</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/production-cyber-monitors-on-kimi-k3</link>
+      <description>We built cybersecurity monitors for Kimi K3 and GLM 5.3 that outperform an LLM judge at 50x lower cost, even when run live on every token.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/production-cyber-monitors-on-kimi-k3</guid>
       <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Better biosecurity monitors for AI agents via protein embeddings</title>
-      <link>https://www.goodfire.ai/research/better-biosecurity-monitors</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/better-biosecurity-monitors</link>
+      <description>We built efficient, state-of-the-art biosecurity monitors so that agents can do more biology work, safely.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/better-biosecurity-monitors</guid>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Models know when they’re reward hacking — and we can catch them at scale</title>
-      <link>https://www.goodfire.ai/research/reward-hacking-activation-monitors</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/reward-hacking-activation-monitors</link>
+      <description>We found a clear internal signal in models that accompanies reward hacking, and built probes that detect it — enabling efficient, real-time detection of reward hacking at scale.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/reward-hacking-activation-monitors</guid>
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Forking Fast: Efficiently Estimating Uncertainty Dynamics in Text Generation</title>
-      <link>https://www.goodfire.ai/research/forking-fast</link>
-      <description>Fundamental Research</description>
+      <link>https://arxiv.org/abs/2608.19611</link>
+      <description>Forking Fast: Efficiently Estimating Uncertainty Dynamics in Text Generation</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/forking-fast</guid>
       <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Uncovering Neural Geometry in Vision Models With Block-Sparse Featurizers</title>
-      <link>https://www.goodfire.ai/research/bsf-vision</link>
-      <description>Fundamental Research, Neural Geometry</description>
+      <link>https://www.goodfire.com/research/bsf-vision</link>
+      <description>We introduce Block-Sparse Featurizers (BSF), a family of methods to decompose a model's activations into multidimensional subspaces rather than single directions. Applied to vision models, we find that BSFs find interpretable, multidimensional features which offer a more parsimonious explanation of model internals; that those features enable fine-grained steering; and that most concepts in the models are multidimensional.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/bsf-vision</guid>
       <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Meandering on Manifolds: The Neural Geometry of Stories Over Time</title>
-      <link>https://www.goodfire.ai/research/stories-in-space</link>
-      <description>Fundamental Research, Neural Geometry</description>
+      <link>https://www.goodfire.com/research/stories-in-space</link>
+      <description>To fully understand LLM representations, we must understand how they change dynamically, over the course of a prompt or conversation. We investigate these temporal dynamics with a simple case study: how do LLMs represent human emotions while reading short stories, both geometrically (in activation space) and temporally (changing from sentence to sentence)?</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/stories-in-space</guid>
       <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Predictive Data Debugging: Reveal and Shape What Your Model Learns, Before You Train</title>
-      <link>https://www.goodfire.ai/research/predictive-data-debugging</link>
-      <description>Applied Research, Mechanistic Alignment</description>
+      <link>https://www.goodfire.com/research/predictive-data-debugging</link>
+      <description>We introduce predictive data debugging: given a preference dataset, we can accurately predict which behaviors RL will amplify or suppress before you train, trace them back to the responsible data, and reshape the dataset and/or training process to prevent undesired effects.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/predictive-data-debugging</guid>
       <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Logits as a new monitor for evaluation awareness</title>
-      <link>https://www.goodfire.ai/research/logits-as-a-new-monitor-for-evaluation-awareness</link>
-      <description>Link post, Applied Research</description>
+      <link>https://www.lesswrong.com/posts/PK7ZvFZxrgpYtrpF4/logits-as-a-new-monitor-for-evaluation-awareness-1</link>
+      <description>Logits as a new monitor for evaluation awareness</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/logits-as-a-new-monitor-for-evaluation-awareness</guid>
       <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Why Larger Models Learn More: Effects of Capacity, Interference, and Rare-Task Retention</title>
-      <link>https://www.goodfire.ai/research/why-larger-models-learn-more</link>
-      <description>Fundamental Research, Link post</description>
+      <link>https://arxiv.org/abs/2605.29548</link>
+      <description>We take for granted that larger models are better than smaller ones, but why is this so? We trace this to a data-induced competition for resources (neurons), using formal analysis, idealized tasks, and real pretraining.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/why-larger-models-learn-more</guid>
       <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Can SAEs Capture Neural Geometry?</title>
-      <link>https://www.goodfire.ai/research/can-saes-capture-neural-geometry</link>
-      <description>Fundamental Research, Neural Geometry</description>
+      <link>https://www.goodfire.com/research/can-saes-capture-neural-geometry</link>
+      <description>AKA, how to use straight lines to capture curved geometry in neural networks</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/can-saes-capture-neural-geometry</guid>
       <pubDate>Thu, 21 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>A Geometric Calculator Inside a Neural Network</title>
-      <link>https://www.goodfire.ai/research/a-geometric-calculator</link>
-      <description>Fundamental Research, Neural Geometry</description>
+      <link>https://www.goodfire.com/research/a-geometric-calculator</link>
+      <description>We found a neural mechanism that operates over manifolds: a general-purpose addition module inside Llama 3.1 8B which manipulates circular representations of numbers.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/a-geometric-calculator</guid>
       <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Predicting Rare LLM Failures with 30× Fewer Rollouts</title>
-      <link>https://www.goodfire.ai/research/predicting-rare-llm-failures-with-30x-fewer-rollouts</link>
-      <description>Link post</description>
+      <link>https://www.lesswrong.com/posts/CempXdo6cx5yseRLt/predicting-rare-llm-failures-with-30-fewer-rollouts</link>
+      <description>Predicting Rare LLM Failures with 30× Fewer Rollouts</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/predicting-rare-llm-failures-with-30x-fewer-rollouts</guid>
       <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The World Inside Neural Networks</title>
-      <link>https://www.goodfire.ai/research/the-world-inside-neural-networks</link>
-      <description>Fundamental Research, Neural Geometry</description>
+      <link>https://www.goodfire.com/research/the-world-inside-neural-networks</link>
+      <description>How neural geometry will unlock understanding and control of AI</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/the-world-inside-neural-networks</guid>
       <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Steering Along Manifolds to Control Neural Networks</title>
-      <link>https://www.goodfire.ai/research/manifold-steering</link>
-      <description>Fundamental Research, Neural Geometry</description>
+      <link>https://www.goodfire.com/research/manifold-steering</link>
+      <description>Concept geometry provides a blueprint for controlling the behavior of neural networks—if you know how to look.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/manifold-steering</guid>
       <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Paper Summary: Interpreting Language Model Parameters</title>
-      <link>https://www.goodfire.ai/research/vpd-explainer</link>
-      <description>Fundamental Research</description>
+      <link>https://www.goodfire.com/research/vpd-explainer</link>
+      <description>This post is a summary of our latest paper: Interpreting Language Model Parameters.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/vpd-explainer</guid>
       <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Interpreting Language Model Parameters</title>
-      <link>https://www.goodfire.ai/research/interpreting-lm-parameters</link>
-      <description>Fundamental Research</description>
+      <link>https://www.goodfire.com/research/interpreting-lm-parameters</link>
+      <description>Neural networks use millions to trillions of parameters to learn how to solve tasks that no other machines can solve. What structure do these parameters learn? And how do they compute intelligent behavior?</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/interpreting-lm-parameters</guid>
       <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Verbalized Eval Awareness Inflates Measured Safety</title>
-      <link>https://www.goodfire.ai/research/verbalized-eval-awareness-inflates-measured-safety</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/verbalized-eval-awareness-inflates-measured-safety</link>
+      <description>We provide the most comprehensive evidence to date that verbalized eval awareness is present across models and benchmarks, finding that it correlates with safer behavior across models and causally inflates safe behavior in Kimi K2.5 on the Fortress benchmark. We further identify recurring prompt cues that trigger verbalized eval awareness and show that removing these cues significantly reduces it.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/verbalized-eval-awareness-inflates-measured-safety</guid>
       <pubDate>Mon, 04 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Probe-Based Data Attribution: Surfacing and Mitigating Undesirable Behaviors in LLM Post-Training</title>
-      <link>https://www.goodfire.ai/research/probe-based-data-attribution</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/probe-based-data-attribution</link>
+      <description>Post-training can introduce undesired side effects that are difficult to detect and even harder to trace to specific training datapoints. We show that a probe-based method can surface concerning behaviors that emerge during LLM post-training, and that probes can identify the datapoints responsible for a specific harmful behavior.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/probe-based-data-attribution</guid>
       <pubDate>Wed, 29 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Explaining 4.2 million genetic variants with state-of-the-art, interpretable predictions</title>
-      <link>https://www.goodfire.ai/research/evee-explaining-genetic-variants</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/evee-explaining-genetic-variants</link>
+      <description>State-of-the-art, interpretable variant effect prediction for all 4.2 million ClinVar variants. A collaboration between Goodfire and Mayo Clinic.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/evee-explaining-genetic-variants</guid>
       <pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Covariance-based Sequence Pooling</title>
-      <link>https://www.goodfire.ai/research/covariance-pooling</link>
-      <description>Fundamental Research</description>
+      <link>https://www.goodfire.com/research/covariance-pooling</link>
+      <description>Covariance pooling: a better replacement for mean pooling that improves probing of genomic foundation model embeddings.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/covariance-pooling</guid>
       <pubDate>Fri, 10 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Using Self-Correcting Search to Accelerate Materials Discovery</title>
-      <link>https://www.goodfire.ai/research/self-correcting-search</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/self-correcting-search</link>
+      <description>Goodfire partnered with Radical AI to improve this step in the process using interpretability tools. We were able to improve generation by giving a diffusion model a feedback loop from its own internals, resulting in ~30% more viable candidate materials in a target range.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/self-correcting-search</guid>
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Reasoning Theater: Probing for Performative Chain-of-Thought</title>
-      <link>https://www.goodfire.ai/research/reasoning-theater</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/reasoning-theater</link>
+      <description>Our new paper uses probes to track “performative chain-of-thought”: when models “know” their final answer but continue to generate chain-of-thought anyways. We find that its occurrence tracks with task difficulty, and show that probes can enable early exit from reasoning traces, saving up to 68% of tokens with minimal accuracy loss.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/reasoning-theater</guid>
       <pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Features as Rewards: Using Interpretability to Reduce Hallucinations</title>
-      <link>https://www.goodfire.ai/research/rlfr</link>
-      <description>Fundamental Research, Mechanistic Alignment</description>
+      <link>https://www.goodfire.com/research/rlfr</link>
+      <description>In our recent essay on intentional design, we described a vision for using interpretability to guide model training — moving from guess-and-check to closed-loop control. Our new paper introduces our first concrete demonstration of that vision: using lightweight probes on a model's internal representations as reward signals for reinforcement learning, applied to the problem of reducing hallucinations.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/rlfr</guid>
       <pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Using Interpretability to Identify a Novel Class of Alzheimer's Biomarkers</title>
-      <link>https://www.goodfire.ai/research/interpretability-for-alzheimers-detection</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/interpretability-for-alzheimers-detection</link>
+      <description>An AI model was trained to detect Alzheimer's from blood samples. We opened it up to understand how—and found that DNA fragment length patterns dominate its decision-making. We distilled this insight into a human-interpretable classifier that generalizes better than the biomarker classes previously reported in the literature when tested on an independent cohort.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/interpretability-for-alzheimers-detection</guid>
       <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Understanding Memorization via Loss Curvature</title>
-      <link>https://www.goodfire.ai/research/understanding-memorization-via-loss-curvature</link>
-      <description>Fundamental Research</description>
+      <link>https://www.goodfire.com/research/understanding-memorization-via-loss-curvature</link>
+      <description>Our new paper proposes a method to identify and suppress memorized content in models. This explainer provides an overview of our work.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/understanding-memorization-via-loss-curvature</guid>
       <pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Priors in Time: Missing Inductive Biases for Language Model Interpretability</title>
-      <link>https://www.goodfire.ai/research/priors-in-time</link>
-      <description>Fundamental Research, Link post</description>
+      <link>https://arxiv.org/abs/2511.01836</link>
+      <description>Priors in Time: Missing Inductive Biases for Language Model Interpretability</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/priors-in-time</guid>
       <pubDate>Mon, 03 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Belief Dynamics Reveal the Dual Nature of In-Context Learning and Activation Steering</title>
-      <link>https://www.goodfire.ai/research/belief-dynamics-icl-steering</link>
-      <description>Fundamental Research, Link post</description>
+      <link>https://arxiv.org/abs/2511.00617</link>
+      <description>Belief Dynamics Reveal the Dual Nature of In-Context Learning and Activation Steering</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/belief-dynamics-icl-steering</guid>
       <pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Deploying Interpretability to Production with Rakuten: SAE Probes for PII Detection</title>
-      <link>https://www.goodfire.ai/research/rakuten-sae-probes-for-pii-detection</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/rakuten-sae-probes-for-pii-detection</link>
+      <description>We detail one of the first uses of sparse autoencoders (SAEs) with a production AI model - using SAE probes to detect personally identifiable information for Rakuten AI agents - and find they generalize from synthetic to real data much better than other probes. We also show that probes are far more efficient and inexpensive on the task than LLM-as-judge baselines, while exhibiting comparable performance.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/rakuten-sae-probes-for-pii-detection</guid>
       <pubDate>Tue, 28 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context</title>
-      <link>https://www.goodfire.ai/research/mixing-mechanisms</link>
-      <description>Fundamental Research, Link post</description>
+      <link>https://arxiv.org/abs/2510.06182</link>
+      <description>Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/mixing-mechanisms</guid>
       <pubDate>Tue, 07 Oct 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Understanding Sparse Autoencoder Scaling in the Presence of Feature Manifolds</title>
-      <link>https://www.goodfire.ai/research/sae-scaling-with-feature-manifolds</link>
-      <description>Fundamental Research, Link post</description>
+      <link>https://arxiv.org/abs/2509.02565</link>
+      <description>Understanding Sparse Autoencoder Scaling in the Presence of Feature Manifolds</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/sae-scaling-with-feature-manifolds</guid>
       <pubDate>Thu, 04 Sep 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Finding the Tree of Life in Evo 2</title>
-      <link>https://www.goodfire.ai/research/phylogeny-manifold</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/phylogeny-manifold</link>
+      <description>In this research update, we uncover how Evo 2, a DNA foundation model, represents the “tree of life”—the phylogenetic relationships between species. We find that phylogeny is encoded geometrically in the distances along a curved manifold, one of the most complex manifold examples yet found (to our knowledge) in a foundation model. Our results support an emerging picture of feature manifolds—that they tend to have a dominant flat representation (with respect to the ambient space) plus higher curvature deviations—and point to both better ways of understanding scientific AI models and better interpretability techniques.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/phylogeny-manifold</guid>
       <pubDate>Thu, 28 Aug 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Adversarial Examples Are Not Bugs, They Are Superposition</title>
-      <link>https://www.goodfire.ai/research/adversarial-examples-are-not-bugs-they-are-superposition</link>
-      <description>Fundamental Research, Link post</description>
+      <link>https://arxiv.org/abs/2508.17456</link>
+      <description>Adversarial Examples Are Not Bugs, They Are Superposition</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/adversarial-examples-are-not-bugs-they-are-superposition</guid>
       <pubDate>Tue, 26 Aug 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Discovering Undesired Rare Behaviors via Model Diff Amplification</title>
-      <link>https://www.goodfire.ai/research/model-diff-amplification</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/model-diff-amplification</link>
+      <description>Model diff amplification (also known as logit diff amplification, or LDA) is a simple method for efficiently identifying rare, unexpected effects of a training run on model behavior. It's useful tool for red-teaming and evaluation, monitoring training runs, detecting emergent misalignment, and detecting backdoors/sleeper agents.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/model-diff-amplification</guid>
       <pubDate>Thu, 21 Aug 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Circuits Research Landscape: Results and Perspectives</title>
-      <link>https://www.goodfire.ai/research/the-circuits-research-landscape</link>
-      <description>Fundamental Research, Link post</description>
+      <link>https://www.neuronpedia.org/graph/info</link>
+      <description>The Circuits Research Landscape: Results and Perspectives</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/the-circuits-research-landscape</guid>
       <pubDate>Tue, 05 Aug 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Towards Scalable Parameter Decomposition</title>
-      <link>https://www.goodfire.ai/research/stochastic-param-decomp</link>
-      <description>Fundamental Research</description>
+      <link>https://www.goodfire.com/research/stochastic-param-decomp</link>
+      <description>The most successful methods so far, like SAEs, have focused largely on the activations that flow through a model, rather than directly inspecting the weights that transform and guide the inputs into those flows. It's a bit like trying to understand a program by only looking at its runtime variables, but never its source code. Parameter decomposition offers a way to decompose a model’s parameters—the 'source code'—into components that reveal not only what the network computes, but how it computes it. Today, we're releasing a paper on Stochastic Parameter Decomposition (SPD), which removes key barriers to the scalability of prior methods.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/stochastic-param-decomp</guid>
       <pubDate>Sat, 28 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Replicating Circuit Tracing for a Simple Known Mechanism</title>
-      <link>https://www.goodfire.ai/research/replicating-circuit-tracing-for-a-simple-mechanism</link>
-      <description>Fundamental Research</description>
+      <link>https://www.goodfire.com/research/replicating-circuit-tracing-for-a-simple-mechanism</link>
+      <description>Recent work by Ameisen et al. and Lindsey et al. introduced Cross-Layer Transcoders (CLTs) as a method for characterizing information processing across layers and token positions in Transformer language models. We train CLTs on GPT-2 Small and evaluate their ability to recover known computational mechanisms in a well-understood task.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/replicating-circuit-tracing-for-a-simple-mechanism</guid>
       <pubDate>Wed, 11 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Painting With Concepts Using Diffusion Model Latents</title>
-      <link>https://www.goodfire.ai/research/painting-with-concepts</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/painting-with-concepts</link>
+      <description>We're launching Paint With Ember — a tool for generating and editing images by directly manipulating the neural activations of AI models. We're also open-sourcing the SAE model that powers the app, and sharing our findings on diffusion models and the features they learn.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/painting-with-concepts</guid>
       <pubDate>Tue, 27 May 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Under the Hood of a Reasoning Model</title>
-      <link>https://www.goodfire.ai/research/under-the-hood-of-a-reasoning-model</link>
-      <description>Fundamental Research</description>
+      <link>https://www.goodfire.com/research/under-the-hood-of-a-reasoning-model</link>
+      <description>We have trained the first ever sparse autoencoders (SAEs) on the 671B parameter DeepSeek R1 model and open-sourced the SAEs.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/under-the-hood-of-a-reasoning-model</guid>
       <pubDate>Tue, 15 Apr 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Interpreting Evo 2: Arc Institute's Next-Generation Genomic Foundation Model</title>
-      <link>https://www.goodfire.ai/research/interpreting-evo-2</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/interpreting-evo-2</link>
+      <description>We're thrilled to announce our collaboration with Arc Institute, a nonprofit research organization pioneering long-context biological foundation models (the "Evo" series).</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/interpreting-evo-2</guid>
       <pubDate>Thu, 20 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Open Problems in Mechanistic Interpretability</title>
-      <link>https://www.goodfire.ai/research/open-problems-in-mech-interp</link>
-      <description>Fundamental Research, Link post</description>
+      <link>https://arxiv.org/abs/2501.16496</link>
+      <description>Open Problems in Mechanistic Interpretability</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/open-problems-in-mech-interp</guid>
       <pubDate>Mon, 27 Jan 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mapping the Latent Space of Llama 3.3 70B</title>
-      <link>https://www.goodfire.ai/research/mapping-latent-spaces-llama</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/mapping-latent-spaces-llama</link>
+      <description>We have trained sparse autoencoders (SAEs) on Llama 3.3 70B and released the interpreted model for general access via an API.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/mapping-latent-spaces-llama</guid>
       <pubDate>Mon, 23 Dec 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Understanding and Steering Llama 3 with Sparse Autoencoders</title>
-      <link>https://www.goodfire.ai/research/understanding-and-steering-llama-3</link>
-      <description>Applied Research</description>
+      <link>https://www.goodfire.com/research/understanding-and-steering-llama-3</link>
+      <description>We're releasing a desktop interface for interpreting and controlling the behavior of Llama-3-8B using sparse autoencoders.</description>
       <guid isPermaLink="false">https://www.goodfire.ai/research/understanding-and-steering-llama-3</guid>
       <pubDate>Wed, 25 Sep 2024 00:00:00 +0000</pubDate>
     </item>

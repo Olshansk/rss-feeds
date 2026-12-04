@@ -2,20 +2,22 @@
 
 https://www.goodfire.ai/research
 
-Static research cards use ``a.index-item`` with a heading, category tiles,
-and a visible date. The previous Webflow ``div.blog-c-item`` layout is also
-supported. Article URLs remain the stable subscriber identities.
+Read the current embedded research listing or the older static cards.
+Preserve published subscriber identities when article URLs move.
 """
 
 import argparse
+import json
 import re
 import sys
 from datetime import datetime
+from urllib.parse import urljoin, urlsplit
 
 import pytz
 from bs4 import BeautifulSoup
 from feedgen.feed import FeedGenerator
 
+from feed_history import merge_feed_history
 from utils import (
     fetch_page,
     save_rss_feed,
@@ -61,7 +63,17 @@ def parse_date(date_text):
 
 
 def parse(html_content):
+    """Read embedded research records, falling back only to older card layouts.
+
+    How:
+    1. Prefer the public gf-posts listing when present, validating every record.
+    2. Otherwise parse the previous static cards with their source dates.
+    3. Reject malformed entries before any feed can be saved.
+    """
     soup = BeautifulSoup(html_content, "html.parser")
+    listing = soup.select_one('script#gf-posts[type="application/json"]')
+    if listing is not None:
+        return parse_embedded_listing(json.loads(listing.get_text()))
     articles = []
     seen = set()
 
@@ -97,6 +109,43 @@ def parse(html_content):
     return articles
 
 
+def parse_embedded_listing(records):
+    """Validate research entries from Goodfire's public page data.
+
+    How:
+    1. Validate the listing and filter explicitly identified blog entries.
+    2. Read titles, dates, summaries, and internal or external research links.
+    3. Reject missing fields or duplicate links rather than publish a partial feed.
+    """
+    if not isinstance(records, list):
+        raise ValueError("Goodfire listing must be a list")
+    articles = []
+    seen = set()
+    for post in records:
+        if not isinstance(post, dict) or post.get("kind") not in {"research", "blog"}:
+            raise ValueError("Goodfire listing has an invalid record kind")
+        if post["kind"] == "blog":
+            continue
+        for field in ("title", "href", "date"):
+            if not isinstance(post.get(field), str) or not post[field].strip():
+                raise ValueError(f"Research record has no {field}")
+        href = post["href"].strip()
+        link = urljoin("https://www.goodfire.com", href)
+        url = urlsplit(link)
+        if url.scheme not in {"http", "https"} or not url.hostname or url.username or url.password:
+            raise ValueError("Research record has an invalid link")
+        if not href.startswith(("/research/", "https://", "http://")):
+            raise ValueError("Research record has an invalid article path")
+        date = datetime.strptime(post["date"], "%Y-%m-%d").replace(tzinfo=pytz.UTC)
+        title = post["title"].strip()
+        summary = post.get("summary") or title
+        if not isinstance(summary, str) or link in seen:
+            raise ValueError("Research record has an invalid summary or duplicate link")
+        seen.add(link)
+        articles.append({"title": title, "link": link, "description": summary.strip() or title, "date": date})
+    return articles
+
+
 def generate_rss_feed(articles):
     fg = FeedGenerator()
     fg.title(FEED_TITLE)
@@ -111,7 +160,7 @@ def generate_rss_feed(articles):
         fe.description(post.get("description") or post["title"])
         fe.link(href=post["link"])
         fe.published(post["date"])
-        fe.id(post["link"])
+        fe.id(post.get("guid") or post["link"])
 
     return fg
 
@@ -135,6 +184,7 @@ def main():
             logger.warning("No articles found - skipping feed update to avoid overwriting with empty feed")
             return False
 
+        articles = merge_feed_history(articles, FEED_NAME, match_titles=True)
         fg = generate_rss_feed(articles)
         save_rss_feed(fg, FEED_NAME)
         logger.info(f"Generated {FEED_NAME} feed with {len(articles)} articles")
