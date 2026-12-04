@@ -13,7 +13,15 @@
       <link>https://cohere.com/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:05:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:03:41 +0000</lastBuildDate>
+    <item>
+      <title>Sovereign AI in Germany</title>
+      <link>https://cohere.com/blog/sovereign-ai-in-germany</link>
+      <description>Learn why sovereign AI matters for German enterprises, how regulations shape AI adoption, and how Cohere enables greater control over AI deployment.</description>
+      <guid isPermaLink="false">https://cohere.com/blog/sovereign-ai-in-germany</guid>
+      <category>Blog</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>What is an agent harness and why does it matter?</title>
       <link>https://cohere.com/blog/what-is-an-agent-harness</link>
@@ -33,7 +41,7 @@
     <item>
       <title>Crunchbase in North: Private market signals for growth-stage companies</title>
       <link>https://cohere.com/blog/crunchbase-in-north</link>
-      <description>Connect Crunchbase to North and access market data on over seven million company profiles, funding and M&amp;A history, competitors, and growth signals across your North workflows.</description>
+      <description>Crunchbase in North: Private market signals for growth-stage companies</description>
       <guid isPermaLink="false">https://cohere.com/blog/crunchbase-in-north</guid>
       <category>Blog</category>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
