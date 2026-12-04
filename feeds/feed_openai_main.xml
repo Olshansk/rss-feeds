@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:03:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:03:54 +0000</lastBuildDate>
     <item>
       <title>Expanding AI access for California’s public servants</title>
       <link>https://openai.com/index/expanding-ai-access-california-government</link>
@@ -539,7 +539,6 @@
       <link>https://openai.com/business/customer-stories/gondola</link>
       <description>Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.</description>
       <guid isPermaLink="false">https://openai.com/business/customer-stories/gondola</guid>
-      <category>Startup</category>
       <pubDate>Thu, 12 Nov 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
