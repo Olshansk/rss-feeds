@@ -1,0 +1,2544 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Claude Changelog</title>
+    <link>https://claude.com/changelog</link>
+    <description>New features and improvements across Claude.</description>
+    <atom:link href="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude_changelog.xml" rel="self"/>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 04 Dec 2026 23:16:05 +0000</lastBuildDate>
+    <item>
+      <title>Inference hooks can now check uploaded files</title>
+      <link>https://claude.com/changelog/inference-hooks-check-uploaded-files</link>
+      <description>File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.</description>
+      <guid isPermaLink="false">changelog-inference-hooks-check-uploaded-files</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Control mobile app access for your organization</title>
+      <link>https://claude.com/changelog/control-claude-mobile-access</link>
+      <description>Owners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.</description>
+      <guid isPermaLink="false">changelog-control-claude-mobile-access</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Block files and email by sensitivity label, now generally available</title>
+      <link>https://claude.com/changelog/sensitivity-label-blocking-generally-available</link>
+      <description>Sensitivity label blocking is now generally available, so Claude won't read content with the Microsoft Purview labels your organization blocks in the Microsoft 365 connector or Claude for Word, Excel, PowerPoint, and Outlook, on a best-effort basis.</description>
+      <guid isPermaLink="false">changelog-blocking-claude-from-microsoft-purview-labeled-content-is-no</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Access to Claude Science is moving into Claude</title>
+      <link>https://claude.com/changelog/claude-science-moving-into-claude</link>
+      <description>Access to Claude Science (beta) is rolling out inside Claude, on the web and in the Claude desktop app. Access via the standalone Claude Science app will close.</description>
+      <guid isPermaLink="false">changelog-claude-science-comes-to-claude</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Science</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Design has moved into Claude</title>
+      <link>https://claude.com/changelog/claude-design-has-moved-into-claude</link>
+      <description>Claude Design now lives in Claude. The standalone site at claude.ai/design will close on December 14, so move or download your projects before then.</description>
+      <guid isPermaLink="false">changelog-standalone-claude-design-closes-december-14</guid>
+      <category>Claude</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Managed Agents for Amazon Bedrock is now available in beta</title>
+      <link>https://claude.com/changelog/claude-managed-agents-on-amazon-bedrock</link>
+      <description>Amazon Bedrock customers in supported regions can now run Claude Managed Agents, in beta.</description>
+      <guid isPermaLink="false">changelog-claude-managed-agents-on-amazon-bedrock</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude is now available on Apple Watch</title>
+      <link>https://claude.com/changelog/claude-comes-to-apple-watch</link>
+      <description>Talk with Claude from your wrist. Claude for Apple Watch is available on all plans.</description>
+      <guid isPermaLink="false">changelog-claude-comes-to-apple-watch</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude auto-connect is now generally available</title>
+      <link>https://claude.com/changelog/claude-auto-connect-is-generally-available</link>
+      <description>Once an admin turns on auto-connect, members with a matching account connect to supported apps on first use, with no sign-in screen.</description>
+      <guid isPermaLink="false">changelog-claude-auto-connect-is-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Plugins page starts rolling out to Team plans</title>
+      <link>https://claude.com/changelog/plugins-page-reaches-team-enterprise</link>
+      <description>The Plugins page, one place to find, add, and manage what you add to Claude, is now rolling out to Team plans, with Enterprise plans to follow.</description>
+      <guid isPermaLink="false">changelog-plugins-page-reaches-team-enterprise</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Sonnet 4.5 is now retired</title>
+      <link>https://claude.com/changelog/claude-sonnet-4-5-retired</link>
+      <description>Requests to Claude Sonnet 4.5 on the Claude API now return an error. Move any app that still calls it to Claude Sonnet 5.5.</description>
+      <guid isPermaLink="false">changelog-claude-sonnet-4-5-retired</guid>
+      <category>Deprecated</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Projects is now in beta on Team and Enterprise</title>
+      <link>https://claude.com/changelog/claude-projects-beta-team-enterprise</link>
+      <description>The new Projects, where Claude runs related work as parallel threads, is now in beta on Team and Enterprise plans.</description>
+      <guid isPermaLink="false">changelog-claude-code-projects-for-team</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Security plugin triages findings</title>
+      <link>https://claude.com/changelog/claude-security-plugin-triages-findings</link>
+      <description>The Claude Security plugin for Claude Code now triages findings you already have, analyzes a repository's attack surface, and reviews pull requests in GitHub Actions, in beta.</description>
+      <guid isPermaLink="false">changelog-claude-security-plugin-triages-findings</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <category>Claude Security</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Sonnet 4.6 leaves the model selector December 8</title>
+      <link>https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector</link>
+      <description>Claude Sonnet 4.6 leaves the model selector on Free, Pro, Max, and Ultra plans on December 8. Switch your chats to Claude Sonnet 5.5 before then.</description>
+      <guid isPermaLink="false">changelog-claude-sonnet-4-6-leaves-the-model-selector</guid>
+      <category>Deprecated</category>
+      <category>Claude</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Install Claude artifacts as apps</title>
+      <link>https://claude.com/changelog/install-claude-artifacts-as-apps</link>
+      <description>Install a Claude artifact as a desktop app on Mac or Windows, with its own icon and window, now in beta.</description>
+      <guid isPermaLink="false">changelog-install-claude-artifacts-as-apps</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quiz, translation, and link cards on mobile</title>
+      <link>https://claude.com/changelog/cards-come-to-iphone-and-android</link>
+      <description>The Claude apps for iPhone and Android can now answer with quiz, translation, and link cards, like those on claude.ai.</description>
+      <guid isPermaLink="false">changelog-cards-come-to-iphone-and-android</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP servers now deliver skills</title>
+      <link>https://claude.com/changelog/mcp-servers-now-deliver-skills</link>
+      <description>In beta, an MCP server can now bring its own skills. For Team and Enterprise members who sign in with /login, Skills over MCP is off until an admin turns it on.</description>
+      <guid isPermaLink="false">changelog-mcp-servers-now-deliver-skills</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP tools start background tasks</title>
+      <link>https://claude.com/changelog/background-mcp-tasks-come-to-claude-code-on-the-web</link>
+      <description>With a connector that supports tasks, an MCP tool call can now start a background task in new chats in the unified Claude experience and in Claude Code on the web, and Claude picks up the result when it's ready.</description>
+      <guid isPermaLink="false">changelog-background-mcp-tasks-come-to-claude-code-on-the-web</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP elicitation is now generally available</title>
+      <link>https://claude.com/changelog/mcp-elicitation</link>
+      <description>MCP servers can pause a call to ask you for input with a form or a link, now generally available on Pro, Max, and Ultra plans.</description>
+      <guid isPermaLink="false">changelog-mcp-elicitation</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Monthly recap is now available on mobile</title>
+      <link>https://claude.com/changelog/monthly-recap-comes-to-phones</link>
+      <description>Your monthly recap of how you work with Claude is now generally available, including in the iPhone and Android apps.</description>
+      <guid isPermaLink="false">changelog-monthly-recap-comes-to-phones</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enterprise Frontier Safeguards (EFS) is now in public beta</title>
+      <link>https://claude.com/changelog/enterprise-frontier-safeguards-is-now-available-in-beta</link>
+      <description>EFS provides detection of sophisticated misuse, while remaining compatible with zero data retention (ZDR): neither Anthropic nor any cloud providers retain enterprises' data.</description>
+      <guid isPermaLink="false">changelog-enterprise-frontier-safeguards-is-now-available-in-beta</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Earlier Claude Security version retires</title>
+      <link>https://claude.com/changelog/earlier-claude-security-version-retires</link>
+      <description>The earlier version of Claude Security is retired, and most Enterprise projects have moved automatically to the latest version.</description>
+      <guid isPermaLink="false">changelog-claude-security-is-generally-available</guid>
+      <category>Deprecated</category>
+      <category>Claude Security</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 4.5 is now deprecated</title>
+      <link>https://claude.com/changelog/claude-opus-4-5-is-deprecated</link>
+      <description>Move apps that call Claude Opus 4.5 to a newer model before it retires: January 22, 2027 on the Claude API, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), and Microsoft Foundry. AWS lists May 23, 2027 for Amazon Bedrock.</description>
+      <guid isPermaLink="false">changelog-claude-opus-4-5-is-deprecated</guid>
+      <category>Deprecated</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Ship is now available in beta</title>
+      <link>https://claude.com/changelog/claude-ship-unblocks-pull-requests</link>
+      <description>Claude Ship is now available for GitHub repositories on Team and Enterprise plans. It brings together Code Review, which is already generally available, with PR Steward and Claude Approvals, both in public beta.</description>
+      <guid isPermaLink="false">changelog-claude-ship-unblocks-pull-requests</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for iOS gets a new look</title>
+      <link>https://claude.com/changelog/claude-for-ios-design-refresh</link>
+      <description>A refreshed look is rolling out gradually to Claude for iOS, on iOS 26 or later.</description>
+      <guid isPermaLink="false">changelog-claude-for-ios-design-refresh</guid>
+      <category>Claude</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Enterprise Analytics API changes session counting</title>
+      <link>https://claude.com/changelog/analytics-api-session-counting</link>
+      <description>The Claude Enterprise Analytics API now counts a chat in Chat and Cowork unified as a session on each UTC day that Claude successfully runs a Bash command or creates or edits a file in that chat, and the change is rolling out gradually.</description>
+      <guid isPermaLink="false">changelog-analytics-api-session-counting</guid>
+      <category>Claude</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enterprise Admin Console adds Claude Code and Claude for Excel, PowerPoint, Word, and Outlook</title>
+      <link>https://claude.com/changelog/enterprise-admin-console-adds-products</link>
+      <description>Admins who manage Claude Desktop from the Enterprise Admin Console can now manage Claude Code and Claude for Excel, PowerPoint, Word, and Outlook there, in beta.</description>
+      <guid isPermaLink="false">changelog-enterprise-admin-console-adds-products</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Computer use in beta for Team and Enterprise</title>
+      <link>https://claude.com/changelog/computer-use-beta-team-enterprise</link>
+      <description>Computer use is rolling out gradually in beta to Team and Enterprise plans, and it stays off until an Owner or Primary Owner turns it on for the organization.</description>
+      <guid isPermaLink="false">changelog-computer-use-beta-team-enterprise</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Plugins, skills, and connectors move to one Plugins page</title>
+      <link>https://claude.com/changelog/plugins-page</link>
+      <description>One Plugins page now replaces the separate Skills, Connectors, and Plugins tabs on Free, Pro, Max, and Ultra plans.</description>
+      <guid isPermaLink="false">changelog-plugins-page</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Design and Slides in beta on Claude Desktop with a third-party provider</title>
+      <link>https://claude.com/changelog/design-and-slides-in-claude-desktop-beta</link>
+      <description>Organizations that run Claude Desktop version 4.16336.0 or later through a third-party provider can now ask Claude for a design or slide deck and edit it, in beta.</description>
+      <guid isPermaLink="false">changelog-design-skills-in-claude-cowork</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Block files and email from Claude by sensitivity label</title>
+      <link>https://claude.com/changelog/block-files-and-email-by-sensitivity-label</link>
+      <description>In a public beta rolling out on Enterprise plans, your organization can now pick Microsoft Purview sensitivity labels, and Claude won't read the content of Microsoft 365 files and email that carry them, on a best-effort basis.</description>
+      <guid isPermaLink="false">changelog-owners-can-block-purview-labeled-content</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Console gets new navigation</title>
+      <link>https://claude.com/changelog/console-new-navigation</link>
+      <description>The Claude Console sidebar now groups pages into sections, with search, docs, and your credit balance in a new top bar.</description>
+      <guid isPermaLink="false">changelog-console-new-navigation</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Latest release channel in Claude Desktop</title>
+      <link>https://claude.com/changelog/latest-release-channel-in-claude-desktop</link>
+      <description>Opt in to Latest in Claude Desktop to get more frequent builds, with fixes and improvements sooner than on Stable.</description>
+      <guid isPermaLink="false">changelog-latest-release-channel-in-claude-desktop</guid>
+      <category>Claude</category>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Outlook is now generally available</title>
+      <link>https://claude.com/changelog/claude-for-outlook-generally-available</link>
+      <description>Claude for Outlook, the Claude add-in for your Outlook inbox and calendar, is now out of public beta and available on all paid plans.</description>
+      <guid isPermaLink="false">changelog-claude-for-outlook-is-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Linked billing is now available in beta</title>
+      <link>https://claude.com/changelog/linked-billing-beta</link>
+      <description>In beta, products built on the Claude API can now bill a customer's usage to that customer's Claude Platform organization, if both organizations pay Anthropic directly and the customer's admin approves.</description>
+      <guid isPermaLink="false">changelog-linked-billing-for-third-party-products</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unified Claude default-on for Enterprise</title>
+      <link>https://claude.com/changelog/unified-claude-on-by-default-enterprise</link>
+      <description>Unified Claude, which brings chat and Claude Cowork together, is now on by default for eligible existing Claude Enterprise organizations.</description>
+      <guid isPermaLink="false">changelog-claude-cowork-and-chat-merge-on-enterprise-plans</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Share project threads by link</title>
+      <link>https://claude.com/changelog/share-threads-by-link</link>
+      <description>In beta, you can share a thread from a personal project by link, and signed-in viewers can read it.</description>
+      <guid isPermaLink="false">changelog-share-threads-by-link</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Theme Claude Code on desktop</title>
+      <link>https://claude.com/changelog/claude-code-desktop-themes</link>
+      <description>You can now theme Claude Code in the Claude desktop app with mods, setting the Code tab's colors and a backdrop behind your conversation.</description>
+      <guid isPermaLink="false">changelog-claude-code-desktop-themes</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Meetings is now available in beta</title>
+      <link>https://claude.com/changelog/claude-meetings-beta</link>
+      <description>Claude writes notes, answers questions, and builds docs live with your team when you add it to a Google Meet call.</description>
+      <guid isPermaLink="false">changelog-claude-meetings-is-now-available-in-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unified Claude is now available on Team plans</title>
+      <link>https://claude.com/changelog/unified-claude-team-plans</link>
+      <description>Unified Claude, which brings chat and Claude Cowork together in one conversation, is now generally available on Team plans.</description>
+      <guid isPermaLink="false">changelog-claude-cowork-and-chat-merge-on-team-plans</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Work with your Gmail attachments in Claude</title>
+      <link>https://claude.com/changelog/claude-reads-gmail-attachments</link>
+      <description>With the Gmail connector, Claude can now download a file attached to an email, such as a PDF or Office file, and work with it.</description>
+      <guid isPermaLink="false">changelog-claude-reads-gmail-attachments</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Manufacturing is now available</title>
+      <link>https://claude.com/changelog/claude-for-manufacturing</link>
+      <description>Claude for Manufacturing is a plugin with 17 skills and four connectors that drafts quotes, quality reports, and supplier requests from the systems you already run.</description>
+      <guid isPermaLink="false">changelog-claude-for-manufacturing-is-now-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Code Mode trims tool output</title>
+      <link>https://claude.com/changelog/claude-code-code-mode</link>
+      <description>In Claude Code, Claude can now write JavaScript that calls your tools, including MCP tools, and reads back only what it needs, as an experimental opt-in.</description>
+      <guid isPermaLink="false">changelog-claude-code-code-mode</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude API adds ramp limits</title>
+      <link>https://claude.com/changelog/claude-api-adds-ramp-limits</link>
+      <description>Ramp limits cap how fast your organization's token usage on a model can grow, and they're rolling out to Claude API organizations.</description>
+      <guid isPermaLink="false">changelog-claude-api-adds-ramp-limits</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Artifacts for organizations with Claude Code Zero Data Retention</title>
+      <link>https://claude.com/changelog/artifacts-for-claude-code-zero-data-retention</link>
+      <description>If your organization has Zero Data Retention (ZDR) for Claude Code, an Owner can now turn on artifacts in chat and Claude Cowork on desktop.</description>
+      <guid isPermaLink="false">changelog-artifacts-for-organizations-with-claude-code-zero-data-reten</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code settings by group</title>
+      <link>https://claude.com/changelog/claude-code-settings-by-group</link>
+      <description>Enterprise Owners can now give each group of members its own Claude Code settings instead of one configuration for everyone.</description>
+      <guid isPermaLink="false">changelog-claude-code-settings-by-group</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unified Claude on by default on third-party clouds</title>
+      <link>https://claude.com/changelog/unified-claude-desktop-on-by-default</link>
+      <description>Unified Claude, combining chat and Claude Cowork, is now on by default in current versions of Claude Desktop through Amazon Bedrock, Google Cloud, and Microsoft Foundry.</description>
+      <guid isPermaLink="false">changelog-unified-claude-desktop-third-party-clouds</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast mode in Claude Code is now supported on Google Cloud</title>
+      <link>https://claude.com/changelog/claude-code-fast-mode-google-cloud</link>
+      <description>In the Global, US, and EU regions, falling back to standard speed if Google Cloud refuses it.</description>
+      <guid isPermaLink="false">changelog-cc-fast-mode-vertex</guid>
+      <category>Claude Code</category>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Interactive connectors can now open the whole tool in Claude</title>
+      <link>https://claude.com/changelog/interactive-connectors-full-tool</link>
+      <description>Where a connector supports it, interactive connectors can now open the whole tool in Claude, beside your conversation or in full screen, and Claude can make changes in it.</description>
+      <guid isPermaLink="false">changelog-interactive-connectors-full-tool</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Dashboards is now generally available as Claude Data</title>
+      <link>https://claude.com/changelog/claude-data-generally-available</link>
+      <description>It adds data stories, certified queries, live sharing, design systems, caching, and tracked changes. Certified queries and live sharing are in beta.</description>
+      <guid isPermaLink="false">changelog-claude-data-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Sheets is now available in beta</title>
+      <link>https://claude.com/changelog/claude-sheets-beta</link>
+      <description>Claude builds a spreadsheet from a prompt, with tabs and formulas, and you, your team, and Claude edit it together.</description>
+      <guid isPermaLink="false">changelog-claude-sheets-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Whiteboards is now available in beta</title>
+      <link>https://claude.com/changelog/claude-whiteboards-beta</link>
+      <description>Brainstorm with your team and Claude on one shared board, then turn it into a doc or a deck, or take it into another tool.</description>
+      <guid isPermaLink="false">changelog-claude-whiteboards-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast mode is now available for Claude Fable 5.2</title>
+      <link>https://claude.com/changelog/fast-mode-fable-5-2</link>
+      <description>Up to 2.5 times the output speed at $16 and $80 per million input and output tokens.</description>
+      <guid isPermaLink="false">changelog-fast-mode-fable-5-2</guid>
+      <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Fable 5.2 and Claude Mythos 5.2</title>
+      <link>https://claude.com/changelog/claude-fable-5-2-and-mythos-5-2</link>
+      <description>For your hardest, longest-running technical work, up to 30% faster than Claude Fable 5.1 and 20% cheaper. Claude Mythos 5.2 is for cyber and life sciences organizations in our verification programs.</description>
+      <guid isPermaLink="false">changelog-claude-fable-5-2-and-mythos-5-2</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <category>Claude Security</category>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code keeps working while an MCP server runs a long job</title>
+      <link>https://claude.com/changelog/claude-code-mcp-tasks</link>
+      <description>When a server runs a call as a task, it moves to the background right away and Claude gets the result when it finishes.</description>
+      <guid isPermaLink="false">changelog-cc-mcp-tasks</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code can now keep working instead of stopping at a permission prompt</title>
+      <link>https://claude.com/changelog/claude-code-deny-instead-of-prompting</link>
+      <description>With one setting, a call that would wait for your approval is denied and the turn goes on, so unattended sessions stop less often.</description>
+      <guid isPermaLink="false">changelog-cc-deny-instead-of-prompting</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Project tags show Claude Enterprise spend by cost code</title>
+      <link>https://claude.com/changelog/project-tags</link>
+      <description>Tag projects with your charge codes or client-matter numbers and see most project spend grouped by tag. In beta.</description>
+      <guid isPermaLink="false">changelog-project-tags</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Admins can block outside Claude accounts in Claude Desktop</title>
+      <link>https://claude.com/changelog/desktop-admin-controls</link>
+      <description>Set the most-used Desktop settings with no device management push, and block personal accounts on managed computers. In beta.</description>
+      <guid isPermaLink="false">changelog-desktop-admin-controls</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Set up your own IP allowlist in the Claude Console</title>
+      <link>https://claude.com/changelog/ip-allowlist-self-serve</link>
+      <description>Refuse requests to covered services from addresses not on your list, which limits where a leaked API key can be used. In beta.</description>
+      <guid isPermaLink="false">changelog-ip-allowlist-self-serve</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sign a member out of Claude by API</title>
+      <link>https://claude.com/changelog/sign-out-everywhere</link>
+      <description>A new Admin API endpoint ends a member's sessions and trusted devices without removing them from your organization. In beta.</description>
+      <guid isPermaLink="false">changelog-sign-out-everywhere</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Centralized management is now available in beta</title>
+      <link>https://claude.com/changelog/centralized-management</link>
+      <description>Centralized management at admin.claude.com runs single sign-on, SCIM, domains, and groups from the parent organization, in beta.</description>
+      <guid isPermaLink="false">changelog-centralized-management</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The security center is now available in beta for Claude Enterprise</title>
+      <link>https://claude.com/changelog/enterprise-security-center</link>
+      <description>A new page in Organization settings shows each control's current value, the recommended value where there is one, and where to change it. In beta.</description>
+      <guid isPermaLink="false">changelog-enterprise-security-center</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Personal Finance in Claude is now available in beta</title>
+      <link>https://claude.com/changelog/personal-finance-beta</link>
+      <description>Connect your bank and card accounts and ask about your money in your own words. Read-only, on Pro, Max, and Ultra in the US.</description>
+      <guid isPermaLink="false">changelog-personal-finance-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Marketplace adds agents and products for security, creative, and productivity work</title>
+      <link>https://claude.com/changelog/marketplace-new-partners</link>
+      <description>There are now over 25 partner agents and products, and eligible enterprise customers can apply committed spend toward them.</description>
+      <guid isPermaLink="false">changelog-marketplace-new-partners</guid>
+      <category>Claude</category>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Compliance API returns Claude Tag sessions</title>
+      <link>https://claude.com/changelog/compliance-api-claude-tag</link>
+      <description>Transcripts of Claude Tag sessions started in Slack, with the key and scope you already use. In beta.</description>
+      <guid isPermaLink="false">changelog-compliance-api-claude-tag</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Plugins auto-connect at Claude login</title>
+      <link>https://claude.com/changelog/plugins-auto-connect-at-login</link>
+      <description>In beta, plugins an admin sets up now connect automatically on eligible plans when members with a matching email log in to Claude, if the plugin's MCP server accepts Claude as a trusted issuer, with no sign-in page or re-authorizing.</description>
+      <guid isPermaLink="false">changelog-claude-issued-auth</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Cowork now supports EDR sensors</title>
+      <link>https://claude.com/changelog/cowork-edr-sensors-beta</link>
+      <description>In beta, admins can now run their EDR sensor inside the virtual machine where Claude Cowork runs code on the user's computer.</description>
+      <guid isPermaLink="false">changelog-cowork-edr-sensors-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Connect a personal Microsoft account to Claude</title>
+      <link>https://claude.com/changelog/microsoft-365-personal-accounts</link>
+      <description>Outlook.com, Hotmail, Live, and MSN accounts connect Outlook and OneDrive on Free, Pro, Max, and Ultra, with no admin.</description>
+      <guid isPermaLink="false">changelog-microsoft-365-personal-accounts</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agents no longer have to resend the whole conversation on every turn</title>
+      <link>https://claude.com/changelog/message-threads</link>
+      <description>Long conversations and agent loops send smaller requests and get a lower time to first token. In public beta.</description>
+      <guid isPermaLink="false">changelog-message-threads</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast mode for Claude Opus 4.8 ends on November 30</title>
+      <link>https://claude.com/changelog/fast-mode-opus-4-8-removal</link>
+      <description>After removal, fast requests to Claude Opus 4.8 return an error. Migrate to Opus 5.5 to keep using fast mode.</description>
+      <guid isPermaLink="false">changelog-fast-mode-opus-4-8-removal</guid>
+      <category>Deprecated</category>
+      <category>Claude Platform</category>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Long idle conversations get summarized in VS Code and the desktop app</title>
+      <link>https://claude.com/changelog/idle-compaction-vs-code-and-desktop</link>
+      <description>Conversations of 200K tokens or more left idle for about an hour are summarized, so your next message sends the summary.</description>
+      <guid isPermaLink="false">changelog-cc-idle-compaction</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code's file tools can refuse edits outside your working directories</title>
+      <link>https://claude.com/changelog/claude-code-block-outside-edits</link>
+      <description>A new setting makes Write, Edit, and NotebookEdit refuse paths outside your working directories, in every permission mode.</description>
+      <guid isPermaLink="false">changelog-cc-block-writes</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Max 20x plan is now called Ultra</title>
+      <link>https://claude.com/changelog/ultra-plan</link>
+      <description>Max 20x moves to Ultra automatically with no price change. The Max plan includes five times Pro's usage.</description>
+      <guid isPermaLink="false">changelog-ultra-plan</guid>
+      <category>Claude</category>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Desktop's browser now lets you allow a site to reach your local network</title>
+      <link>https://claude.com/changelog/desktop-local-network</link>
+      <description>The built-in browser has a per-site setting and asks the first time a site tries to reach your computer or network.</description>
+      <guid isPermaLink="false">changelog-desktop-local-network</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Haiku 5.5 replaces Haiku 4.5 in the model selector</title>
+      <link>https://claude.com/changelog/haiku-4-5-selector</link>
+      <description>Claude Haiku 4.5 is leaving the model selector for Free, Pro, and Max users today.</description>
+      <guid isPermaLink="false">changelog-haiku-4-5-selector</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Usage and Cost Analytics API is now available in beta</title>
+      <link>https://claude.com/changelog/usage-cost-analytics-api</link>
+      <description>The new API reports token usage and cost for Claude Console and Claude Enterprise through the same endpoints, in beta. The older reports are now legacy.</description>
+      <guid isPermaLink="false">changelog-usage-cost-analytics-api</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Legal gets a gallery of artifacts</title>
+      <link>https://claude.com/changelog/artifacts-for-legal</link>
+      <description>Interactive tools for specific legal tasks, each opening with an example you can adapt with your own data and connectors.</description>
+      <guid isPermaLink="false">changelog-artifacts-for-legal</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A team can now share one monthly budget</title>
+      <link>https://claude.com/changelog/pooled-budgets</link>
+      <description>Pooled budgets give a group one shared monthly amount, so heavy users are less likely to hit an individual limit early.</description>
+      <guid isPermaLink="false">changelog-pooled-budgets-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>In-app surveys ask your team how Claude is helping</title>
+      <link>https://claude.com/changelog/in-app-surveys</link>
+      <description>Now generally available for Claude Enterprise. Members see a short card at a natural break, and admins choose the questions and who gets them.</description>
+      <guid isPermaLink="false">changelog-surveys-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Smart reports show what a team gets done with Claude and what it costs</title>
+      <link>https://claude.com/changelog/smart-reports-generally-available</link>
+      <description>Now generally available for Claude Enterprise. Reports group a team's work into workstreams, with spend, deliverables, and points of friction.</description>
+      <guid isPermaLink="false">changelog-smart-reports-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Messages API requests can now be up to 128 MB</title>
+      <link>https://claude.com/changelog/messages-128mb</link>
+      <description>The limit for the Messages API and Token Counting API rose from 32 MB on the native Claude API.</description>
+      <guid isPermaLink="false">changelog-messages-128mb</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>11 partner connectors for Claude for Financial Advisors</title>
+      <link>https://claude.com/changelog/financial-advisors-11-connectors</link>
+      <description>Eleven partner connectors are listed in the connector directory and included in the Claude for Financial Advisors plugin, covering areas such as research, fund data, alternatives, planning, and meeting context.</description>
+      <guid isPermaLink="false">changelog-financial-advisors-11-connectors</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A new GSA agreement gives government partners 40% off Claude</title>
+      <link>https://claude.com/changelog/gsa-government-discount</link>
+      <description>The discount covers Claude Enterprise, Claude for Government, and the Claude API, and extends to state, local, tribal, and territorial governments.</description>
+      <guid isPermaLink="false">changelog-gsa-government-discount</guid>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Tag analytics show which skills get used</title>
+      <link>https://claude.com/changelog/tag-skills-analytics</link>
+      <description>A new Skills view shows how often Claude runs each attached skill in Slack channels, so you can see which skills are earning their place in your spend.</description>
+      <guid isPermaLink="false">changelog-tag-skills-analytics</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Type ultrathink to run one turn at xhigh effort</title>
+      <link>https://claude.com/changelog/claude-code-ultrathink</link>
+      <description>In the terminal, ultrathink can raise that turn to xhigh effort on supported models without changing your session's setting.</description>
+      <guid isPermaLink="false">changelog-cc-ultrathink</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Nonprofits adds a plugin for fundraising, marketing, and hiring</title>
+      <link>https://claude.com/changelog/nonprofits-plugin</link>
+      <description>A set of skills and connectors built with about 30 nonprofits, installed automatically for nonprofits on Team and Enterprise at no added cost.</description>
+      <guid isPermaLink="false">changelog-nonprofits-plugin</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unified Claude is now generally available</title>
+      <link>https://claude.com/changelog/unified-claude-enterprise-generally-available</link>
+      <description>Unified Claude, one experience for chat and Cowork, is now generally available for Claude Enterprise organizations after a public beta.</description>
+      <guid isPermaLink="false">changelog-unified-claude-enterprise-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enterprise custom roles now cover cloud sessions and Remote Control</title>
+      <link>https://claude.com/changelog/claude-code-cloud-sessions-custom-roles</link>
+      <description>Owners can control access to Claude Code cloud sessions and Remote Control by role.</description>
+      <guid isPermaLink="false">changelog-cc-cloud-sessions-custom-roles</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Monitor tool is now supported on Amazon Bedrock, Google Cloud, and Microsoft Foundry</title>
+      <link>https://claude.com/changelog/claude-code-monitor-on-cloud-providers</link>
+      <description>The tool that lets Claude watch logs and status as they change now works on all three clouds, and with telemetry off.</description>
+      <guid isPermaLink="false">changelog-cc-monitor-on-clouds</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Tag API is now available to manage Slack settings from code</title>
+      <link>https://claude.com/changelog/claude-tag-api</link>
+      <description>New endpoints for Claude Enterprise let you read and change Claude Tag settings on channels and workspaces. In beta.</description>
+      <guid isPermaLink="false">changelog-claude-tag-api</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agent Skills moves to the Agentic AI Foundation</title>
+      <link>https://claude.com/changelog/agent-skills-agentic-ai-foundation</link>
+      <description>We donated the open standard to the foundation under the Linux Foundation. More than 70 agent platforms have integrated it.</description>
+      <guid isPermaLink="false">changelog-agent-skills-aaif</guid>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Models on Google Cloud is now available</title>
+      <link>https://claude.com/changelog/claude-models-on-google-cloud</link>
+      <description>The Claude API, operated by Anthropic, with Google Cloud IAM for access and Google Cloud Marketplace for billing.</description>
+      <guid isPermaLink="false">changelog-claude-models-on-google-cloud</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>API version 2026-10-21 and new major SDK versions</title>
+      <link>https://claude.com/changelog/api-version-2026-10-21</link>
+      <description>New SDK and CLI majors send the new API version by default, carry breaking changes, and move to Apache 2.0.</description>
+      <guid isPermaLink="false">changelog-api-version-2026-10-21</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Security keeps scanning as your code changes</title>
+      <link>https://claude.com/changelog/claude-security-continuous-scanning</link>
+      <description>It now follows your repositories, tracks findings until they are fixed, and connects to your tools by API and MCP.</description>
+      <guid isPermaLink="false">changelog-claude-security-continuous-scanning</guid>
+      <category>Beta</category>
+      <category>Claude Security</category>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Duet is now available as a research preview</title>
+      <link>https://claude.com/changelog/claude-duet-research-preview</link>
+      <description>Claude Duet is a new app with Claude as a proactive agent. Access is by waitlist, starting with US Pro, Max, and Ultra subscribers.</description>
+      <guid isPermaLink="false">changelog-claude-duet-research-preview</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Duet</category>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Set up Claude for a public Slack channel before it joins</title>
+      <link>https://claude.com/changelog/claude-tag-add-public-channels</link>
+      <description>Search for any public channel in Claude Tag's admin settings and set Claude up for it before it joins.</description>
+      <guid isPermaLink="false">changelog-claude-tag-add-public-channels</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chromium can now run inside Claude Code's sandbox on Linux</title>
+      <link>https://claude.com/changelog/claude-code-sandbox-user-namespaces</link>
+      <description>A new setting lets sandboxed commands on Linux create user namespaces, which Chromium needs.</description>
+      <guid isPermaLink="false">changelog-claude-code-sandbox-user-namespaces</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inference hooks, which check prompts before they reach Claude, are now out of beta</title>
+      <link>https://claude.com/changelog/inference-hooks-out-of-beta</link>
+      <description>Inference hooks are now out of beta for Claude Enterprise organizations.</description>
+      <guid isPermaLink="false">changelog-inference-hooks-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Give a custom role an Owner's admin permissions</title>
+      <link>https://claude.com/changelog/custom-roles-owner-access</link>
+      <description>Owner access gives full admin permissions while the role still governs models, connectors, and features. In beta.</description>
+      <guid isPermaLink="false">changelog-custom-roles-owner-access</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Check a Claude Managed Agents agent against our security guide with one command</title>
+      <link>https://claude.com/changelog/managed-agents-security-check-in-claude-code</link>
+      <description>Run /claude-api managed-agents-secure in Claude Code to compare a Claude Managed Agents agent's settings with Anthropic's published security guide.</description>
+      <guid isPermaLink="false">changelog-managed-agents-security-check-in-claude-code</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A mod can now let read-only tool calls through and ask a person about the rest</title>
+      <link>https://claude.com/changelog/claude-code-mods-read-only-check</link>
+      <description>A mod can now see when a tool reports its call as read-only, so a hook can let those calls through and ask about the rest.</description>
+      <guid isPermaLink="false">changelog-claude-code-mods-read-only-check</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>/auto-mode-setup is now supported on Amazon Bedrock, Google Cloud, and Microsoft Foundry</title>
+      <link>https://claude.com/changelog/auto-mode-setup-on-cloud-providers</link>
+      <description>The guided setup that teaches auto mode about your environment now works on Amazon Bedrock, Google Cloud, and Microsoft Foundry.</description>
+      <guid isPermaLink="false">changelog-auto-mode-setup-on-bedrock-vertex-foundry</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast mode for Claude Opus 5.5 leaves research preview</title>
+      <link>https://claude.com/changelog/fast-mode-opus-5-5-leaves-research-preview</link>
+      <description>You no longer need to request access, and fast mode for Claude Opus 5.5 reaches Microsoft Foundry.</description>
+      <guid isPermaLink="false">changelog-fast-mode-opus-5-5-ga</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Code Review is now generally available</title>
+      <link>https://claude.com/changelog/code-review-generally-available</link>
+      <description>Code Review leaves research preview for Team and Enterprise, with reviews about 3x faster and a level per repository.</description>
+      <guid isPermaLink="false">changelog-code-review-ga</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Code Review now has three review levels</title>
+      <link>https://claude.com/changelog/code-review-levels</link>
+      <description>Owners can now choose how thorough Code Review is: Quick, Standard, or Deep.</description>
+      <guid isPermaLink="false">changelog-code-review-levels</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Network secrets for Claude Code</title>
+      <link>https://claude.com/changelog/network-secrets-for-claude-code</link>
+      <description>You can now store API keys as network secrets in Claude Code cloud environments, so Claude can use a key without seeing it.</description>
+      <guid isPermaLink="false">changelog-network-secrets-for-claude-code</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code now summarizes long conversations you leave idle</title>
+      <link>https://claude.com/changelog/claude-code-idle-compaction</link>
+      <description>Leave a long terminal conversation idle and Claude Code compacts it before the prompt cache runs out.</description>
+      <guid isPermaLink="false">changelog-claude-code-idle-compaction</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Tag is now supported in Slack Connect channels</title>
+      <link>https://claude.com/changelog/claude-tag-slack-connect</link>
+      <description>Admins can let Claude answer in channels shared with another organization. It is off by default.</description>
+      <guid isPermaLink="false">changelog-claude-tag-slack-connect</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trace API requests and agent sessions with OpenTelemetry</title>
+      <link>https://claude.com/changelog/opentelemetry-export-beta</link>
+      <description>OpenTelemetry export, in beta, sends spans for Messages API requests and Claude Managed Agents sessions to your own tools.</description>
+      <guid isPermaLink="false">changelog-opentelemetry-export-beta</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Managed Agents now supports dynamic workflows for large jobs</title>
+      <link>https://claude.com/changelog/managed-agents-dynamic-workflows-beta</link>
+      <description>Claude Managed Agents can now take on work with many pieces by writing a program that sends out many agents in phases and merges the results.</description>
+      <guid isPermaLink="false">changelog-managed-agents-dynamic-workflows-beta</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unified Claude is now available in beta</title>
+      <link>https://claude.com/changelog/unified-claude-enterprise-beta</link>
+      <description>Admins on Team and Enterprise plans can now opt in to the public beta of unified Claude, one place for chat and Cowork.</description>
+      <guid isPermaLink="false">changelog-unified-claude-enterprise-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OSS Scanner is now available for open-source projects</title>
+      <link>https://claude.com/changelog/oss-scanner</link>
+      <description>OSS Scanner is an opt-in service that scans eligible open-source projects with our strongest models, at no cost.</description>
+      <guid isPermaLink="false">changelog-oss-scanner</guid>
+      <category>Claude Security</category>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Dashboards and Claude Motion are now available in beta</title>
+      <link>https://claude.com/changelog/claude-dashboards-and-motion-beta</link>
+      <description>Ask Claude for a dashboard that stays current with your data, or an animated explainer built as code you can edit.</description>
+      <guid isPermaLink="false">changelog-claude-dashboards-and-motion-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Docs, Slides, and Design are now out of beta</title>
+      <link>https://claude.com/changelog/docs-slides-design-out-of-beta</link>
+      <description>All three are now on every plan, including Free, and standalone Claude Design folds into Claude by December 14.</description>
+      <guid isPermaLink="false">changelog-docs-slides-design-out-of-beta</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Monthly API credits now come with Max, Ultra, and Team plans</title>
+      <link>https://claude.com/changelog/monthly-api-credits-max-team</link>
+      <description>Use the credits to run your own apps and agents on the Claude Platform. Claim them by linking a Console organization.</description>
+      <guid isPermaLink="false">changelog-monthly-api-credits-max-team</guid>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cache reads on Claude Sonnet 5.5 now cost half as much</title>
+      <link>https://claude.com/changelog/sonnet-5-5-cache-read-price-cut</link>
+      <description>Prompt cache reads drop from $0.20 to $0.10 per million tokens, so Claude Sonnet 5.5 runs about 20% cheaper on most agentic work.</description>
+      <guid isPermaLink="false">changelog-sonnet-5-5-cache-read-price-cut</guid>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Python and TypeScript SDKs now run the tool loop for browser and computer use</title>
+      <link>https://claude.com/changelog/sdk-browser-computer-use-classes</link>
+      <description>The Python and TypeScript SDKs now run the tool loop, your URL and file policies, and your approval callback. In beta.</description>
+      <guid isPermaLink="false">changelog-sdk-browser-computer-use-classes</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Haiku 5.5</title>
+      <link>https://claude.com/changelog/claude-haiku-5-5</link>
+      <description>Our cheapest, fastest, and most capable small model costs around 75% less to run than Claude Haiku 4.5.</description>
+      <guid isPermaLink="false">changelog-claude-haiku-5-5</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Startups expands member benefits</title>
+      <link>https://claude.com/changelog/claude-startups-expanded</link>
+      <description>Claude Startups members can now get a free year of the Claude Team plan, API credit, partner offers, and office hours.</description>
+      <guid isPermaLink="false">changelog-claude-startups-expanded</guid>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Cyber Verification Program now has three access tiers</title>
+      <link>https://claude.com/changelog/cyber-verification-program-tiers</link>
+      <description>Security teams can apply for Defense, Red Team, or Specialized Access, each with our most capable models.</description>
+      <guid isPermaLink="false">changelog-cyber-verification-program-tiers</guid>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude now works inside Google Docs, Sheets, and Slides</title>
+      <link>https://claude.com/changelog/claude-for-google-workspace-beta</link>
+      <description>The Claude for Google Workspace add-on is now in public beta on paid plans, with connectors to edit files from Claude.</description>
+      <guid isPermaLink="false">changelog-claude-for-google-workspace-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>HIPAA coverage for local Claude Code and Claude Cowork</title>
+      <link>https://claude.com/changelog/hipaa-claude-code-cowork-local</link>
+      <description>Claude Code and Claude Cowork running locally can now be covered under Anthropic's business associate agreement on HIPAA-ready Enterprise plans, on request.</description>
+      <guid isPermaLink="false">changelog-hipaa-claude-code-cowork-local</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>You can now customize what Claude Code does with mods</title>
+      <link>https://claude.com/changelog/claude-code-mods</link>
+      <description>Mods are now available in Claude Code, letting you add small TypeScript functions that run before, after, or instead of what Claude Code does.</description>
+      <guid isPermaLink="false">changelog-claude-code-mods</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Sonnet 4.5 retires on November 30</title>
+      <link>https://claude.com/changelog/claude-sonnet-4-5-deprecated</link>
+      <description>Claude Sonnet 4.5 is deprecated and retires on the Claude API on November 30, 2026.</description>
+      <guid isPermaLink="false">changelog-claude-sonnet-4-5-deprecated</guid>
+      <category>Deprecated</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Over 100 Claude Compliance API integrations</title>
+      <link>https://claude.com/changelog/compliance-api-100-integrations</link>
+      <description>IT and security teams on Claude Enterprise and the Claude Platform can now send Claude data to over 100 security and compliance tools.</description>
+      <guid isPermaLink="false">changelog-compliance-api-100-integrations</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agent security with Claude Managed Agents and NVIDIA</title>
+      <link>https://claude.com/changelog/managed-agents-nvidia-openshell</link>
+      <description>NVIDIA OpenShell can now serve as the runtime for self-hosted sandboxes in Claude Managed Agents (public beta), controlling what an agent can access and do.</description>
+      <guid isPermaLink="false">changelog-managed-agents-nvidia-openshell</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Sonnet 5.5</title>
+      <link>https://claude.com/changelog/claude-sonnet-5-5</link>
+      <description>Claude Sonnet 5.5, the second model in the Claude 5.5 family, is a faster, lower-cost complement to Claude Opus 5.5.</description>
+      <guid isPermaLink="false">changelog-claude-sonnet-5-5</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Admins can block specific models in Claude Code</title>
+      <link>https://claude.com/changelog/claude-code-denied-models</link>
+      <description>A new managed setting blocks specific models, even when your list of available models allows them.</description>
+      <guid isPermaLink="false">changelog-claude-code-denied-models</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Submit plugins to the Claude directory with a new submission portal</title>
+      <link>https://claude.com/changelog/claude-directory-submission-portal</link>
+      <description>Developers on paid Claude plans can now submit plugins to the Claude directory through a new submission portal.</description>
+      <guid isPermaLink="false">changelog-claude-directory-developer-portal</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Compliance API transcripts of Microsoft 365 sessions are now generally available</title>
+      <link>https://claude.com/changelog/compliance-api-microsoft-365-out-of-beta</link>
+      <description>The Compliance API's local session endpoints are now generally available for Claude for Microsoft 365 sessions in Excel, PowerPoint, Word, and Outlook.</description>
+      <guid isPermaLink="false">changelog-compliance-api-microsoft-365-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Use your own connectors with Claude Tag in channels</title>
+      <link>https://claude.com/changelog/claude-tag-personal-connectors</link>
+      <description>Claude Tag (beta) can now use your own connectors, like your calendar, your drive, or your accounts in the CRM, for a request you make in a Slack channel.</description>
+      <guid isPermaLink="false">changelog-claude-tag-personal-connectors</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code cloud sessions are now generally available</title>
+      <link>https://claude.com/changelog/claude-code-cloud-sessions-generally-available</link>
+      <description>Claude Code cloud sessions, formerly Claude Code on the web, are now generally available after their research preview.</description>
+      <guid isPermaLink="false">changelog-claude-code-cloud-sessions-ga</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cache diagnostics is now out of beta</title>
+      <link>https://claude.com/changelog/cache-diagnostics-out-of-beta</link>
+      <description>See why a prompt cache missed, now out of beta on the Claude API.</description>
+      <guid isPermaLink="false">changelog-cache-diagnostics-ga</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Marketplace is now available</title>
+      <link>https://claude.com/changelog/claude-marketplace</link>
+      <description>The Claude Marketplace brings connectors and plugins, Claude-powered agents and products, and service partners into one place.</description>
+      <guid isPermaLink="false">changelog-claude-marketplace</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Change a tool's definition mid-conversation and keep your cache</title>
+      <link>https://claude.com/changelog/tools-in-mid-conversation-system-messages</link>
+      <description>A mid-conversation system message can now carry a tool's full definition.</description>
+      <guid isPermaLink="false">changelog-tools-in-mid-conversation-system-messages</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5.5</title>
+      <link>https://claude.com/changelog/claude-opus-5-5</link>
+      <description>Claude Opus 5.5 performs at the level of Claude Fable 5.1 on most work and costs about 40% less to run than Opus 5.</description>
+      <guid isPermaLink="false">changelog-claude-opus-5-5</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code now reads AGENTS.md when a project has no CLAUDE.md</title>
+      <link>https://claude.com/changelog/claude-code-reads-agents-md</link>
+      <description>In a project with no CLAUDE.md, Claude Code now reads AGENTS.md instead, so projects that already keep their instructions there work as they are.</description>
+      <guid isPermaLink="false">changelog-claude-code-reads-agents-md</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Compliance teams can now get transcripts of Claude in Chrome sessions</title>
+      <link>https://claude.com/changelog/compliance-api-claude-in-chrome</link>
+      <description>The Compliance API's local session endpoints now also return transcripts of Claude in Chrome sessions, in beta for Claude Enterprise organizations.</description>
+      <guid isPermaLink="false">changelog-compliance-api-claude-in-chrome</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your claude.ai skills and plugins come with you to Claude Code</title>
+      <link>https://claude.com/changelog/claude-code-syncs-skills-and-plugins</link>
+      <description>Skills and plugins you've enabled on your claude.ai account now sync to Claude Code sessions in the terminal that are signed in with the same account.</description>
+      <guid isPermaLink="false">changelog-claude-code-syncs-skills-and-plugins</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code's redesigned projects are now available in beta</title>
+      <link>https://claude.com/changelog/claude-code-projects-redesigned-beta</link>
+      <description>Describe what needs to get done and Claude manages the work: it scopes, runs parallel threads, reviews, and assembles.</description>
+      <guid isPermaLink="false">changelog-claude-code-projects-redesigned-beta</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Life Sciences Verification Program opens to teams and institutions</title>
+      <link>https://claude.com/changelog/life-sciences-verification-program</link>
+      <description>Life science teams can register interest, and once verified can apply for models with safeguards that are more permissive for biology work.</description>
+      <guid isPermaLink="false">changelog-life-sciences-verification-program</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Publish to your organization's library</title>
+      <link>https://claude.com/changelog/publish-to-organization-library</link>
+      <description>Members on the Team plan can now publish a skill or plugin they built to their organization's library, and the Enterprise plan follows on September 18.</description>
+      <guid isPermaLink="false">changelog-publish-to-org</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Cowork and chat are now one Claude</title>
+      <link>https://claude.com/changelog/cowork-and-chat-are-one-claude</link>
+      <description>Everything Cowork does is rolling out to any conversation, starting on Pro, Max, and Ultra plans.</description>
+      <guid isPermaLink="false">changelog-cowork-and-chat-are-one-claude</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask for designs, decks, and docs in any conversation</title>
+      <link>https://claude.com/changelog/designs-decks-docs-in-any-conversation</link>
+      <description>Ask for a design, a deck, or a document in any conversation, and edit it with Claude or directly.</description>
+      <guid isPermaLink="false">changelog-designs-decks-docs-in-any-conversation</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Small Business adds 27 integrations</title>
+      <link>https://claude.com/changelog/claude-for-small-business-27-integrations</link>
+      <description>Claude for Small Business now includes 43 workflows and 27 new integrations, including Shopify, Xero, Gusto, and Square.</description>
+      <guid isPermaLink="false">changelog-claude-for-small-business-27-integrations</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Salesforce in Claude is now available in beta</title>
+      <link>https://claude.com/changelog/salesforce-in-claude-beta</link>
+      <description>A plugin built with Salesforce brings a seller's accounts, opportunities, and pipeline into Claude.</description>
+      <guid isPermaLink="false">changelog-salesforce-in-claude-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your app can now decide when a conversation gets summarized</title>
+      <link>https://claude.com/changelog/compaction-on-demand</link>
+      <description>Send the top-level compaction parameter and the API returns a signed compaction block that summarizes the messages you sent.</description>
+      <guid isPermaLink="false">changelog-compaction-on-demand</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Financial Advisors is now available</title>
+      <link>https://claude.com/changelog/claude-for-financial-advisors</link>
+      <description>A plugin that bundles advisor skills with new connectors to portfolio platforms, CRMs, and planning tools.</description>
+      <guid isPermaLink="false">changelog-claude-for-financial-advisors</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Test whether a change made a plugin better or worse with claude plugin eval</title>
+      <link>https://claude.com/changelog/claude-plugin-eval</link>
+      <description>The claude plugin eval command runs a plugin's eval suite against Claude Code and returns scored, reproducible results as JSON and an HTML report.</description>
+      <guid isPermaLink="false">changelog-claude-plugin-eval</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Smart reports are now available in beta</title>
+      <link>https://claude.com/changelog/smart-reports-beta</link>
+      <description>Smart reports show the work getting done with Claude, what it costs, and where sessions run into friction.</description>
+      <guid isPermaLink="false">changelog-smart-reports-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Managed Agents can now run routine tool calls automatically</title>
+      <link>https://claude.com/changelog/managed-agents-auto-permission-policy</link>
+      <description>Permission policies now include an automatic option: the server evaluates each agent or MCP tool call and runs it, denies it, or pauses for your approval.</description>
+      <guid isPermaLink="false">changelog-managed-agents-auto-permission-policy</guid>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Admins can now cap the effort level in Claude Code</title>
+      <link>https://claude.com/changelog/claude-code-max-effort-level</link>
+      <description>A new setting caps the effort level on every provider, including Amazon Bedrock, Google Cloud, and Microsoft Foundry.</description>
+      <guid isPermaLink="false">changelog-claude-code-max-effort-level</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enterprise Admin Console now manages Claude Desktop on third-party clouds</title>
+      <link>https://claude.com/changelog/desktop-enterprise-admin-console-beta</link>
+      <description>Admins of Claude Desktop on third-party clouds can now manage it from the Enterprise Admin Console, an optional web console in beta.</description>
+      <guid isPermaLink="false">changelog-desktop-enterprise-admin-console-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>/skill-doctor shows what your skills cost</title>
+      <link>https://claude.com/changelog/claude-code-skill-doctor</link>
+      <description>The /skill-doctor command lists which loaded skills go unused and what each one costs in context, so you can prune the ones you don't need.</description>
+      <guid isPermaLink="false">changelog-claude-code-skill-doctor</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>See your changes in a diff panel in Claude Code</title>
+      <link>https://claude.com/changelog/claude-code-diff-panel</link>
+      <description>In fullscreen mode, toggle /diff to open a panel beside the conversation that shows your uncommitted changes as Claude edits.</description>
+      <guid isPermaLink="false">changelog-claude-code-diff-panel</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manage agents as code with ant apply</title>
+      <link>https://claude.com/changelog/ant-apply</link>
+      <description>Describe agents, environments, skills, memory stores, and deployments in files, run ant apply, and approve the plan.</description>
+      <guid isPermaLink="false">changelog-ant-apply</guid>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Background mode for computer use</title>
+      <link>https://claude.com/changelog/computer-use-background-mode</link>
+      <description>In beta on Pro and Max plans, Claude can now use apps on your Mac in the background in Claude Cowork and Claude Code.</description>
+      <guid isPermaLink="false">changelog-computer-use-background-mode</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>You can now share plugins</title>
+      <link>https://claude.com/changelog/share-plugins</link>
+      <description>On Team and Enterprise plans, you can now share a plugin with specific colleagues the way you share skills, or with groups on Enterprise plans once an admin allows it.</description>
+      <guid isPermaLink="false">changelog-share-plugins</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Organizations can give every Claude Code user the same MCP servers</title>
+      <link>https://claude.com/changelog/claude-code-managed-mcp-servers</link>
+      <description>A new managed setting lets an organization provide HTTP or SSE MCP servers to every user.</description>
+      <guid isPermaLink="false">changelog-claude-code-managed-mcp-servers</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Build shopping and merchant agents from a working blueprint</title>
+      <link>https://claude.com/changelog/commerce-agents-blueprint</link>
+      <description>A blueprint for two kinds of agent: a shopping agent that acts for the customer and a merchant agent that acts for the store.</description>
+      <guid isPermaLink="false">changelog-commerce-agents-blueprint</guid>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enterprise Frontier Safeguards announced</title>
+      <link>https://claude.com/changelog/enterprise-frontier-safeguards-announced</link>
+      <description>Eligible enterprises can now request access to Enterprise Frontier Safeguards, which starts rolling out later this fall and will store data in cloud infrastructure they control.</description>
+      <guid isPermaLink="false">changelog-enterprise-frontier-safeguards-announced</guid>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Change effort and instructions partway through a long conversation</title>
+      <link>https://claude.com/changelog/mid-conversation-effort-and-system-context</link>
+      <description>Three betas for long conversations: per-message effort, turn-scoped system messages, and progress notes from thinking.</description>
+      <guid isPermaLink="false">changelog-mid-conversation-effort-and-system-context</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Fable 5.1 and Claude Mythos 5.1</title>
+      <link>https://claude.com/changelog/claude-fable-5-1-and-mythos-5-1</link>
+      <description>Claude Fable 5.1 succeeds Claude Fable 5 for long-running agentic coding, knowledge work, and research.</description>
+      <guid isPermaLink="false">changelog-claude-fable-5-1-and-mythos-5-1</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Teachers is now available to US K-12 schools and districts</title>
+      <link>https://claude.com/changelog/claude-for-teachers-schools-and-districts</link>
+      <description>Schools and districts can bring Claude for Teachers to every teacher through a free Enterprise offering.</description>
+      <guid isPermaLink="false">changelog-claude-for-teachers-schools-and-districts</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>You can now create personal and service account keys in the Console</title>
+      <link>https://claude.com/changelog/console-personal-and-service-account-keys</link>
+      <description>You can now create personal keys and service account keys in the Claude Console.</description>
+      <guid isPermaLink="false">changelog-console-personal-and-service-account-keys</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>10,000 free or discounted Claude seats for scientists</title>
+      <link>https://claude.com/changelog/team-plan-for-scientists</link>
+      <description>The new Claude Team plan for scientists gives verified labs free Standard seats and $15 Premium seats for a year.</description>
+      <guid isPermaLink="false">changelog-team-plan-for-scientists</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Model Hardware Standard is now available as a research preview</title>
+      <link>https://claude.com/changelog/model-hardware-standard-preview</link>
+      <description>A shared specification for AI agents to safely operate lab and manufacturing devices. Access is by application.</description>
+      <guid isPermaLink="false">changelog-model-hardware-standard-preview</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manage your organization from the ant CLI or any SDK</title>
+      <link>https://claude.com/changelog/admin-api-in-cli-and-sdks</link>
+      <description>The Admin API is now available in the ant CLI and the Python, TypeScript, C#, Go, Java, PHP, and Ruby SDKs.</description>
+      <guid isPermaLink="false">changelog-admin-api-in-cli-and-sdks</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Compliance API session transcripts are now out of beta</title>
+      <link>https://claude.com/changelog/compliance-api-sessions-out-of-beta</link>
+      <description>The Compliance API session endpoints are now generally available for Cowork and Claude Code sessions.</description>
+      <guid isPermaLink="false">changelog-compliance-api-sessions-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude gets its own browser in Cowork</title>
+      <link>https://claude.com/changelog/cowork-built-in-browser</link>
+      <description>Cowork now has a built-in browser, so Claude can check pages and fill forms without borrowing your Chrome browser.</description>
+      <guid isPermaLink="false">changelog-cowork-built-in-browser</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude in Chrome is now generally available</title>
+      <link>https://claude.com/changelog/claude-in-chrome-generally-available</link>
+      <description>Claude in Chrome is now out of beta and available on every paid plan.</description>
+      <guid isPermaLink="false">changelog-claude-in-chrome-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Organizations can curate Claude Code's model list and show contracted prices</title>
+      <link>https://claude.com/changelog/claude-code-model-picker-setting</link>
+      <description>A new setting curates the model list with an ordered, labeled set of models, including Amazon Bedrock and Google Cloud IDs.</description>
+      <guid isPermaLink="false">changelog-claude-code-model-picker-setting</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code's native downloads are smaller, and it uses less memory</title>
+      <link>https://claude.com/changelog/claude-code-smaller-install</link>
+      <description>The native binary is now zstd compressed, so native install and auto-update downloads drop from about 340 MB to about 75 MB on Linux x64.</description>
+      <guid isPermaLink="false">changelog-claude-code-smaller-install</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Memory now works across chat and Cowork, and you decide what is in it</title>
+      <link>https://claude.com/changelog/memory-across-chat-and-cowork</link>
+      <description>Memory now works across chat and Cowork in the cloud.</description>
+      <guid isPermaLink="false">changelog-memory-across-chat-and-cowork</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enterprise-managed authorization for connectors is now generally available</title>
+      <link>https://claude.com/changelog/enterprise-managed-authorization-generally-available</link>
+      <description>Central authorization for MCP connectors leaves beta and adds support for Datadog, Notion, and Slack.</description>
+      <guid isPermaLink="false">changelog-enterprise-managed-auth-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Mythos 5 is now available in Claude Security</title>
+      <link>https://claude.com/changelog/claude-mythos-5-in-claude-security</link>
+      <description>Claude Mythos 5 is now available in Claude Security, and it's coming soon to partners' cyber defense tools.</description>
+      <guid isPermaLink="false">changelog-claude-mythos-5-for-defenders</guid>
+      <category>Beta</category>
+      <category>Claude Security</category>
+      <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Academy is now available</title>
+      <link>https://claude.com/changelog/claude-academy</link>
+      <description>Claude Academy is now generally available, bringing courses, tutorials, and completion badges for Claude and AI together in one place on the web.</description>
+      <guid isPermaLink="false">changelog-claude-academy</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Python SDK 1.0</title>
+      <link>https://claude.com/changelog/python-sdk-1-0</link>
+      <description>The SDK's HTTP layer moves from httpx to httpx2, a maintained, API-compatible fork.</description>
+      <guid isPermaLink="false">changelog-python-sdk-1-0</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Cowork now makes standard artifacts</title>
+      <link>https://claude.com/changelog/cowork-artifacts-replace-live-artifacts</link>
+      <description>Artifacts you make in Claude Cowork now work like any other artifact in Claude, and they're generally available.</description>
+      <guid isPermaLink="false">changelog-cowork-artifacts-replace-live-artifacts</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Choose which websites a Claude Managed Agents agent can read</title>
+      <link>https://claude.com/changelog/managed-agents-web-domains</link>
+      <description>Set allowed or blocked domains on an agent's web search and web fetch tools.</description>
+      <guid isPermaLink="false">changelog-managed-agents-web-domains-and-session-viewer</guid>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Files API, Skills API, and Enterprise user management are now out of beta</title>
+      <link>https://claude.com/changelog/files-and-skills-apis-out-of-beta</link>
+      <description>The Files API, the Skills API, and Enterprise user management are now stable APIs.</description>
+      <guid isPermaLink="false">changelog-files-and-skills-apis-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your agent can now read and act in a browser your app hosts</title>
+      <link>https://claude.com/changelog/browser-use-tool</link>
+      <description>A client toolset lets your agent read and act in a browser your application hosts.</description>
+      <guid isPermaLink="false">changelog-browser-use-tool</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Computer use is now generally available</title>
+      <link>https://claude.com/changelog/computer-use-generally-available</link>
+      <description>The computer use tool is now out of beta, with a new toolset version.</description>
+      <guid isPermaLink="false">changelog-computer-use-ga</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Workbench is now Playground</title>
+      <link>https://claude.com/changelog/workbench-is-now-playground</link>
+      <description>Playground supports every Messages API parameter and includes templates for features like code execution and web search.</description>
+      <guid isPermaLink="false">changelog-workbench-is-now-playground</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Share skills with groups</title>
+      <link>https://claude.com/changelog/share-projects-and-skills-with-groups</link>
+      <description>Claude Enterprise organizations can now share skills with a whole group, once an admin turns on group sharing for skills and allows sharing with that group.</description>
+      <guid isPermaLink="false">changelog-share-projects-and-skills-with-groups</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Tag now replies with the channel's context in mind</title>
+      <link>https://claude.com/changelog/claude-tag-reads-the-channel</link>
+      <description>Claude Tag now reads the whole channel before it decides whether to jump in.</description>
+      <guid isPermaLink="false">changelog-claude-tag-reads-the-channel</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Forked subagents in Claude Code now start out knowing your conversation</title>
+      <link>https://claude.com/changelog/claude-code-subagent-forking</link>
+      <description>A forked subagent inherits the full conversation and prompt cache, so it starts with everything you already covered.</description>
+      <guid isPermaLink="false">changelog-claude-code-subagent-forking</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Claude in Chrome side panel is now a Cowork session</title>
+      <link>https://claude.com/changelog/chrome-side-panel-is-cowork</link>
+      <description>Browser conversations are saved to your history, use your skills and connectors, and continue in the Claude apps.</description>
+      <guid isPermaLink="false">changelog-chrome-side-panel-is-cowork</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 12 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Compliance teams can now get transcripts of sessions on people's own machines</title>
+      <link>https://claude.com/changelog/compliance-api-local-sessions-beta</link>
+      <description>The Compliance API now returns transcripts of Cowork and Claude Code sessions that run on your users' machines. In beta.</description>
+      <guid isPermaLink="false">changelog-compliance-api-local-sessions-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Sonnet 5 introductory pricing is now the standard price</title>
+      <link>https://claude.com/changelog/claude-sonnet-5-standard-pricing</link>
+      <description>Claude Sonnet 5 stays at $2 per million input tokens and $10 per million output tokens.</description>
+      <guid isPermaLink="false">changelog-claude-sonnet-5-standard-pricing</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Auto mode is becoming the default mode in Claude Code</title>
+      <link>https://claude.com/changelog/claude-code-auto-mode-default</link>
+      <description>From August 14, new sessions on Pro, Max, and Team run in auto mode, and its classifier overhead is no longer charged.</description>
+      <guid isPermaLink="false">changelog-claude-code-auto-mode-default</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Set spend limits on your sessions in Claude Managed Agents</title>
+      <link>https://claude.com/changelog/managed-agents-session-spend-limits</link>
+      <description>Set a budget on a session, a hard cap on spend at list rates; a session that reaches it pauses instead of starting new model requests.</description>
+      <guid isPermaLink="false">changelog-managed-agents-budgets-advisors-inference-geo</guid>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scan skills and plugins for malicious content on Enterprise plans</title>
+      <link>https://claude.com/changelog/skill-and-plugin-security-scanning-beta</link>
+      <description>Enterprise plans can automatically check third-party skills and plugins for malicious content on upload or edit.</description>
+      <guid isPermaLink="false">changelog-skill-and-plugin-security-scanning-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Run Claude Code sessions on your own compute</title>
+      <link>https://claude.com/changelog/claude-code-self-hosted-environments</link>
+      <description>Self-hosted environments, in public beta, run sessions inside your network instead of on our infrastructure.</description>
+      <guid isPermaLink="false">changelog-claude-code-self-hosted-environments</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Compliance API is now self-serve</title>
+      <link>https://claude.com/changelog/compliance-api-self-serve</link>
+      <description>Admins of eligible standalone Claude API and Claude Platform on AWS organizations can now turn on the Compliance API in Claude Console.</description>
+      <guid isPermaLink="false">changelog-compliance-api-self-serve</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 4.1 is now retired</title>
+      <link>https://claude.com/changelog/claude-opus-4-1-retired</link>
+      <description>Requests to Claude Opus 4.1 on the Claude API now return an error.</description>
+      <guid isPermaLink="false">changelog-claude-opus-4-1-retired</guid>
+      <category>Deprecated</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your security tools can now check prompts before they reach Claude</title>
+      <link>https://claude.com/changelog/inference-hooks-beta</link>
+      <description>Each governed prompt in claude.ai, Cowork, and Claude Code waits for your AI security server's allow or deny verdict.</description>
+      <guid isPermaLink="false">changelog-inference-hooks-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Compliance teams can now get transcripts of Cowork sessions started on web or mobile</title>
+      <link>https://claude.com/changelog/compliance-api-cowork-cloud-sessions</link>
+      <description>Claude Enterprise organizations can retrieve transcripts of Cowork sessions started on web or mobile. In beta.</description>
+      <guid isPermaLink="false">changelog-compliance-api-cowork-cloud-sessions</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP's fifth spec release lets servers run on serverless and edge infrastructure</title>
+      <link>https://claude.com/changelog/mcp-2026-07-28</link>
+      <description>The fifth MCP spec release brings a stateless core, a versioned extensions framework, and hardened authorization.</description>
+      <guid isPermaLink="false">changelog-mcp-2026-07-28</guid>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Let the API pick the fallback model after a refusal</title>
+      <link>https://claude.com/changelog/fallbacks-default-mode</link>
+      <description>The fallbacks parameter gains a default mode that applies our recommended fallback models by refusal category.</description>
+      <guid isPermaLink="false">changelog-fallbacks-default-mode</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Add or remove tools mid-conversation and keep your cache</title>
+      <link>https://claude.com/changelog/mid-conversation-tool-changes-beta</link>
+      <description>A new beta lets you change a conversation's tool list from one turn to the next without losing the prompt cache.</description>
+      <guid isPermaLink="false">changelog-mid-conversation-tool-changes-beta</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast mode now runs on Claude Opus 5</title>
+      <link>https://claude.com/changelog/fast-mode-opus-5</link>
+      <description>Fast mode now runs on Claude Opus 5 at $10 and $50 per million tokens. Fast mode requests to Opus 4.7 now return an error. Opus 4.7 still works at standard speed.</description>
+      <guid isPermaLink="false">changelog-fast-mode-opus-5</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5</title>
+      <link>https://claude.com/changelog/claude-opus-5</link>
+      <description>Claude Opus 5 comes close to Claude Fable 5 at half the price, costs the same as Opus 4.8, and is the new default on Max.</description>
+      <guid isPermaLink="false">changelog-claude-opus-5</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Three new role-based Claude certifications</title>
+      <link>https://claude.com/changelog/claude-certifications</link>
+      <description>Three new role-based Claude certifications are now available to Claude Partner Network members, joining Claude Certified Architect: Foundations.</description>
+      <guid isPermaLink="false">changelog-claude-certifications</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Voice mode now runs on Claude Opus and Claude Sonnet and reaches your tools</title>
+      <link>https://claude.com/changelog/voice-mode-models-tools-languages</link>
+      <description>Pick Claude Opus, Sonnet, or Haiku in voice mode, use connected tools like Gmail and Slack, and speak in more languages.</description>
+      <guid isPermaLink="false">changelog-voice-mode-models-tools-languages</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vulnerability scanning in Claude Code</title>
+      <link>https://claude.com/changelog/claude-security-plugin-beta</link>
+      <description>Claude Security now runs in Claude Code as a beta plugin that finds and verifies vulnerabilities, then drafts patches for you to apply.</description>
+      <guid isPermaLink="false">changelog-claude-security-plugin-beta</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <category>Claude Security</category>
+      <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Explore the Anthropic Economic Index from inside Claude</title>
+      <link>https://claude.com/changelog/economic-index-connector</link>
+      <description>A new connector lets anyone ask Claude how AI is being used across occupations, tasks, and places.</description>
+      <guid isPermaLink="false">changelog-economic-index-connector</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Record a skill in Claude Cowork</title>
+      <link>https://claude.com/changelog/record-a-skill</link>
+      <description>You can now record your screen in Claude Cowork while you do a task, and Claude turns the recording into a skill that repeats your steps.</description>
+      <guid isPermaLink="false">changelog-record-a-skill</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Team plans start at two seats</title>
+      <link>https://claude.com/changelog/team-plan-two-seats</link>
+      <description>You can now buy a new Team plan with as few as two seats, down from five, so a small team can get a business plan.</description>
+      <guid isPermaLink="false">changelog-team-plan-two-seats</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Approve 1Password sign-ins for Claude's browser tasks</title>
+      <link>https://claude.com/changelog/1password-for-claude</link>
+      <description>In beta on Mac, Claude can now use logins stored in 1Password to finish browser tasks that need a sign-in, without seeing the password.</description>
+      <guid isPermaLink="false">changelog-1password-for-claude</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Screen reader mode for Claude Code</title>
+      <link>https://claude.com/changelog/claude-code-screen-reader-mode</link>
+      <description>Opt in to plain-text rendering built for screen reader users, with a flag, an environment variable, or a setting.</description>
+      <guid isPermaLink="false">changelog-claude-code-screen-reader-mode</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Teachers is free for verified US K-12 educators</title>
+      <link>https://claude.com/changelog/claude-for-teachers</link>
+      <description>Verified teachers get premium Claude capabilities, teaching skills, and curricula mapped to standards in all 50 states.</description>
+      <guid isPermaLink="false">changelog-claude-for-teachers</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manage Claude Enterprise members with the Admin API</title>
+      <link>https://claude.com/changelog/admin-api-enterprise-user-management</link>
+      <description>List and look up members, change roles, send invites, and manage groups by API. In beta for all Enterprise orgs.</description>
+      <guid isPermaLink="false">changelog-admin-api-enterprise-user-management</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>HIPAA configuration is now self-serve</title>
+      <link>https://claude.com/changelog/hipaa-self-serve</link>
+      <description>Eligible admins on Claude Enterprise and the Claude Platform can review the BAA and enable HIPAA settings in one flow.</description>
+      <guid isPermaLink="false">changelog-hipaa-self-serve</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude's memory is now a set of entries, not a daily summary</title>
+      <link>https://claude.com/changelog/memory-as-entries</link>
+      <description>Claude now keeps what it remembers as separate entries, sorted by category, and updates them as you talk.</description>
+      <guid isPermaLink="false">changelog-memory-as-entries</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>See a monthly recap of how you use Claude</title>
+      <link>https://claude.com/changelog/monthly-recap-and-break-reminders</link>
+      <description>Reflect shows your topics, busiest day, and working patterns, and you can now set break reminders and quiet hours.</description>
+      <guid isPermaLink="false">changelog-monthly-recap-and-break-reminders</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Set an expiration date on API keys</title>
+      <link>https://claude.com/changelog/api-key-expiration</link>
+      <description>When you create an API key or Admin API key in the Claude Console, pick a preset expiration, a custom duration, or Never.</description>
+      <guid isPermaLink="false">changelog-api-key-expiration</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Microsoft 365 connector can now write, not just search</title>
+      <link>https://claude.com/changelog/microsoft-365-connector-write-tools</link>
+      <description>Claude can now send email, manage calendar events, and update files in OneDrive and SharePoint, with write tools turned on.</description>
+      <guid isPermaLink="false">changelog-microsoft-365-connector-write-tools</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code and Cowork are now available in Claude for Government</title>
+      <link>https://claude.com/changelog/claude-for-government-desktop-beta</link>
+      <description>Both are now in public beta in Claude for Government Desktop, delivered through a FedRAMP High authorized environment.</description>
+      <guid isPermaLink="false">changelog-claude-for-government-desktop-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Cowork is now available on web and mobile</title>
+      <link>https://claude.com/changelog/cowork-on-web-and-mobile</link>
+      <description>Cowork sessions now run remotely, in beta, so work continues when you close your laptop. Max plans come first.</description>
+      <guid isPermaLink="false">changelog-cowork-on-web-and-mobile</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>More visibility and control over Claude spend for admins</title>
+      <link>https://claude.com/changelog/enterprise-spend-analytics-and-alerts</link>
+      <description>Enterprise admins get usage and cost by group and user, new Claude Code value and usage tabs, and spend alerts.</description>
+      <guid isPermaLink="false">changelog-enterprise-spend-analytics-and-alerts</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enterprise admins can now control model access for their team</title>
+      <link>https://claude.com/changelog/model-entitlements-and-defaults</link>
+      <description>Model entitlements, in beta, control which models and effort levels are available. Admins can also set a default.</description>
+      <guid isPermaLink="false">changelog-model-entitlements-and-defaults</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Desktop is now available on Linux</title>
+      <link>https://claude.com/changelog/claude-desktop-linux-beta</link>
+      <description>Claude Desktop is now in beta on Ubuntu and Debian, with chat, Claude Cowork, and Claude Code in one app.</description>
+      <guid isPermaLink="false">changelog-claude-desktop-linux-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Sonnet 5</title>
+      <link>https://claude.com/changelog/claude-sonnet-5</link>
+      <description>Our most agentic Sonnet yet comes close to Claude Opus 4.8 at a lower price, and is the default on Free and Pro.</description>
+      <guid isPermaLink="false">changelog-claude-sonnet-5</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Science is now available in beta</title>
+      <link>https://claude.com/changelog/claude-science-beta</link>
+      <description>A new app brings together the tools researchers use most, produces auditable artifacts, and runs jobs on your compute.</description>
+      <guid isPermaLink="false">changelog-claude-science-beta</guid>
+      <category>Beta</category>
+      <category>Claude Science</category>
+      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude in Microsoft Foundry is now generally available</title>
+      <link>https://claude.com/changelog/claude-in-microsoft-foundry-generally-available</link>
+      <description>Claude models now run hosted on Azure, with Azure authentication, billing, and governance, and a US data zone.</description>
+      <guid isPermaLink="false">changelog-claude-in-microsoft-foundry-ga</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manage Claude Code deployments on your cloud provider with the Claude apps gateway</title>
+      <link>https://claude.com/changelog/claude-apps-gateway</link>
+      <description>The self-hosted Claude apps gateway adds SSO login, central policy, role-based access, and per-user cost tracking.</description>
+      <guid isPermaLink="false">changelog-claude-apps-gateway</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Higher API rate limits and three simpler usage tiers</title>
+      <link>https://claude.com/changelog/api-rate-limits-raised</link>
+      <description>Claude Sonnet and Haiku limits now match Claude Opus at every tier, and the usage tiers are now Start, Build, and Scale.</description>
+      <guid isPermaLink="false">changelog-api-rate-limits-raised</guid>
+      <category>Claude Platform</category>
+      <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Admins can now require a verified device for Remote Control in Claude Code</title>
+      <link>https://claude.com/changelog/trusted-devices-remote-control</link>
+      <description>Team and Enterprise admins can now make members verify a device before they view or steer local Claude Code sessions remotely.</description>
+      <guid isPermaLink="false">changelog-trusted-devices-remote-control</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Tag is now available in beta</title>
+      <link>https://claude.com/changelog/claude-tag-beta</link>
+      <description>Team and Enterprise customers can tag @Claude in Slack channels and delegate work to it. Now in beta.</description>
+      <guid isPermaLink="false">changelog-claude-tag-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The full Claude Desktop app is now available on AWS, Google Cloud, and Microsoft Foundry</title>
+      <link>https://claude.com/changelog/claude-desktop-on-your-cloud</link>
+      <description>Organizations on AWS, Google Cloud, and Microsoft Foundry now get chat, Cowork, and Claude Code in one desktop app.</description>
+      <guid isPermaLink="false">changelog-claude-desktop-on-your-cloud</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 22 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manage spend limits through the Claude Enterprise Admin API</title>
+      <link>https://claude.com/changelog/spend-limits-api</link>
+      <description>Spend limits in the Claude Enterprise Admin API are now generally available, so admins can set member limits and approve or deny requests for more.</description>
+      <guid isPermaLink="false">changelog-spend-limits-api</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Give teams access to connectors automatically through your identity provider</title>
+      <link>https://claude.com/changelog/enterprise-managed-authorization-beta</link>
+      <description>Admins authorize a connector once and teams get access on first login through their IdP groups. Okta comes first.</description>
+      <guid isPermaLink="false">changelog-enterprise-managed-auth-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code can turn its work into shareable artifacts</title>
+      <link>https://claude.com/changelog/claude-code-artifacts-beta</link>
+      <description>Capture a session as a live web page, like a PR walkthrough or a dashboard, that updates as the work moves on.</description>
+      <guid isPermaLink="false">changelog-claude-code-artifacts-beta</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Design now follows your design system</title>
+      <link>https://claude.com/changelog/claude-design-design-systems</link>
+      <description>Claude Design keeps to your components across projects, edits on the canvas, and hands off to Claude Code.</description>
+      <guid isPermaLink="false">changelog-claude-design-design-systems</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Customer-managed encryption keys for Claude Enterprise</title>
+      <link>https://claude.com/changelog/customer-managed-keys-claude-enterprise</link>
+      <description>Eligible Claude Enterprise organizations can now encrypt certain new Claude data at rest with a key they hold in their own cloud account.</description>
+      <guid isPermaLink="false">changelog-cmek-claude-enterprise</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Enterprise adds US-only inference</title>
+      <link>https://claude.com/changelog/us-only-inference-enterprise</link>
+      <description>Claude Enterprise organizations on usage-based plans can now keep inference in the US with a self-serve setting.</description>
+      <guid isPermaLink="false">changelog-us-only-inference-enterprise</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Sonnet 4 and Claude Opus 4 are now retired</title>
+      <link>https://claude.com/changelog/sonnet-4-and-opus-4-retired</link>
+      <description>Requests to Claude Sonnet 4 and Claude Opus 4 on the Claude API now return an error.</description>
+      <guid isPermaLink="false">changelog-sonnet-4-and-opus-4-retired</guid>
+      <category>Deprecated</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 15 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Highlight part of a draft and Claude edits it right there</title>
+      <link>https://claude.com/changelog/edit-drafts-in-place</link>
+      <description>Drafts open beside your chat. Mark the part you want changed, type the change, and Claude edits that spot.</description>
+      <guid isPermaLink="false">changelog-edit-drafts-in-place</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Access Transparency is now available</title>
+      <link>https://claude.com/changelog/access-transparency</link>
+      <description>Eligible organizations can now request Access Transparency, which records an event when Anthropic personnel read retained Claude Messages API and Claude Code content.</description>
+      <guid isPermaLink="false">changelog-access-transparency</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Run Claude Managed Agents on a schedule</title>
+      <link>https://claude.com/changelog/managed-agents-scheduled-deployments</link>
+      <description>Scheduled deployments start a new agent session on a cron schedule, with no scheduler for you to build or host.</description>
+      <guid isPermaLink="false">changelog-managed-agents-scheduled-deployments</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Fable 5 and Claude Mythos 5</title>
+      <link>https://claude.com/changelog/claude-fable-5-and-mythos-5</link>
+      <description>Claude Fable 5 is our most capable model open to all customers. Claude Mythos 5 goes to Project Glasswing participants.</description>
+      <guid isPermaLink="false">changelog-claude-fable-5-and-mythos-5</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>See how your connector performs across Claude</title>
+      <link>https://claude.com/changelog/connector-observability-beta</link>
+      <description>Published connectors get a dashboard for adoption, errors, and latency, and you can submit to the directory in-app.</description>
+      <guid isPermaLink="false">changelog-connector-observability-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 08 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Enterprise per-seat activation credits</title>
+      <link>https://claude.com/changelog/enterprise-activation-credits</link>
+      <description>Eligible new Claude Code and Claude Cowork users on usage-based Claude Enterprise plans now get $1,000 in usage credits each.</description>
+      <guid isPermaLink="false">changelog-enterprise-activation-promo</guid>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Grant admin permissions without making someone an Owner</title>
+      <link>https://claude.com/changelog/custom-roles-admin-permissions</link>
+      <description>Custom roles on Enterprise plans can now give members access to specific admin areas, like billing or privacy.</description>
+      <guid isPermaLink="false">changelog-custom-roles-admin-permissions</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Customer-managed encryption keys are now available on the Claude Platform</title>
+      <link>https://claude.com/changelog/customer-managed-keys-claude-platform</link>
+      <description>Customer-managed encryption keys (CMEK) are now generally available, so eligible Claude Platform organizations can encrypt certain stored data with a key they control.</description>
+      <guid isPermaLink="false">changelog-cmek-claude-platform</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Plugins are now available in chat</title>
+      <link>https://claude.com/changelog/plugins-in-chat</link>
+      <description>Plugins now appear in chat on the web and in the Chat tab of Claude Desktop.</description>
+      <guid isPermaLink="false">changelog-plugins-in-chat</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Change instructions mid-conversation and keep your cache</title>
+      <link>https://claude.com/changelog/mid-conversation-system-messages</link>
+      <description>Send system messages after a user turn, so instructions can change in a long session without losing cache hits.</description>
+      <guid isPermaLink="false">changelog-mid-conversation-system-messages</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Refusal responses now say why</title>
+      <link>https://claude.com/changelog/refusal-stop-details</link>
+      <description>A refusal response returns a category and an explanation, so your app can route each kind.</description>
+      <guid isPermaLink="false">changelog-refusal-stop-details</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Control connector access with custom roles</title>
+      <link>https://claude.com/changelog/custom-roles-connector-permissions</link>
+      <description>Enterprise admins can decide which connectors, and which tools on each connector, every custom role can use.</description>
+      <guid isPermaLink="false">changelog-custom-roles-connector-permissions</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast mode for Claude Opus 4.8 is three times less expensive</title>
+      <link>https://claude.com/changelog/fast-mode-opus-4-8</link>
+      <description>Claude Opus 4.8 runs at 2.5x speed in fast mode, at a third of what fast mode cost on earlier models.</description>
+      <guid isPermaLink="false">changelog-fast-mode-opus-4-8</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dynamic workflows let Claude Code run hundreds of subagents</title>
+      <link>https://claude.com/changelog/claude-code-dynamic-workflows</link>
+      <description>Claude writes its own orchestration script, fans a big job out to parallel subagents, and checks the work first.</description>
+      <guid isPermaLink="false">changelog-claude-code-dynamic-workflows</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 4.8</title>
+      <link>https://claude.com/changelog/claude-opus-4-8</link>
+      <description>Claude Opus 4.8 improves on Opus 4.7 in coding, agentic work, reasoning, and knowledge work, at the same price.</description>
+      <guid isPermaLink="false">changelog-claude-opus-4-8</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>See how many output tokens went to thinking</title>
+      <link>https://claude.com/changelog/thinking-tokens-in-usage</link>
+      <description>Messages API responses now break thinking tokens out of the output tokens you are billed for.</description>
+      <guid isPermaLink="false">changelog-thinking-tokens-in-usage</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing integrations with 28 security and compliance tools</title>
+      <link>https://claude.com/changelog/compliance-api-partner-integrations</link>
+      <description>New Compliance API integrations let IT and security teams govern Claude like the rest of their stack.</description>
+      <guid isPermaLink="false">changelog-compliance-api-partner-integrations</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 21 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP tunnels are now available as a research preview</title>
+      <link>https://claude.com/changelog/mcp-tunnels-research-preview</link>
+      <description>A research preview lets you connect Claude to MCP servers that live inside your private network.</description>
+      <guid isPermaLink="false">changelog-mcp-tunnels-research-preview</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Self-hosted sandboxes for tool execution in Claude Managed Agents</title>
+      <link>https://claude.com/changelog/managed-agents-self-hosted-sandboxes</link>
+      <description>Claude Managed Agents can now run tools in a sandbox you control, in public beta, so tool execution runs in an environment you configure.</description>
+      <guid isPermaLink="false">changelog-managed-agents-self-hosted-sandboxes</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Small Business is now available</title>
+      <link>https://claude.com/changelog/claude-for-small-business</link>
+      <description>One toggle puts Claude to work in QuickBooks, PayPal, HubSpot, Canva, Docusign, Google Workspace, and Microsoft 365.</description>
+      <guid isPermaLink="false">changelog-claude-for-small-business</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cache diagnostics tells you why a prompt cache missed</title>
+      <link>https://claude.com/changelog/cache-diagnostics-beta</link>
+      <description>A new public beta reports where your prompt diverged from the previous turn, so a cache miss is no longer a guess.</description>
+      <guid isPermaLink="false">changelog-cache-diagnostics-beta</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude now connects to legal software with 20+ connectors and 12 plugins</title>
+      <link>https://claude.com/changelog/legal-connectors-and-plugins</link>
+      <description>New connectors reach the legal software stack, and 12 practice-area plugins package the tasks lawyers run most.</description>
+      <guid isPermaLink="false">changelog-legal-connectors-and-plugins</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 12 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fast mode now supports Claude Opus 4.7</title>
+      <link>https://claude.com/changelog/fast-mode-opus-4-7</link>
+      <description>The fast mode research preview adds Claude Opus 4.7, with the same pricing, rate limits, and access as on Opus 4.6.</description>
+      <guid isPermaLink="false">changelog-fast-mode-opus-4-7</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 12 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Set a goal and Claude Code keeps working until it is met</title>
+      <link>https://claude.com/changelog/claude-code-goal-command</link>
+      <description>The new /goal command takes a completion condition and keeps Claude looping across turns until it is true.</description>
+      <guid isPermaLink="false">changelog-claude-code-goal-command</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agent view is now available in Claude Code</title>
+      <link>https://claude.com/changelog/claude-code-agent-view</link>
+      <description>Run several Claude Code sessions in parallel, send them to the background, and see which ones need you, from one screen in the Claude Code CLI.</description>
+      <guid isPermaLink="false">changelog-claude-code-agent-view</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Platform on AWS is now generally available</title>
+      <link>https://claude.com/changelog/claude-platform-on-aws</link>
+      <description>Get the full set of Claude Platform features with AWS authentication, billing, and commitment retirement.</description>
+      <guid isPermaLink="false">changelog-claude-platform-on-aws</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Enterprise Analytics API now reports cost</title>
+      <link>https://claude.com/changelog/analytics-api-cost-beta</link>
+      <description>Admins of Claude Enterprise organizations on consumption plans can now pull token usage and USD cost through four new Analytics API endpoints, in public beta.</description>
+      <guid isPermaLink="false">changelog-analytics-api-cost-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Excel, PowerPoint, and Word are now generally available</title>
+      <link>https://claude.com/changelog/claude-for-excel-powerpoint-word-generally-available</link>
+      <description>The three add-ins leave beta, Claude for Outlook enters public beta, and one conversation carries across all four.</description>
+      <guid isPermaLink="false">changelog-claude-for-microsoft-365-ga</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 07 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Build self-improving agents with dreaming in Claude Managed Agents</title>
+      <link>https://claude.com/changelog/managed-agents-dreaming-preview</link>
+      <description>Claude Managed Agents can now use dreaming to review past sessions and saved memory, remove duplicates and outdated notes, and find patterns that help agents improve, in research preview.</description>
+      <guid isPermaLink="false">changelog-managed-agents-dreaming-preview</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Managed Agents can now delegate to specialist agents and grade the work</title>
+      <link>https://claude.com/changelog/managed-agents-multiagent-outcomes</link>
+      <description>A lead agent can now delegate to specialists, and a separate grader can hold the work to a rubric you write.</description>
+      <guid isPermaLink="false">changelog-managed-agents-multiagent-outcomes</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ten ready-to-run agents for financial services</title>
+      <link>https://claude.com/changelog/financial-services-agent-templates</link>
+      <description>Agent templates for pitchbooks, KYC screening, month-end close, and more, as plugins or Claude Managed Agents cookbooks.</description>
+      <guid isPermaLink="false">changelog-financial-services-agent-templates</guid>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Authenticate to the Claude API without static keys</title>
+      <link>https://claude.com/changelog/workload-identity-federation</link>
+      <description>Workload Identity Federation swaps long-lived API keys for short-lived tokens from your own identity provider.</description>
+      <guid isPermaLink="false">changelog-workload-identity-federation</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 04 May 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Security is now available in public beta for Enterprise</title>
+      <link>https://claude.com/changelog/claude-security-public-beta</link>
+      <description>Scan your code for vulnerabilities and get proposed fixes, now open to every Claude Enterprise organization.</description>
+      <guid isPermaLink="false">changelog-claude-security-public-beta</guid>
+      <category>Beta</category>
+      <category>Claude Security</category>
+      <pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>New connectors for Blender, Adobe, Ableton, and other creative tools</title>
+      <link>https://claude.com/changelog/creative-tool-connectors</link>
+      <description>Claude now works alongside Ableton, Adobe, Affinity, Autodesk Fusion, Blender, Resolume, SketchUp, and Splice.</description>
+      <guid isPermaLink="false">changelog-creative-tool-connectors</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 28 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Analytics Chat is now generally available</title>
+      <link>https://claude.com/changelog/analytics-chat</link>
+      <description>On the Enterprise plan, you can now ask Claude plain-language questions about your organization's usage and get back a chart, table, or stat card.</description>
+      <guid isPermaLink="false">changelog-analytics-chat</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fifteen everyday apps now connect to Claude</title>
+      <link>https://claude.com/changelog/everyday-connectors</link>
+      <description>Connect AllTrails, Instacart, Spotify, Uber, and eleven more of the apps you use outside work, on every plan.</description>
+      <guid isPermaLink="false">changelog-everyday-connectors</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Memory is now available on Claude Managed Agents</title>
+      <link>https://claude.com/changelog/managed-agents-memory-beta</link>
+      <description>Agents built on Claude Managed Agents can now keep what they learn in one session and use it in the next.</description>
+      <guid isPermaLink="false">changelog-managed-agents-memory-beta</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

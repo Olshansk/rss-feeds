@@ -61,6 +61,11 @@ feeds:
     type: requests
     blog_url: https://claude.com/resources/articles
 
+  claude_changelog:
+    script: claude_changelog.py
+    type: requests
+    blog_url: https://claude.com/changelog
+
   cohere:
     script: cohere_blog.py
     type: requests

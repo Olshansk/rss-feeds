@@ -131,5 +131,12 @@
     "fixture": "dagster.html",
     "title": "The Data Plane Is Yours",
     "date": "2026-09-08"
+  },
+  {
+    "module": "claude_changelog",
+    "parser": "parse_posts",
+    "fixture": "claude_changelog.html",
+    "title": "Inference hooks can now check uploaded files",
+    "date": "2026-12-04"
   }
 ]
