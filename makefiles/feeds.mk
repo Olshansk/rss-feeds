@@ -180,6 +180,13 @@ feeds_claude_full: ## Generate RSS feed for Claude Blog (full reset)
 	$(Q)uv run feed_generators/claude_blog.py --full
 	$(call print_success,Claude Blog feed generated - full reset)
 
+.PHONY: feeds_claude_changelog
+feeds_claude_changelog: ## Generate RSS feed for Claude Changelog
+	$(call check_venv)
+	$(call print_info,Generating Claude Changelog feed)
+	$(Q)uv run feed_generators/claude_changelog.py
+	$(call print_success,Claude Changelog feed generated)
+
 
 .PHONY: feeds_cursor
 feeds_cursor: ## Generate RSS feed for Cursor Blog (incremental)
