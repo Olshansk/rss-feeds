@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:16:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:02:44 +0000</lastBuildDate>
     <item>
       <title>Inference hooks can now check uploaded files</title>
       <link>https://claude.com/changelog/inference-hooks-check-uploaded-files</link>
@@ -17,6 +17,16 @@
       <category>Beta</category>
       <category>Claude</category>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manage the Claude Platform with Terraform</title>
+      <link>https://claude.com/changelog/manage-claude-platform-with-terraform</link>
+      <description>The Anthropic Terraform provider is now available in beta, so you can manage Claude Platform resources as code.</description>
+      <guid isPermaLink="false">changelog-manage-claude-platform-with-terraform</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Control mobile app access for your organization</title>
@@ -2212,6 +2222,15 @@
       <category>Claude Platform</category>
       <category>Claude Code</category>
       <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Call Claude from Apple's Foundation Models framework</title>
+      <link>https://claude.com/changelog/claude-in-apple-foundation-models</link>
+      <description>A new Swift package, in beta, puts Claude behind the same API as Apple's on-device model.</description>
+      <guid isPermaLink="false">changelog-claude-in-apple-foundation-models</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Run Claude Managed Agents on a schedule</title>
