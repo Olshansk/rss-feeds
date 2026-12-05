@@ -13,7 +13,15 @@
       <link>https://www.anthropic.com/news</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:43:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:34:25 +0000</lastBuildDate>
+    <item>
+      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <description>We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <category>News</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Joint statement on transition to post-quantum cryptography</title>
       <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
