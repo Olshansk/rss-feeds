@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:03:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:07:54 +0000</lastBuildDate>
     <item>
       <title>Expanding AI access for California’s public servants</title>
       <link>https://openai.com/index/expanding-ai-access-california-government</link>
@@ -16,6 +16,14 @@
       <guid isPermaLink="false">https://openai.com/index/expanding-ai-access-california-government</guid>
       <category>Global Affairs</category>
       <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sierra completes 3 months of work in 2 days with Codex</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
+      <category>Startup</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
