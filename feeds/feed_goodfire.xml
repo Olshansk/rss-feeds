@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:13:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:03:41 +0000</lastBuildDate>
+    <item>
+      <title>Frontier safety monitors for Kimi K3.1 Pro</title>
+      <link>https://www.goodfire.com/research/kimi-k3-1-monitors</link>
+      <description>We’re releasing a suite of efficient safety monitors for Kimi K3.1 Pro, alongside open-source inference tools to serve them. These monitors prevent more than 95% of misuse violations, at a cost of just 1.2% compute overhead. External red-teaming by FAR.AI found that our monitors decreased universal jailbreaks against Kimi from 138 to zero.</description>
+      <guid isPermaLink="false">https://www.goodfire.com/research/kimi-k3-1-monitors</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Building stronger biological reasoning models</title>
       <link>https://www.goodfire.com/research/building-stronger-biological-reasoning-models</link>
