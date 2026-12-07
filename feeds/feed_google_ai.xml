@@ -8,11 +8,11 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:03:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:03:45 +0000</lastBuildDate>
     <item>
       <title>Longitudinal simulations for evaluating AI health agents</title>
       <link>https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/cover_image.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Testing personal AI agents across simulated weeks and months with stateful simulated users and agentic judges.&lt;br&gt;Meta description: Learn how we evaluate personal AI health agents across simulated weeks and months using virtual clocks, stateful simulated personas, and code-blind agentic judges.</description>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/cover_image.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.</description>
       <guid isPermaLink="false">https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</guid>
       <category>AI</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
