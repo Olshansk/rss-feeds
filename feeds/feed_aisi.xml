@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:03:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:03:04 +0000</lastBuildDate>
+    <item>
+      <title>What have we learnt about how AI systems can influence people?</title>
+      <link>https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people</link>
+      <description>We bring together two years of AISI research on how AI can influence people’s beliefs and actions, and the risks this could pose.</description>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Technical primer: The monitorability of frontier AI systems</title>
       <link>https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems</link>
@@ -700,13 +707,6 @@
       <link>https://www.aisi.gov.uk/blog/fourth-progress-report</link>
       <description>Since February, we released our first technical blog post, published the International Scientific Report on the Safety of Advanced AI, open-sourced our testing platform Inspect, announced our San Francisco office, announced a partnership with the Canadian AI Safety Institute, grew our technical team to &gt;30 researchers and appointed Jade Leung as our Chief Technology Officer.</description>
       <guid isPermaLink="false">https://www.aisi.gov.uk/blog/fourth-progress-report</guid>
-      <pubDate>Mon, 20 May 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Advanced AI evaluations at AISI: May update</title>
-      <link>https://www.aisi.gov.uk/blog/advanced-ai-evaluations-may-update</link>
-      <description>We tested leading AI models for cyber, chemical, biological, and agent capabilities and safeguards effectiveness. Our first technical blog post shares a snapshot of our methods and results.</description>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/advanced-ai-evaluations-may-update</guid>
       <pubDate>Mon, 20 May 2024 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:02:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:03:08 +0000</lastBuildDate>
+    <item>
+      <title>How Anthropic's engineers turn ideas into AI agents</title>
+      <link>https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</link>
+      <description>The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.</description>
+      <guid isPermaLink="false">https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents</guid>
+      <category>Best practices</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Containing AI agents with honeytokens</title>
       <link>https://www.anthropic.com/research/honeytokens</link>
@@ -22,7 +30,7 @@
       <link>https://claude.com/resources/articles/understanding-the-business-value-of-claude-code</link>
       <description>We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.</description>
       <guid isPermaLink="false">https://claude.com/blog/understanding-the-business-value-of-claude-code</guid>
-      <category>Blog</category>
+      <category>Insights</category>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
