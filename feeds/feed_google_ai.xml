@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:03:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:03:22 +0000</lastBuildDate>
+    <item>
+      <title>Longitudinal simulations for evaluating AI health agents</title>
+      <link>https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/cover_image.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Testing personal AI agents across simulated weeks and months with stateful simulated users and agentic judges.&lt;br&gt;Meta description: Learn how we evaluate personal AI health agents across simulated weeks and months using virtual clocks, stateful simulated personas, and code-blind agentic judges.</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</guid>
+      <category>AI</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Catch token misuse with Agent Anomaly Detection</title>
       <link>https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/</link>
@@ -80,14 +88,6 @@
       <guid isPermaLink="false">https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/</guid>
       <category>AI</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs</title>
-      <link>https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Ai-1-meta_4.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO) and asynchronous vLLM rollouts, the approach significantly improves complex reasoning and tool compliance in interactive environments.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/</guid>
-      <category>AI</category>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

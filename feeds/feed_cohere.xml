@@ -13,12 +13,20 @@
       <link>https://cohere.com/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:04:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:03:17 +0000</lastBuildDate>
     <item>
       <title>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</title>
       <link>https://cohere.com/blog/transcribe-2</link>
       <description>More accurate, nuanced audio transcription that runs wherever you need it. Now available in Nano for greater speed and flexibility.</description>
       <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
+      <category>Blog</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Cohere’s AI helps Lemy support frontline workers</title>
+      <link>https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers</link>
+      <description>With Embed and Rerank models behind the scenes, Lemy helps frontline teams stay focused on human care.</description>
+      <guid isPermaLink="false">https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers</guid>
       <category>Blog</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -33,7 +41,7 @@
     <item>
       <title>Sovereign AI in Germany</title>
       <link>https://cohere.com/blog/sovereign-ai-in-germany</link>
-      <description>Learn why sovereign AI matters for German enterprises, how regulations shape AI adoption, and how Cohere enables greater control over AI deployment.</description>
+      <description>Sovereign AI in Germany</description>
       <guid isPermaLink="false">https://cohere.com/blog/sovereign-ai-in-germany</guid>
       <category>Blog</category>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
