@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 18:03:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:03:13 +0000</lastBuildDate>
+    <item>
+      <title>Airflow 3 has assets now. What’s still different about Dagster?</title>
+      <link>https://dagster.io/blog/airflow-3-assets-vs-dagster</link>
+      <description>Run the same orders pipeline in Airflow 3 and Dagster. See where a late batch and a failed dbt test show up, then safely repair one day of data.</description>
+      <guid isPermaLink="false">https://dagster.io/blog/airflow-3-assets-vs-dagster</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Pay for Dagster with the Snowflake Commitment You Already Have</title>
       <link>https://dagster.io/blog/dagster-snowflake-marketplace</link>
@@ -600,6 +607,7 @@
     <item>
       <title>Announcing 4 New Integrations: Dagster + Your Favorite BI Tools</title>
       <link>https://dagster.io/blog/dagster-power-bi</link>
+      <description>Announcing 4 New Integrations: Dagster + Your Favorite BI Tools</description>
       <guid isPermaLink="false">https://dagster.io/blog/dagster-power-bi</guid>
       <pubDate>Thu, 14 Nov 2024 00:00:00 +0000</pubDate>
     </item>
