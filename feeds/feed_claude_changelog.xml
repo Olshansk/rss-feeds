@@ -8,7 +8,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:03:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:02:46 +0000</lastBuildDate>
+    <item>
+      <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
+      <link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
+      <description>We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.</description>
+      <guid isPermaLink="false">changelog-cyber-safeguards-cryptanalysis</guid>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Tag now supports read-only GitHub access</title>
       <link>https://claude.com/changelog/claude-tag-read-only-github-access</link>
@@ -63,6 +73,14 @@
       <category>Beta</category>
       <category>Claude</category>
       <category>Claude Science</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude via AWS AI Factories is now available</title>
+      <link>https://claude.com/changelog/claude-via-aws-ai-factories</link>
+      <description>Enterprises in approved geographies can now run Claude in their own data center, so inputs and outputs stay on premises.</description>
+      <guid isPermaLink="false">changelog-claude-via-aws-ai-factories</guid>
+      <category>Claude Platform</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1135,6 +1153,16 @@
       <category>Claude</category>
       <category>Claude Code</category>
       <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Tag now works in group DMs</title>
+      <link>https://claude.com/changelog/claude-tag-group-dms</link>
+      <description>You can now add Claude to a Slack group DM and share a task with a few people without creating a channel.</description>
+      <guid isPermaLink="false">changelog-claude-tag-group-dms</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Tag</category>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>You can now customize what Claude Code does with mods</title>
