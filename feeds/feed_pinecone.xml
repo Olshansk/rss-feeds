@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:35:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:36:07 +0000</lastBuildDate>
+    <item>
+      <title>pg_pinecone now deploys on Render in one click</title>
+      <link>https://www.pinecone.io/blog/pg-pinecone-render/</link>
+      <description>pg_pinecone now deploys on Render in one click</description>
+      <guid isPermaLink="false">https://www.pinecone.io/blog/pg-pinecone-render/</guid>
+      <category>Product</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Our data plane doesn't run on Postgres anymore</title>
       <link>https://www.pinecone.io/blog/postgres-to-foundationdb/</link>
