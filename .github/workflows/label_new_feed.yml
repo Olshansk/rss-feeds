@@ -12,11 +12,13 @@ jobs:
       - name: Check PR title
         id: check_title
         run: |
-          if echo '${{ github.event.pull_request.title }}' | grep -q '\[New RSS Feed\]'; then
+          if echo "${PR_TITLE}" | grep -q '\[New RSS Feed\]'; then
             echo "has_tag=true" >> $GITHUB_OUTPUT
           else
             echo "has_tag=false" >> $GITHUB_OUTPUT
           fi
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
 
       - name: Add label
         if: steps.check_title.outputs.has_tag == 'true'
