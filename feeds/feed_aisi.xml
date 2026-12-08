@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:03:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:03:03 +0000</lastBuildDate>
+    <item>
+      <title>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
+      <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
+      <description>Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.</description>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>What have we learnt about how AI systems can influence people?</title>
       <link>https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people</link>
@@ -701,13 +708,6 @@
       <description>As a complement to our empirical evaluations of frontier AI models, AISI is planning a series of collaborations and research projects sketching safety cases for more advanced models than exist today, focusing on risks from loss of control and autonomy. By a safety case, we mean a structured argument that an AI system is safe within a particular training or deployment context.</description>
       <guid isPermaLink="false">https://www.aisi.gov.uk/blog/safety-cases-at-aisi</guid>
       <pubDate>Fri, 23 Aug 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fourth progress report</title>
-      <link>https://www.aisi.gov.uk/blog/fourth-progress-report</link>
-      <description>Since February, we released our first technical blog post, published the International Scientific Report on the Safety of Advanced AI, open-sourced our testing platform Inspect, announced our San Francisco office, announced a partnership with the Canadian AI Safety Institute, grew our technical team to &gt;30 researchers and appointed Jade Leung as our Chief Technology Officer.</description>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/fourth-progress-report</guid>
-      <pubDate>Mon, 20 May 2024 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
