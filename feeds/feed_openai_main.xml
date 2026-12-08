@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:03:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:03:29 +0000</lastBuildDate>
+    <item>
+      <title>Millennium expands access to OpenAI models and expertise</title>
+      <link>https://openai.com/index/millennium-expands-openai-access</link>
+      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
+      <guid isPermaLink="false">https://openai.com/index/millennium-expands-openai-access</guid>
+      <category>Company</category>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
       <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
