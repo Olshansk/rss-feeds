@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:02:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:03:37 +0000</lastBuildDate>
+    <item>
+      <title>Intuit QuickBooks in Claude is now available</title>
+      <link>https://claude.com/changelog/intuit-quickbooks-in-claude</link>
+      <description>You can now add Intuit QuickBooks in Claude, a plugin for categorizing transactions, reconciling accounts, and managing bills in QuickBooks.</description>
+      <guid isPermaLink="false">changelog-intuit-quickbooks-in-claude</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
       <link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
