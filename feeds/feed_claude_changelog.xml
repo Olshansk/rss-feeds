@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:03:13 +0000</lastBuildDate>
     <item>
       <title>IP Allowlist API is now available in beta</title>
       <link>https://claude.com/changelog/ip-allowlist-api-beta</link>
@@ -44,6 +44,16 @@
       <guid isPermaLink="false">changelog-security-center-is-generally-available</guid>
       <category>Generally available</category>
       <category>Claude</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Async tools now keep Claude working</title>
+      <link>https://claude.com/changelog/async-tools-keep-claude-working</link>
+      <description>Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.</description>
+      <guid isPermaLink="false">changelog-async-tools-keep-claude-working</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
