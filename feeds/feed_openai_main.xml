@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:04:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:03:55 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+      <description>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</description>
+      <guid isPermaLink="false">https://openai.com/index/violence-interventions-in-chatgpt</guid>
+      <category>Safety and Alignment</category>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
       <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
