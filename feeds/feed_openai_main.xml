@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:04:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:03:46 +0000</lastBuildDate>
     <item>
       <title>Investing in San Francisco</title>
       <link>https://openai.com/index/investing-in-san-francisco-housing</link>
@@ -24,6 +24,21 @@
       <guid isPermaLink="false">https://openai.com/index/honoring-human-rights-defenders</guid>
       <category>Global Affairs</category>
       <pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Additional privacy information for Australian users</title>
+      <link>https://openai.com/policies/au-privacy-information</link>
+      <description>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</description>
+      <guid isPermaLink="false">https://openai.com/policies/au-privacy-information</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reconstructing molecular structures with AI</title>
+      <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
+      <description>OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</description>
+      <guid isPermaLink="false">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
+      <category>Research</category>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
