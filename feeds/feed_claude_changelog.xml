@@ -8,12 +8,31 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:03:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:03:29 +0000</lastBuildDate>
     <item>
       <title>Compliance API now shows Microsoft Purview sensitivity labels in beta</title>
       <link>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</link>
       <description>In beta, eligible Claude Enterprise organizations can now get the Microsoft Purview sensitivity labels of uploaded files through the Compliance API.</description>
       <guid isPermaLink="false">changelog-compliance-api-sensitivity-labels-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Auto mode for custom tools</title>
+      <link>https://claude.com/changelog/auto-mode-for-custom-tools</link>
+      <description>Custom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.</description>
+      <guid isPermaLink="false">changelog-auto-mode-for-custom-tools</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manage connector requests through the APIs</title>
+      <link>https://claude.com/changelog/admins-can-now-audit-connectors</link>
+      <description>In beta, admins on Enterprise plans can now manage connector requests and list their organization's connectors with the Admin API.</description>
+      <guid isPermaLink="false">changelog-admins-can-now-audit-connectors</guid>
       <category>Beta</category>
       <category>Claude</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
@@ -65,7 +84,7 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Async tools now keep Claude working</title>
+      <title>Async tools let Claude keep working while tools run</title>
       <link>https://claude.com/changelog/async-tools-keep-claude-working</link>
       <description>Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.</description>
       <guid isPermaLink="false">changelog-async-tools-keep-claude-working</guid>
@@ -73,6 +92,15 @@
       <category>Claude Platform</category>
       <category>Claude Managed Agents</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cowork usage tags are now in beta on third-party clouds</title>
+      <link>https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta</link>
+      <description>Admins running Claude Desktop on a third-party cloud can now see usage by Cowork project tag, such as client, in beta.</description>
+      <guid isPermaLink="false">changelog-usage-tags-desktop-third-party-clouds-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Workload Authorization Grant is now available in beta</title>
@@ -124,6 +152,14 @@
       <category>Claude Platform</category>
       <category>Claude Code</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Look is now available in Claude Code for VS Code</title>
+      <link>https://claude.com/changelog/vs-code-new-look</link>
+      <description>The Claude Code extension for VS Code now has a redesigned chat panel and sessions list, on by default for new installs.</description>
+      <guid isPermaLink="false">changelog-vs-code-new-look</guid>
+      <category>Claude Code</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Plugins page is now available on Enterprise plans</title>
@@ -241,6 +277,15 @@
       <category>Generally available</category>
       <category>Claude</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ask Claude from inside an artifact, now in beta</title>
+      <link>https://claude.com/changelog/ask-claude-inside-artifacts-beta</link>
+      <description>You can now ask Claude for changes without leaving an artifact, in a beta rolling out to some Pro, Max, and Ultra accounts.</description>
+      <guid isPermaLink="false">changelog-ask-claude-inside-artifacts-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Plugins page starts rolling out to Team plans</title>
