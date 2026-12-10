@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:03:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:05:17 +0000</lastBuildDate>
+    <item>
+      <title>Towards safer frontier AI development: our first technical best practices</title>
+      <link>https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices</link>
+      <description>Our first version of technical best practices cover monitoring, transparency on AI R&amp;D acceleration and risk documentation for high-stakes activities.</description>
+      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
       <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
@@ -701,13 +708,6 @@
       <description>AISI funded Epoch AI to explore AI researchers’ differing predictions on the automation of AI research and development and their suggestions for how to evaluate relevant capabilities.</description>
       <guid isPermaLink="false">https://www.aisi.gov.uk/blog/interviewing-researchers-on-automation</guid>
       <pubDate>Tue, 27 Aug 2024 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Safety cases at AISI</title>
-      <link>https://www.aisi.gov.uk/blog/safety-cases-at-aisi</link>
-      <description>As a complement to our empirical evaluations of frontier AI models, AISI is planning a series of collaborations and research projects sketching safety cases for more advanced models than exist today, focusing on risks from loss of control and autonomy. By a safety case, we mean a structured argument that an AI system is safe within a particular training or deployment context.</description>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/safety-cases-at-aisi</guid>
-      <pubDate>Fri, 23 Aug 2024 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
