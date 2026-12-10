@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:03:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:03:37 +0000</lastBuildDate>
+    <item>
+      <title>Investing in San Francisco</title>
+      <link>https://openai.com/index/investing-in-san-francisco-housing</link>
+      <description>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</description>
+      <guid isPermaLink="false">https://openai.com/index/investing-in-san-francisco-housing</guid>
+      <category>Company</category>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Honoring human rights defenders</title>
       <link>https://openai.com/index/honoring-human-rights-defenders</link>
