@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:03:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:03:22 +0000</lastBuildDate>
     <item>
       <title>Compliance API now shows Microsoft Purview sensitivity labels in beta</title>
       <link>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</link>
@@ -19,7 +19,7 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Auto mode for custom tools</title>
+      <title>Auto mode for custom tools in Claude Managed Agents</title>
       <link>https://claude.com/changelog/auto-mode-for-custom-tools</link>
       <description>Custom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.</description>
       <guid isPermaLink="false">changelog-auto-mode-for-custom-tools</guid>
@@ -92,6 +92,14 @@
       <category>Claude Platform</category>
       <category>Claude Managed Agents</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Admins can now lock effort level in Claude Code</title>
+      <link>https://claude.com/changelog/lock-effort-level</link>
+      <description>Admins can now lock the effort level for everyone in their organization in Claude Code through managed settings.</description>
+      <guid isPermaLink="false">changelog-lock-effort-level</guid>
+      <category>Claude Code</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Cowork usage tags are now in beta on third-party clouds</title>
@@ -279,6 +287,31 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Claude Mythos 5.2 is now available in AWS GovCloud (US)</title>
+      <link>https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud</link>
+      <description>U.S. public sector security teams can now apply to work with Claude Mythos 5.2 for cyber defense through Amazon Bedrock in AWS GovCloud (US).</description>
+      <guid isPermaLink="false">changelog-claude-mythos-5-2-in-aws-govcloud</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Local code reviews in Claude Code now follow REVIEW.md</title>
+      <link>https://claude.com/changelog/code-review-follows-review-md</link>
+      <description>Local code reviews in Claude Code now follow the review instructions your team keeps in the root REVIEW.md on your repository's default branch.</description>
+      <guid isPermaLink="false">changelog-code-review-follows-review-md</guid>
+      <category>Claude Code</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Local tools are now available in Claude Code cloud sessions</title>
+      <link>https://claude.com/changelog/local-folders-in-cloud-sessions</link>
+      <description>Claude Code cloud sessions can now run commands on your computer, in research preview on Pro, Max, and Ultra plans.</description>
+      <guid isPermaLink="false">changelog-for-claude-code-cloud-sessions</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Ask Claude from inside an artifact, now in beta</title>
       <link>https://claude.com/changelog/ask-claude-inside-artifacts-beta</link>
       <description>You can now ask Claude for changes without leaving an artifact, in a beta rolling out to some Pro, Max, and Ultra accounts.</description>
@@ -454,6 +487,16 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Cyber Verification Program now takes constrained product applications</title>
+      <link>https://claude.com/changelog/cyber-verification-program-constrained-product-applications</link>
+      <description>The Cyber Verification Program (CVP) is accepting constrained product applications for Defense Access. Data retention is required.</description>
+      <guid isPermaLink="false">changelog-cyber-verification-program-constrained-product-applications</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Computer use in beta for Team and Enterprise</title>
       <link>https://claude.com/changelog/computer-use-beta-team-enterprise</link>
       <description>Computer use is rolling out gradually in beta to Team and Enterprise plans, and it stays off until an Owner or Primary Owner turns it on for the organization.</description>
@@ -589,7 +632,7 @@
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Code Mode trims tool output</title>
+      <title>Code Mode trims tool output in Claude Code</title>
       <link>https://claude.com/changelog/claude-code-code-mode</link>
       <description>In Claude Code, Claude can now write JavaScript that calls your tools, including MCP tools, and reads back only what it needs, as an experimental opt-in.</description>
       <guid isPermaLink="false">changelog-claude-code-code-mode</guid>
@@ -826,7 +869,7 @@
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Agents no longer have to resend the whole conversation on every turn</title>
+      <title>Message threads send only new messages each turn</title>
       <link>https://claude.com/changelog/message-threads</link>
       <description>Long conversations and agent loops send smaller requests and get a lower time to first token. In public beta.</description>
       <guid isPermaLink="false">changelog-message-threads</guid>
@@ -1313,6 +1356,14 @@
       <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Claude for Intune is now available</title>
+      <link>https://claude.com/changelog/claude-for-intune</link>
+      <description>Organizations that manage iPhones and iPads with Microsoft Intune can now give employees a managed Claude app on both company and personal devices.</description>
+      <guid isPermaLink="false">changelog-claude-for-intune</guid>
+      <category>Claude</category>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>HIPAA coverage for local Claude Code and Claude Cowork</title>
       <link>https://claude.com/changelog/hipaa-claude-code-cowork-local</link>
       <description>Claude Code and Claude Cowork running locally can now be covered under Anthropic's business associate agreement on HIPAA-ready Enterprise plans, on request.</description>
@@ -1361,7 +1412,7 @@
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Agent security with Claude Managed Agents and NVIDIA</title>
+      <title>Claude Managed Agents now works with NVIDIA OpenShell</title>
       <link>https://claude.com/changelog/managed-agents-nvidia-openshell</link>
       <description>NVIDIA OpenShell can now serve as the runtime for self-hosted sandboxes in Claude Managed Agents (public beta), controlling what an agent can access and do.</description>
       <guid isPermaLink="false">changelog-managed-agents-nvidia-openshell</guid>
@@ -1515,7 +1566,7 @@
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Publish to your organization's library</title>
+      <title>Publish skills and plugins to your organization's library</title>
       <link>https://claude.com/changelog/publish-to-organization-library</link>
       <description>Members on the Team plan can now publish a skill or plugin they built to their organization's library, and the Enterprise plan follows on September 18.</description>
       <guid isPermaLink="false">changelog-publish-to-org</guid>
@@ -1891,7 +1942,7 @@
       <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Computer use is now generally available</title>
+      <title>Computer use tool is now generally available</title>
       <link>https://claude.com/changelog/computer-use-generally-available</link>
       <description>The computer use tool is now out of beta, with a new toolset version.</description>
       <guid isPermaLink="false">changelog-computer-use-ga</guid>
