@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:03:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:03:27 +0000</lastBuildDate>
     <item>
       <title>Accept artifact invites with your existing Claude account</title>
       <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
@@ -185,6 +185,14 @@
       <description>Admins can now lock the effort level for everyone in their organization in Claude Code through managed settings.</description>
       <guid isPermaLink="false">changelog-lock-effort-level</guid>
       <category>Claude Code</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Custom data retention now covers most Cowork scheduled task runs</title>
+      <link>https://claude.com/changelog/retention-covers-scheduled-task-runs</link>
+      <description>Most Claude Cowork scheduled task runs now follow your chat retention period, or your retention period for all data if that's shorter.</description>
+      <guid isPermaLink="false">changelog-retention-covers-scheduled-task-runs</guid>
+      <category>Claude</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1732,6 +1740,14 @@
       <guid isPermaLink="false">changelog-managed-agents-auto-permission-policy</guid>
       <category>Claude Platform</category>
       <category>Claude Managed Agents</category>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Auto-delete idle sessions in Claude Desktop on third-party (3P)</title>
+      <link>https://claude.com/changelog/desktop-3p-session-retention</link>
+      <description>Admins of Claude Desktop on third-party (3P) can now choose how many days idle sessions stay on people's devices before they're deleted.</description>
+      <guid isPermaLink="false">changelog-desktop-3p-session-retention</guid>
+      <category>Claude</category>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
