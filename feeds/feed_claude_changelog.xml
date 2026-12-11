@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 20:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:03:29 +0000</lastBuildDate>
+    <item>
+      <title>Accept artifact invites with your existing Claude account</title>
+      <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
+      <description>You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.</description>
+      <guid isPermaLink="false">changelog-accept-artifact-invites-with-any-account</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Duet is out of research preview</title>
       <link>https://claude.com/changelog/claude-duet-out-of-research-preview</link>
