@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:05:39 +0000</lastBuildDate>
     <item>
       <title>Accept artifact invites with your existing Claude account</title>
       <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
@@ -273,6 +273,15 @@
       <description>Enterprises in approved geographies can now run Claude in their own data center, so inputs and outputs stay on premises.</description>
       <guid isPermaLink="false">changelog-claude-via-aws-ai-factories</guid>
       <category>Claude Platform</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude now saves files to SharePoint and OneDrive faster</title>
+      <link>https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster</link>
+      <description>When Claude saves to SharePoint or OneDrive, the Claude app can now supply the file's contents instead of Claude typing them out, so saves finish sooner.</description>
+      <guid isPermaLink="false">changelog-save-to-microsoft-365-faster</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
