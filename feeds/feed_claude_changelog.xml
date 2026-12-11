@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:02:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:03:28 +0000</lastBuildDate>
+    <item>
+      <title>Dispatch in Claude Cowork is now retired</title>
+      <link>https://claude.com/changelog/dispatch-is-now-retired</link>
+      <description>Dispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time.</description>
+      <guid isPermaLink="false">changelog-dispatch-phases-out-from</guid>
+      <category>Deprecated</category>
+      <category>Claude</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Claude status page uptime now measured by successful requests</title>
       <link>https://claude.com/changelog/status-page-uptime-from-requests</link>
@@ -1658,6 +1667,14 @@
       <category>Claude</category>
       <category>Claude Code</category>
       <category>Claude Platform</category>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Built-in browser now available in Claude Desktop on third-party (3P)</title>
+      <link>https://claude.com/changelog/desktop-3p-built-in-browser</link>
+      <description>Admins can now turn on a built-in browser for Cowork and Code sessions in Claude Desktop on third-party (3P).</description>
+      <guid isPermaLink="false">changelog-desktop-3p-built-in-browser</guid>
+      <category>Claude</category>
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
