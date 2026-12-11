@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:03:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:03:08 +0000</lastBuildDate>
     <item>
       <title>Accept artifact invites with your existing Claude account</title>
       <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
@@ -285,6 +285,14 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>People you share Claude Docs with can now export them</title>
+      <link>https://claude.com/changelog/docs-export-any-access</link>
+      <description>People can now export most Claude Docs you share with them at any access level, including people outside your organization.</description>
+      <guid isPermaLink="false">changelog-docs-export-any-access</guid>
+      <category>Claude</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Claude now saves files to SharePoint and OneDrive faster</title>
       <link>https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster</link>
       <description>When Claude saves to SharePoint or OneDrive, the Claude app can now supply the file's contents instead of Claude typing them out, so saves finish sooner.</description>
@@ -508,6 +516,14 @@
       <description>Claude Ship is now available for GitHub repositories on Team and Enterprise plans. It brings together Code Review, which is already generally available, with PR Steward and Claude Approvals, both in public beta.</description>
       <guid isPermaLink="false">changelog-claude-ship-unblocks-pull-requests</guid>
       <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Code Mode is now available on cloud providers</title>
+      <link>https://claude.com/changelog/code-mode-on-cloud-providers</link>
+      <description>You can now try Code Mode, an experimental feature, in Claude Code terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry, and Claude Platform on AWS.</description>
+      <guid isPermaLink="false">changelog-code-mode-on-cloud-providers</guid>
       <category>Claude Code</category>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
