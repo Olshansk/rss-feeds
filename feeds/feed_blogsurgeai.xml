@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:02:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:02:50 +0000</lastBuildDate>
+    <item>
+      <title>Reward Hacking Starts in the Environment: What Flawed RL Environments Reward</title>
+      <link>https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</link>
+      <description>We trained GLM-5.3 and Nemotron-3.5-Super on flawed RL environments to study how low-quality training data affects model behavior. On public coding benchmarks, 98 of 126 runs with moderate or serious problems still received full marks, revealing how flawed environments can reinforce shortcuts, rule-breaking, and misleading reporting.</description>
+      <guid isPermaLink="false">https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Passing the Tests Isn't the Job: Training GLM 5.3 for Engineering Judgment</title>
       <link>https://www.surgehq.ai/blog/teaching-engineering-judgment-glm-5-3</link>
