@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:03:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:08:54 +0000</lastBuildDate>
     <item>
       <title>Introducing GPT‑6.3 Astra</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
@@ -436,7 +436,7 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Silent Consensus</title>
+      <title>The silent consensus</title>
       <link>https://openai.com/index/the-silent-consensus</link>
       <description>Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.</description>
       <guid isPermaLink="false">https://openai.com/index/the-silent-consensus</guid>
@@ -7948,7 +7948,7 @@
       <link>https://openai.com/index/deep-research-system-card</link>
       <description>This report outlines the safety work carried out prior to releasing deep research including external red teaming, frontier risk evaluations according to our Preparedness Framework, and an overview of the mitigations we built in to address key risk areas.</description>
       <guid isPermaLink="false">https://openai.com/index/deep-research-system-card</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 25 Feb 2025 10:00:00 +0000</pubDate>
     </item>
     <item>
