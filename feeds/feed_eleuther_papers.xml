@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 30 Oct 2026 21:02:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:03:18 +0000</lastBuildDate>
+    <item>
+      <title>When does text encoding matter for language modeling?</title>
+      <link>https://arxiv.org/abs/2611.14459</link>
+      <description>Jang, Arnett, Blevins</description>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.14459</guid>
+      <pubDate>Tue, 10 Nov 2026 18:27:26 +0000</pubDate>
+    </item>
     <item>
       <title>Native Geometry vs. Linear Recoverability: How Alignment Changes Platonic Scaling</title>
       <link>https://arxiv.org/abs/2610.22749</link>
@@ -85,6 +92,13 @@
       <description>Zhou, Salhan, Arnett, and Korhonen</description>
       <guid isPermaLink="false">https://arxiv.org/abs/2608.27115</guid>
       <pubDate>Thu, 27 Aug 2026 13:27:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Skill Issue: Are Skills Language-Invariant in LLMs?</title>
+      <link>https://arxiv.org/abs/2608.25832</link>
+      <description>Cheng, Gaber, Liu, Arnett, Goldman, Tan, Choshen</description>
+      <guid isPermaLink="false">https://arxiv.org/abs/2608.25832</guid>
+      <pubDate>Wed, 26 Aug 2026 14:12:29 +0000</pubDate>
     </item>
     <item>
       <title>Apples to Apples? Towards Comparable Crosslingual Language Model Evaluation</title>
@@ -717,7 +731,7 @@
       <pubDate>Tue, 16 Apr 2024 03:59:33 +0000</pubDate>
     </item>
     <item>
-      <title>Does Transformer Interpretability Transfer to RNNs?</title>
+      <title>Do Transformer Interpretability Methods Transfer to RNNs?</title>
       <link>https://arxiv.org/abs/2404.05971</link>
       <description>Paulo, Marshall and Belrose</description>
       <guid isPermaLink="false">https://arxiv.org/abs/2404.05971</guid>
