@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>OpenAI — All News and Developer Blog</title>
@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:08:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:04:10 +0000</lastBuildDate>
+    <item>
+      <title>Building a photorealistic browser game with GPT-6.3 Astra</title>
+      <link>https://developers.openai.com/blog/building-afterlight-with-astra</link>
+      <description>How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/building-afterlight-with-astra</guid>
+      <category>Developer</category>
+      <category>Codex</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing GPT‑6.3 Astra</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra</link>

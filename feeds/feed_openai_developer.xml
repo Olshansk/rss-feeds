@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:03:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:04:08 +0000</lastBuildDate>
+    <item>
+      <title>Building a photorealistic browser game with GPT-6.3 Astra</title>
+      <link>https://developers.openai.com/blog/building-afterlight-with-astra</link>
+      <description>How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/building-afterlight-with-astra</guid>
+      <category>Codex</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Evaluating and tuning GPT-Live conversations with Audio Understanding</title>
       <link>https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding</link>

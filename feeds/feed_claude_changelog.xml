@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:03:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:03:31 +0000</lastBuildDate>
+    <item>
+      <title>Model router now available in beta</title>
+      <link>https://claude.com/changelog/auto-model-router-beta</link>
+      <description>Admins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience.</description>
+      <guid isPermaLink="false">changelog-auto-model-router-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Ask about your VS Code terminal</title>
       <link>https://claude.com/changelog/vs-code-reads-terminal-and-tabs</link>
