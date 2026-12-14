@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:04:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:03:39 +0000</lastBuildDate>
+    <item>
+      <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
+      <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
+      <description>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Building a photorealistic browser game with GPT-6.3 Astra</title>
       <link>https://developers.openai.com/blog/building-afterlight-with-astra</link>
@@ -2993,17 +3000,17 @@
       <pubDate>Tue, 14 Jul 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Sales workflows with ChatGPT Work</title>
+      <title>Sales workflows with ChatGPT</title>
       <link>https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex</link>
-      <description>Learn practical ChatGPT Work workflows for pipeline briefs, meeting prep, account plans, forecast reviews, and deal diagnosis.</description>
+      <description>Learn practical ChatGPT workflows for pipeline briefs, meeting prep, account plans, forecast reviews, and deal diagnosis.</description>
       <guid isPermaLink="false">https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex</guid>
       <category>OpenAI Academy</category>
       <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Data science workflows with ChatGPT Work</title>
+      <title>Data science workflows with ChatGPT</title>
       <link>https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex</link>
-      <description>Learn practical ChatGPT Work workflows for root-cause briefs, KPI memos, scoped analyses, and dashboard specifications.</description>
+      <description>Learn practical ChatGPT workflows for root-cause briefs, KPI memos, scoped analyses, and dashboard specifications.</description>
       <guid isPermaLink="false">https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex</guid>
       <category>OpenAI Academy</category>
       <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
@@ -3734,9 +3741,9 @@
       <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Operations workflows with ChatGPT Work</title>
+      <title>Operations workflows with ChatGPT</title>
       <link>https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex</link>
-      <description>Learn practical ChatGPT Work workflows for initiative briefs, strategy updates, decision packets, and progress reporting.</description>
+      <description>Learn practical ChatGPT workflows for initiative briefs, strategy updates, decision packets, and progress reporting.</description>
       <guid isPermaLink="false">https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex</guid>
       <category>OpenAI Academy</category>
       <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
@@ -4094,9 +4101,9 @@
       <pubDate>Thu, 23 Apr 2026 11:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Everyday work with ChatGPT Work</title>
+      <title>Everyday work with ChatGPT</title>
       <link>https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks</link>
-      <description>Learn practical ChatGPT Work workflows for recurring tasks, updates, research, planning, and team operations.</description>
+      <description>Learn practical ChatGPT workflows for recurring tasks, updates, research, planning, and team operations.</description>
       <guid isPermaLink="false">https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks</guid>
       <category>OpenAI Academy</category>
       <pubDate>Thu, 23 Apr 2026 10:00:00 +0000</pubDate>

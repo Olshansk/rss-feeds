@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:03:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:02:58 +0000</lastBuildDate>
+    <item>
+      <title>Ask Claude for a Home Screen widget</title>
+      <link>https://claude.com/changelog/home-screen-widgets-from-claude</link>
+      <description>In the Claude app for iPhone, iPad, and Android, you can now ask Claude for a personal Home Screen widget, in beta on Pro, Max, and Ultra plans.</description>
+      <guid isPermaLink="false">changelog-home-screen-widgets-from-claude</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Model router now available in beta</title>
       <link>https://claude.com/changelog/auto-model-router-beta</link>

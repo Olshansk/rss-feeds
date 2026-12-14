@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:05:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:05:06 +0000</lastBuildDate>
+    <item>
+      <title>Outcomes and Budgets</title>
+      <link>https://devin.ai/blog/outcomes-and-budgets</link>
+      <description>Today, we’re introducing Outcomes and Budgets for Devin Bots. You can now give a Bot an Outcome to own like “get our median CI time under five minutes” and a budget to work with.</description>
+      <guid isPermaLink="false">https://devin.ai/blog/outcomes-and-budgets</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>GPT-6.3 Astra is now available in Devin</title>
       <link>https://devin.ai/blog/gpt-6-3-astra</link>
