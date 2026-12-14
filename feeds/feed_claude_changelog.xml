@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:11:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:05:02 +0000</lastBuildDate>
+    <item>
+      <title>Ask about your VS Code terminal</title>
+      <link>https://claude.com/changelog/vs-code-reads-terminal-and-tabs</link>
+      <description>You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.</description>
+      <guid isPermaLink="false">changelog-vs-code-reads-terminal-and-tabs</guid>
+      <category>Claude Code</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Also shipped this week: December 7–11</title>
       <link>https://claude.com/changelog/also-shipped-december-7-2026</link>
@@ -51,6 +59,14 @@
       <guid isPermaLink="false">changelog-claude-duet-out-of-research-preview</guid>
       <category>Claude</category>
       <category>Claude Duet</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Organization settings has a new menu</title>
+      <link>https://claude.com/changelog/new-menu-in-organization-settings</link>
+      <description>On Team and Enterprise plans, the Organization settings menu now has collapsible sections, with search and a notifications bell at the top of the page.</description>
+      <guid isPermaLink="false">changelog-new-menu-in-organization-settings</guid>
+      <category>Claude</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -605,6 +621,14 @@
       <guid isPermaLink="false">changelog-computer-use-beta-team-enterprise</guid>
       <category>Beta</category>
       <category>Claude</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code can now draw charts in the terminal</title>
+      <link>https://claude.com/changelog/charts-in-claude-code</link>
+      <description>You can now ask Claude Code for a chart and see charts under metrics results from MCP servers, through easel, a new built-in mod.</description>
+      <guid isPermaLink="false">changelog-charts-in-claude-code</guid>
+      <category>Claude Code</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
