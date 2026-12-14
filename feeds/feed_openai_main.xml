@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:03:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:03:54 +0000</lastBuildDate>
     <item>
       <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
       <link>https://openai.com/index/norad-tracks-santa-2026</link>
@@ -22,6 +22,14 @@
       <description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</description>
       <guid isPermaLink="false">https://openai.com/index/meet-skydive</guid>
       <category>Product</category>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Is insurance the answer?</title>
+      <link>https://openai.com/index/is-insurance-the-answer</link>
+      <description>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</description>
+      <guid isPermaLink="false">https://openai.com/index/is-insurance-the-answer</guid>
+      <category>Intelligence Age</category>
       <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>

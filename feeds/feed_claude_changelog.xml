@@ -8,7 +8,24 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:03:00 +0000</lastBuildDate>
+    <item>
+      <title>Home is now available in Organization settings</title>
+      <link>https://claude.com/changelog/home-in-organization-settings</link>
+      <description>Home puts next steps for your organization on one page.</description>
+      <guid isPermaLink="false">changelog-home-in-organization-settings</guid>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Plugins API is now generally available</title>
+      <link>https://claude.com/changelog/plugins-api-is-generally-available</link>
+      <description>Claude Enterprise admins can now manage their organization's plugins from their own tools and release pipelines with the generally available Plugins API.</description>
+      <guid isPermaLink="false">changelog-plugins-api-is-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Move chats into projects</title>
       <link>https://claude.com/changelog/move-chats-into-projects</link>
