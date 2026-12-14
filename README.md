@@ -53,6 +53,7 @@ Feeds marked "updates paused" retain their last published XML but do not receive
 | [Thinking Machines Lab](https://thinkingmachines.ai/blog/)                                        | [Official RSS](https://thinkingmachines.ai/blog/index.xml)                                                                           |
 | [Transluce Research](https://transluce.org/research)                                              | [feed_transluce.xml](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_transluce.xml)                             |
 | [Timaeus Research](https://timaeus.co/research)                                                   | [feed_timaeus.xml](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_timaeus.xml)                                 |
+| [Vitalik Buterin](https://vitalik.eth.limo/)                                                      | [feed_vitalik.xml](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_vitalik.xml)                                 |
 | [Weaviate Blog](https://weaviate.io/blog)                                                         | [feed_weaviate.xml](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_weaviate.xml)                               |
 | [Windsurf Blog](https://devin.ai/blog)                                                        | [feed_windsurf_blog.xml](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_windsurf_blog.xml)                     |
 | [Windsurf Changelog](https://docs.devin.ai/desktop/changelog)                                              | [feed_windsurf_changelog.xml](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_windsurf_changelog.xml)           |
@@ -61,6 +62,8 @@ Feeds marked "updates paused" retain their last published XML but do not receive
 
 The combined OpenAI feed includes every category in the official News RSS plus the separate Developer Blog.
 Existing OpenAI research, engineering, and developer feed URLs remain available and continue updating.
+
+The Vitalik mirror keeps the original article IDs and directs links from the [publisher's feed](https://vitalik.eth.limo/feed.xml) to `vitalik.eth.limo`.
 
 ### Planned <!-- omit in toc -->
 

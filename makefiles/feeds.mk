@@ -117,6 +117,11 @@ feeds_timaeus: ## Generate RSS feed for Timaeus Research
 	$(Q)uv run feed_generators/timaeus_blog.py
 	$(call print_success,Timaeus feed generated)
 
+.PHONY: feeds_vitalik
+feeds_vitalik: ## Generate Vitalik Buterin's feed with working article links
+	$(call check_venv)
+	$(Q)uv run feed_generators/vitalik_blog.py
+
 .PHONY: feeds_aisi
 feeds_aisi: ## Generate RSS feed for AISI Blog
 	$(call check_venv)

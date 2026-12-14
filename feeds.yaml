@@ -172,6 +172,11 @@ feeds:
     type: requests
     blog_url: https://timaeus.co/research
 
+  vitalik:
+    script: vitalik_blog.py
+    type: requests
+    blog_url: https://vitalik.eth.limo/
+
   weaviate:
     script: weaviate_blog.py
     type: requests
