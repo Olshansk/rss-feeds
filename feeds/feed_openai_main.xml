@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>OpenAI — All News and Developer Blog</title>
@@ -8,7 +8,22 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:03:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:03:44 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
+      <link>https://openai.com/index/norad-tracks-santa-2026</link>
+      <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</description>
+      <guid isPermaLink="false">https://openai.com/index/norad-tracks-santa-2026</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meet Skydive</title>
+      <link>https://openai.com/index/meet-skydive</link>
+      <description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</description>
+      <guid isPermaLink="false">https://openai.com/index/meet-skydive</guid>
+      <category>Product</category>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
       <link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>

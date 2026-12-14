@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:03:13 +0000</lastBuildDate>
+    <item>
+      <title>Move chats into projects</title>
+      <link>https://claude.com/changelog/move-chats-into-projects</link>
+      <description>You can now move your own chats into your private projects, in beta on Pro, Max, and Ultra plans.</description>
+      <guid isPermaLink="false">changelog-move-chats-into-projects</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Ask Claude for a Home Screen widget</title>
       <link>https://claude.com/changelog/home-screen-widgets-from-claude</link>
@@ -63,6 +72,25 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Request full Microsoft 365 files</title>
+      <link>https://claude.com/changelog/request-full-microsoft-365-files</link>
+      <description>In Claude apps that can save files, Claude can now ask for the full file from Microsoft 365, not just its text.</description>
+      <guid isPermaLink="false">changelog-microsoft-365-connector-gets-original-files</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tags on chats and sessions are now in beta</title>
+      <link>https://claude.com/changelog/tags-on-chats-and-sessions-beta</link>
+      <description>Claude Enterprise users can now tag a chat, Claude Code session, or Cowork task with a cost code, in beta.</description>
+      <guid isPermaLink="false">changelog-tags-on-chats-and-sessions-beta</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Accept artifact invites with your existing Claude account</title>
       <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
       <description>You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.</description>
@@ -84,6 +112,22 @@
       <link>https://claude.com/changelog/new-menu-in-organization-settings</link>
       <description>On Team and Enterprise plans, the Organization settings menu now has collapsible sections, with search and a notifications bell at the top of the page.</description>
       <guid isPermaLink="false">changelog-new-menu-in-organization-settings</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SharePoint lists and OneNote now in Claude Desktop on third-party (3P)</title>
+      <link>https://claude.com/changelog/desktop-sharepoint-onenote</link>
+      <description>For organizations that route Claude Desktop through their own inference provider, the built-in Microsoft 365 connector now works with SharePoint lists and HTML pages, OneNote, and sharing links, as its permission settings allow.</description>
+      <guid isPermaLink="false">changelog-desktop-sharepoint-onenote</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Desktop adds new AWS and Google Cloud providers</title>
+      <link>https://claude.com/changelog/desktop-two-new-inference-providers</link>
+      <description>Organizations that run Claude Desktop on third-party (3P) can now choose Claude Platform on AWS or Claude Models on Google Cloud (Anthropic managed) as their inference provider.</description>
+      <guid isPermaLink="false">changelog-desktop-two-new-inference-providers</guid>
       <category>Claude</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
