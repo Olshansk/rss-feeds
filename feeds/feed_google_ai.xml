@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:04:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:03:35 +0000</lastBuildDate>
+    <item>
+      <title>Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog</title>
+      <link>https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/discovery_islands_header_comic.2e16d0ba.fill-800x400.jpg" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and verifiable governance.</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</guid>
+      <category>AI</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM</title>
       <link>https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/</link>
@@ -79,14 +87,6 @@
       <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_77ppvq77ppv.2e16d0ba.fill-800x400.jpg" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image assets and translation files. Developers can implement the feature seamlessly on Android using Jetpack Compose or on the Web via open-source wrappers.</description>
       <guid isPermaLink="false">https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</guid>
       <category>Pay</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance</title>
-      <link>https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/part_2_header.2e16d0ba.fill-800x400.jpg" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</guid>
-      <category>AI</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
