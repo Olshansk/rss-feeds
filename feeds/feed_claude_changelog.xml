@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:03:23 +0000</lastBuildDate>
     <item>
       <title>Move chats into projects</title>
       <link>https://claude.com/changelog/move-chats-into-projects</link>
@@ -221,6 +221,14 @@
       <description>Starting December 9, off-by-default Microsoft 365 write tools will gradually turn on with Always ask where the connector was first added before November 9.</description>
       <guid isPermaLink="false">changelog-microsoft-365-write-tools-turning-on</guid>
       <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mobile restrictions cover browsers, notifications, and calls</title>
+      <link>https://claude.com/changelog/mobile-restrictions-cover-browsers</link>
+      <description>The mobile access setting for Team and Enterprise plans now also covers claude.ai in mobile browsers, push notifications, and Claude Duet voice calls.</description>
+      <guid isPermaLink="false">changelog-mobile-restrictions-cover-browsers</guid>
       <category>Claude</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>

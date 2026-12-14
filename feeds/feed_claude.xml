@@ -8,13 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:03:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:03:22 +0000</lastBuildDate>
     <item>
       <title>Make your own phone widgets with Claude</title>
       <link>https://claude.com/resources/articles/make-widgets</link>
       <description>You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.</description>
       <guid isPermaLink="false">https://claude.com/blog/make-widgets</guid>
       <category>Product updates</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the reseller program for the Claude Partner Network</title>
+      <link>https://claude.com/resources/articles/introducing-reseller-program</link>
+      <description>Introducing the reseller program for the Claude Partner Network</description>
+      <guid isPermaLink="false">https://claude.com/blog/introducing-reseller-program</guid>
+      <category>Enterprise announcements</category>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
