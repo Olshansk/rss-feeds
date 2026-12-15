@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:03:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:03:28 +0000</lastBuildDate>
+    <item>
+      <title>Claude Design is now built into Claude</title>
+      <link>https://claude.com/changelog/claude-design-built-into-claude</link>
+      <description>You can now go from an idea to a design in the same Claude conversation, so we closed the separate site at claude.ai/design on December 14, 2026.</description>
+      <guid isPermaLink="false">changelog-claude-design-built-into-claude</guid>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Home is now available in Organization settings</title>
       <link>https://claude.com/changelog/home-in-organization-settings</link>
