@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:03:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:02:15 +0000</lastBuildDate>
+    <item>
+      <title>Bringing Salesforce into Claude</title>
+      <link>https://claude.com/resources/articles/salesforce-in-claude</link>
+      <description>Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.</description>
+      <guid isPermaLink="false">https://claude.com/blog/salesforce-in-claude</guid>
+      <category>Product updates</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Make your own phone widgets with Claude</title>
       <link>https://claude.com/resources/articles/make-widgets</link>
@@ -868,14 +876,6 @@
       <guid isPermaLink="false">https://claude.com/blog/cowork-is-now-claude</guid>
       <category>Product announcements</category>
       <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bringing Salesforce into Claude</title>
-      <link>https://claude.com/resources/articles/salesforce-in-claude</link>
-      <description>Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.</description>
-      <guid isPermaLink="false">https://claude.com/blog/salesforce-in-claude</guid>
-      <category>Product announcements</category>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Claude for Small Business launches new workflows, integrations, and training programs</title>
