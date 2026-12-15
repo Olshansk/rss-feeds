@@ -13,7 +13,23 @@
       <link>https://www.anthropic.com/research</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:40:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:37:01 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic Economic Index report: Undercurrents</title>
+      <link>https://www.anthropic.com/research/economic-index-december-2026-report</link>
+      <description>Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-december-2026-report</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Economic Index data release: December 2026</title>
+      <link>https://www.anthropic.com/research/economic-index-data-release-december-2026</link>
+      <description>We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-data-release-december-2026</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Evidence from scaling agents at Anthropic</title>
       <link>https://www.anthropic.com/institute/scaling-agents</link>
