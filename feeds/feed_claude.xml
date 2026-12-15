@@ -8,12 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:02:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:03:01 +0000</lastBuildDate>
     <item>
       <title>Bringing Salesforce into Claude</title>
       <link>https://claude.com/resources/articles/salesforce-in-claude</link>
       <description>Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with our new Salesforce in Claude plugin.</description>
       <guid isPermaLink="false">https://claude.com/blog/salesforce-in-claude</guid>
+      <category>Product updates</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making Claude Science easier to use and share</title>
+      <link>https://claude.com/resources/articles/claude-science-easier-to-use-and-share</link>
+      <description>Researchers can now use Claude Science alongside their other projects and tools in Claude.</description>
+      <guid isPermaLink="false">https://claude.com/blog/claude-science-easier-to-use-and-share</guid>
       <category>Product updates</category>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>

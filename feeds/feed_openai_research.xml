@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:03:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:03:40 +0000</lastBuildDate>
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</description>
+      <guid isPermaLink="false">https://openai.com/index/dynamic-weird-machine-programming</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Reconstructing molecular structures with AI</title>
       <link>https://openai.com/index/reconstructing-molecular-structures-with-ai</link>
