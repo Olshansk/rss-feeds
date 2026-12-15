@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:04:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:06:25 +0000</lastBuildDate>
+    <item>
+      <title>Locked Out: Barriers to Rigorous Independent Testing of AI Companions</title>
+      <link>https://transluce.org/barriers</link>
+      <description>We assessed twelve leading AI chatbots and companion apps and found that all include numerous barriers that keep independent evaluators from testing these products as consumers actually use them.</description>
+      <guid isPermaLink="false">https://transluce.org/barriers</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>EU AI Office Collaboration: Evaluating AI Models for Harmful Manipulation</title>
       <link>https://transluce.org/eu-ai-office-harmful-manipulation</link>
