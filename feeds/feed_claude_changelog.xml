@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:03:25 +0000</lastBuildDate>
     <item>
       <title>Home is now available in Organization settings</title>
       <link>https://claude.com/changelog/home-in-organization-settings</link>
@@ -1077,6 +1077,15 @@
       <description>In beta, plugins an admin sets up now connect automatically on eligible plans when members with a matching email log in to Claude, if the plugin's MCP server accepts Claude as a trusted issuer, with no sign-in page or re-authorizing.</description>
       <guid isPermaLink="false">changelog-claude-issued-auth</guid>
       <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Suspend session deletion ends December 17</title>
+      <link>https://claude.com/changelog/suspend-session-deletion-ends-december-17</link>
+      <description>Suspend session deletion in Claude Desktop on third-party clouds stops working on December 17. To keep the idle sessions it kept, set all three retention periods to 3,650 days first.</description>
+      <guid isPermaLink="false">changelog-suspend-session-deletion-ends-december-17</guid>
+      <category>Deprecated</category>
       <category>Claude</category>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>

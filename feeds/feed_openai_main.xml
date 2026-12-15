@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:08:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:03:56 +0000</lastBuildDate>
     <item>
       <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
       <link>https://openai.com/index/norad-tracks-santa-2026</link>
@@ -3813,7 +3813,7 @@
       <link>https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations</link>
       <description>Learn how new ChatGPT safety updates improve context awareness in sensitive conversations, helping detect risk over time and respond more safely.</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
