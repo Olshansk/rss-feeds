@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:03:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:09:45 +0000</lastBuildDate>
     <item>
       <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
       <link>https://openai.com/index/norad-tracks-santa-2026</link>
@@ -31,6 +31,21 @@
       <guid isPermaLink="false">https://openai.com/index/is-insurance-the-answer</guid>
       <category>Intelligence Age</category>
       <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Preserving human understanding in the age of superintelligence</title>
+      <link>https://openai.com/index/preserving-human-understanding</link>
+      <description>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</description>
+      <guid isPermaLink="false">https://openai.com/index/preserving-human-understanding</guid>
+      <category>Company</category>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How teams across MIXI build software with Codex</title>
+      <link>https://openai.com/business/customer-stories/mixi-codex</link>
+      <description>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</description>
+      <guid isPermaLink="false">https://openai.com/business/customer-stories/mixi-codex</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
