@@ -8,7 +8,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:03:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:03:53 +0000</lastBuildDate>
+    <item>
+      <title>Salesforce in Claude is now generally available</title>
+      <link>https://claude.com/changelog/salesforce-in-claude-is-generally-available</link>
+      <description>Salesforce in Claude is now generally available on Team and Enterprise plans, with new skills for Marketing, Revenue Cloud, and B2B Commerce.</description>
+      <guid isPermaLink="false">changelog-salesforce-in-claude-is-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>SSH sessions in Claude Desktop are now generally available</title>
+      <link>https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available</link>
+      <description>SSH sessions in Claude Desktop's Code tab are now generally available, so you can run Claude Code on a remote machine you manage.</description>
+      <guid isPermaLink="false">changelog-ssh-sessions-in-claude-desktop-are-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP events are now in beta in Claude Code</title>
+      <link>https://claude.com/changelog/mcp-event-subscriptions-in-claude-code</link>
+      <description>We’re testing a way for Claude Code to react to events from MCP servers, and we’d like your feedback.</description>
+      <guid isPermaLink="false">changelog-mcp-event-subscriptions-in-claude-code</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Design is now built into Claude</title>
       <link>https://claude.com/changelog/claude-design-built-into-claude</link>
