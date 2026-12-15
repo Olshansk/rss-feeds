@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:03:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:03:23 +0000</lastBuildDate>
     <item>
       <title>Salesforce in Claude is now generally available</title>
       <link>https://claude.com/changelog/salesforce-in-claude-is-generally-available</link>
@@ -172,6 +172,14 @@
       <link>https://claude.com/changelog/desktop-sharepoint-onenote</link>
       <description>For organizations that route Claude Desktop through their own inference provider, the built-in Microsoft 365 connector now works with SharePoint lists and HTML pages, OneNote, and sharing links, as its permission settings allow.</description>
       <guid isPermaLink="false">changelog-desktop-sharepoint-onenote</guid>
+      <category>Claude</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Memory controls for Claude Desktop on third-party (3P)</title>
+      <link>https://claude.com/changelog/desktop-turn-off-memory</link>
+      <description>If your organization sends Claude Desktop's inference through a provider it configures, admins can now turn off Claude's memory outside Code.</description>
+      <guid isPermaLink="false">changelog-desktop-turn-off-memory</guid>
       <category>Claude</category>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
