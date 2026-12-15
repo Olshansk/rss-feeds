@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:04:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:03:48 +0000</lastBuildDate>
+    <item>
+      <title>Google AI Studio: Publish more, see your data, track usage</title>
+      <link>https://developers.googleblog.com/publish-more-apps-google-ai-studio/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Hero_Image.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/publish-more-apps-google-ai-studio/</guid>
+      <category>Web</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Tuning evaluation metrics to your agent's domain</title>
       <link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link>
@@ -72,14 +80,6 @@
       <guid isPermaLink="false">https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</guid>
       <category>AI</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Catch token misuse with Agent Anomaly Detection</title>
-      <link>https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_draft_1600x900.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/</guid>
-      <category>Gemini</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
