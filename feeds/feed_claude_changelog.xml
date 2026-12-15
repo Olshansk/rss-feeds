@@ -8,7 +8,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:03:05 +0000</lastBuildDate>
+    <item>
+      <title>Claude profiles now available on Max plans</title>
+      <link>https://claude.com/changelog/claude-profiles-on-max-plans</link>
+      <description>Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.</description>
+      <guid isPermaLink="false">changelog-claude-profiles-on-max-plans</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>/buddy is back</title>
+      <link>https://claude.com/changelog/buddy-is-now-available-in-claude-code</link>
+      <description>Now hatching on Pro, Max, and Ultra accounts through Jan 3.</description>
+      <guid isPermaLink="false">changelog-buddy-is-now-available-in-claude-code</guid>
+      <category>Generally available</category>
+      <category>Claude Code</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Salesforce in Claude is now generally available</title>
       <link>https://claude.com/changelog/salesforce-in-claude-is-generally-available</link>

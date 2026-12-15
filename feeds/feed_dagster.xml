@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:03:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:03:29 +0000</lastBuildDate>
+    <item>
+      <title>What changed when I migrated from Airflow 2 to Dagster?</title>
+      <link>https://dagster.io/blog/testing-airflow-2-to-dagster-migration</link>
+      <description>Test an Airflow 2 to Dagster migration with an empty folder and a second run. See how the converted job waits for a file and compare every order in DuckDB.</description>
+      <guid isPermaLink="false">https://dagster.io/blog/testing-airflow-2-to-dagster-migration</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Downstream impact analysis in Dagster</title>
       <link>https://dagster.io/blog/asset-lineage-downstream-impact-analysis</link>
