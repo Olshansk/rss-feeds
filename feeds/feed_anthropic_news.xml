@@ -13,7 +13,15 @@
       <link>https://www.anthropic.com/news</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:35:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:34:14 +0000</lastBuildDate>
+    <item>
+      <title>Advancing the Model Hardware Standard with Arm</title>
+      <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+      <description>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+      <category>News</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
       <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
