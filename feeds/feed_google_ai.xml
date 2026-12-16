@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:03:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:03:51 +0000</lastBuildDate>
+    <item>
+      <title>Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents</title>
+      <link>https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</guid>
+      <category>AI</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Google AI Studio: Publish more, see your data, track usage</title>
       <link>https://developers.googleblog.com/publish-more-apps-google-ai-studio/</link>
@@ -80,14 +88,6 @@
       <guid isPermaLink="false">https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/</guid>
       <category>AI</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
-      <link>https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/antigravity-eclipse-hero-light-div.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/</guid>
-      <category>AI</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

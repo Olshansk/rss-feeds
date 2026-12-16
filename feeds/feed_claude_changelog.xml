@@ -8,7 +8,32 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:02:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:03:00 +0000</lastBuildDate>
+    <item>
+      <title>Security center now covers Claude for Microsoft 365</title>
+      <link>https://claude.com/changelog/security-center-covers-microsoft-365</link>
+      <description>Claude Enterprise admins can now review the security controls for Claude in Excel, Word, PowerPoint, and Outlook in the security center.</description>
+      <guid isPermaLink="false">changelog-security-center-covers-microsoft-365</guid>
+      <category>Claude</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP tunnels are now generally available on Claude Enterprise</title>
+      <link>https://claude.com/changelog/mcp-tunnels-is-generally-available</link>
+      <description>Connect Claude to MCP servers inside your private network with MCP tunnels, now generally available on Claude Enterprise.</description>
+      <guid isPermaLink="false">changelog-mcp-tunnels-is-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for Word now lists its redlines in one place</title>
+      <link>https://claude.com/changelog/claude-for-word-redlining</link>
+      <description>Claude for Word now lists its edits to a counterparty's markup as tracked changes in one place, so you can accept or reject each one.</description>
+      <guid isPermaLink="false">changelog-claude-for-word-redlining</guid>
+      <category>Claude</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>You can now send and save files with managed MCP servers</title>
       <link>https://claude.com/changelog/desktop-3p-mcp-file-transfers</link>
