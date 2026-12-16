@@ -13,7 +13,15 @@
       <link>https://cohere.com/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:08:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:02:51 +0000</lastBuildDate>
+    <item>
+      <title>Parse 5.1 — faster, smarter enterprise parsing in 80 languages.</title>
+      <link>https://cohere.com/blog/parse-5-1</link>
+      <description>Our document parsing model now delivers frontier cost-performance with nearly four times the throughput.</description>
+      <guid isPermaLink="false">https://cohere.com/blog/parse-5-1</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Air-gapped AI: How it works, security benefits, and limitations</title>
       <link>https://cohere.com/blog/air-gapped-ai</link>
@@ -25,7 +33,7 @@
     <item>
       <title>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</title>
       <link>https://cohere.com/blog/transcribe-2</link>
-      <description>More accurate, nuanced audio transcription that runs wherever you need it. Now available in Nano for greater speed and flexibility.</description>
+      <description>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</description>
       <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
       <category>Blog</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
