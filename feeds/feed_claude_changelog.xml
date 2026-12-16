@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:02:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:02:07 +0000</lastBuildDate>
     <item>
       <title>Sign in to plugins with your Claude account</title>
       <link>https://claude.com/changelog/sign-in-with-claude-is-now-available</link>
@@ -1158,9 +1158,9 @@
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Admins can block outside Claude accounts in Claude Desktop</title>
+      <title>Set Claude Desktop controls from Organization settings</title>
       <link>https://claude.com/changelog/desktop-admin-controls</link>
-      <description>Set the most-used Desktop settings with no device management push, and block personal accounts on managed computers. In beta.</description>
+      <description>Set the most-used Desktop settings with no device management push. In beta.</description>
       <guid isPermaLink="false">changelog-desktop-admin-controls</guid>
       <category>Beta</category>
       <category>Claude</category>
