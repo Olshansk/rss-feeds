@@ -8,7 +8,45 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:02:04 +0000</lastBuildDate>
+    <item>
+      <title>Sign in to plugins with your Claude account</title>
+      <link>https://claude.com/changelog/sign-in-with-claude-is-now-available</link>
+      <description>Now in beta: sign up for or sign in to supported plugins with your Claude account, so you have one less login to manage.</description>
+      <guid isPermaLink="false">changelog-sign-in-with-claude-is-now-available</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenTelemetry for the Claude Platform is generally available</title>
+      <link>https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available</link>
+      <description>OpenTelemetry for the Claude Platform is now generally available, so you can trace Claude requests in the observability platform you already use.</description>
+      <guid isPermaLink="false">changelog-opentelemetry-for-claude-platform-is-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude Platform</category>
+      <category>Claude Managed Agents</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rust SDK for the Claude API is now available</title>
+      <link>https://claude.com/changelog/rust-sdk-for-claude-api</link>
+      <description>The Rust SDK for the Claude API is now available in public beta, so you can build with Claude in Rust using typed requests and responses.</description>
+      <guid isPermaLink="false">changelog-rust-sdk-for-the-claude-api-is-now-available</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude for PowerPoint now builds slides in parallel</title>
+      <link>https://claude.com/changelog/claude-for-powerpoint-parallel-slides</link>
+      <description>Claude for PowerPoint now builds several slides at once, so you can get a full deck back sooner.</description>
+      <guid isPermaLink="false">changelog-claude-for-powerpoint-parallel-slides</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Security center now covers Claude for Microsoft 365</title>
       <link>https://claude.com/changelog/security-center-covers-microsoft-365</link>
