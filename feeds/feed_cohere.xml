@@ -13,7 +13,7 @@
       <link>https://cohere.com/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:02:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:03:23 +0000</lastBuildDate>
     <item>
       <title>Parse 5.1 — faster, smarter enterprise parsing in 80 languages.</title>
       <link>https://cohere.com/blog/parse-5-1</link>
@@ -31,6 +31,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Improving AI productivity: How exceptions reveal opportunities to save more time</title>
+      <link>https://cohere.com/blog/ai-workflow-exceptions</link>
+      <description>Improving AI productivity: How exceptions reveal opportunities to save more time</description>
+      <guid isPermaLink="false">https://cohere.com/blog/ai-workflow-exceptions</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</title>
       <link>https://cohere.com/blog/transcribe-2</link>
       <description>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</description>
@@ -41,7 +49,7 @@
     <item>
       <title>How Cohere’s AI helps Lemy support frontline workers</title>
       <link>https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers</link>
-      <description>With Embed and Rerank models behind the scenes, Lemy helps frontline teams stay focused on human care.</description>
+      <description>How Cohere’s AI helps Lemy support frontline workers</description>
       <guid isPermaLink="false">https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers</guid>
       <category>Blog</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
