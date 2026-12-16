@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:02:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:02:29 +0000</lastBuildDate>
+    <item>
+      <title>You can now send and save files with managed MCP servers</title>
+      <link>https://claude.com/changelog/desktop-3p-mcp-file-transfers</link>
+      <description>In Claude Desktop on third-party (3P), you can now send files to the HTTP servers among your managed Model Context Protocol (MCP) servers and save the files they return.</description>
+      <guid isPermaLink="false">changelog-desktop-3p-mcp-file-transfers</guid>
+      <category>Claude</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Design and Slides are now generally available in Claude Desktop on 3P</title>
       <link>https://claude.com/changelog/design-and-slides-desktop-3p-generally-available</link>
@@ -121,6 +129,14 @@
       <description>Admins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience.</description>
       <guid isPermaLink="false">changelog-auto-model-router-beta</guid>
       <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Docs links can now open without an account</title>
+      <link>https://claude.com/changelog/claude-docs-links-open-without-an-account</link>
+      <description>Most new Claude Docs you share by link can now open for people who don't have a Claude account.</description>
+      <guid isPermaLink="false">changelog-claude-docs-links-open-without-an-account</guid>
       <category>Claude</category>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
