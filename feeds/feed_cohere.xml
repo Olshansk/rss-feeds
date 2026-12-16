@@ -13,7 +13,15 @@
       <link>https://cohere.com/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:03:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:08:30 +0000</lastBuildDate>
+    <item>
+      <title>Air-gapped AI: How it works, security benefits, and limitations</title>
+      <link>https://cohere.com/blog/air-gapped-ai</link>
+      <description>Air-gapped AI: How it works, security benefits, and limitations</description>
+      <guid isPermaLink="false">https://cohere.com/blog/air-gapped-ai</guid>
+      <category>Blog</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</title>
       <link>https://cohere.com/blog/transcribe-2</link>
