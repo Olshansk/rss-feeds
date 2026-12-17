@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>The Cohere Blog</title>
@@ -13,7 +13,15 @@
       <link>https://cohere.com/blog</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:03:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:06:43 +0000</lastBuildDate>
+    <item>
+      <title>Introducing North Code: The sovereign AI coding platform, built for enterprise control</title>
+      <link>https://cohere.com/blog/introducing-north-code</link>
+      <description>With North Code, agents build and review code, catch vulnerabilities, and run on the models your company chooses.</description>
+      <guid isPermaLink="false">https://cohere.com/blog/introducing-north-code</guid>
+      <category>Blog</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Parse 5.1 — faster, smarter enterprise parsing in 80 languages.</title>
       <link>https://cohere.com/blog/parse-5-1</link>
