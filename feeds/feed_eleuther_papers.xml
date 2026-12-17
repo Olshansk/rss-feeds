@@ -8,13 +8,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:03:30 +0000</lastBuildDate>
     <item>
       <title>When does text encoding matter for language modeling?</title>
       <link>https://arxiv.org/abs/2611.14459</link>
       <description>Jang, Arnett, Blevins</description>
       <guid isPermaLink="false">https://arxiv.org/abs/2611.14459</guid>
       <pubDate>Tue, 10 Nov 2026 18:27:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety</title>
+      <link>https://arxiv.org/abs/2611.08438</link>
+      <description>Barez, Wu, Batra, and 24 others</description>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.08438</guid>
+      <pubDate>Thu, 05 Nov 2026 18:30:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Level of Detail Attention: Allocating Resolution Instead of Sparsity</title>
+      <link>https://arxiv.org/abs/2612.06330</link>
+      <description>Goldstein, Shimose, and Cheah</description>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.06330</guid>
+      <pubDate>Wed, 04 Nov 2026 19:23:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>SemantEq: Faithful Bidirectional Equivalence of Formal Statements</title>
+      <link>https://arxiv.org/abs/2610.32919</link>
+      <description>Li, Ammanamanchi, Bhat, Jamdar, Lin, and Biderman</description>
+      <guid isPermaLink="false">https://arxiv.org/abs/2610.32919</guid>
+      <pubDate>Fri, 23 Oct 2026 17:20:12 +0000</pubDate>
     </item>
     <item>
       <title>Native Geometry vs. Linear Recoverability: How Alignment Changes Platonic Scaling</title>
@@ -309,6 +330,13 @@
       <description>Chang, Arnett, and 378 others</description>
       <guid isPermaLink="false">https://arxiv.org/abs/2510.24081</guid>
       <pubDate>Tue, 28 Oct 2025 05:46:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Explaining and Mitigating Crosslingual Tokenizer Inequities</title>
+      <link>https://arxiv.org/abs/2510.21909</link>
+      <description>Arnett, Chang, Biderman, and Bergen</description>
+      <guid isPermaLink="false">https://arxiv.org/abs/2510.21909</guid>
+      <pubDate>Fri, 24 Oct 2025 17:36:03 +0000</pubDate>
     </item>
     <item>
       <title>Binary Sparse Coding for Interpretability</title>
@@ -889,6 +917,13 @@
       <link>https://carnegieendowment.org/research/2024/07/beyond-open-vs-closed-emerging-consensus-and-key-questions-for-foundation-ai-model-governance</link>
       <description>Bateman, Baer, Bell, Brown, and Cuellar, and 13 others (Source provides publication year 2024 only; January 1 represents that year.)</description>
       <guid isPermaLink="false">https://carnegieendowment.org/research/2024/07/beyond-open-vs-closed-emerging-consensus-and-key-questions-for-foundation-ai-model-governance</guid>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>FOLIO: Natural Language Reasoning with First-Order Logic</title>
+      <link>https://aclanthology.org/2024.emnlp-main.1229/</link>
+      <description>Han, Schoelkopf, and 33 others (Source provides publication year 2024 only; January 1 represents that year.)</description>
+      <guid isPermaLink="false">https://aclanthology.org/2024.emnlp-main.1229/</guid>
       <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
