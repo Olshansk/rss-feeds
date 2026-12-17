@@ -8,13 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:35:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:36:28 +0000</lastBuildDate>
     <item>
       <title>pg_pinecone v0.15.0: Speed Up, Memory Down!</title>
       <link>https://www.pinecone.io/blog/pg-pinecone-v0-15/</link>
       <description>pg_pinecone v0.15.0: Speed Up, Memory Down!</description>
       <guid isPermaLink="false">https://www.pinecone.io/blog/pg-pinecone-v0-15/</guid>
       <category>Product</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Naughty, Nice, and Next: 2026 recap and 2027 predictions</title>
+      <link>https://www.pinecone.io/blog/naughty-nice-next-2026/</link>
+      <description>Naughty, Nice, and Next: 2026 recap and 2027 predictions</description>
+      <guid isPermaLink="false">https://www.pinecone.io/blog/naughty-nice-next-2026/</guid>
+      <category>Company</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
