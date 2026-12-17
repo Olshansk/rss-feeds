@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:02:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:02:12 +0000</lastBuildDate>
     <item>
       <title>The path to an AI-native SDLC: where and how to start</title>
       <link>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</link>
@@ -23,6 +23,30 @@
       <description>Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.</description>
       <guid isPermaLink="false">https://claude.com/blog/talk-instead-of-type</guid>
       <category>Product updates</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</title>
+      <link>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</link>
+      <description>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</description>
+      <guid isPermaLink="false">https://claude.com/blog/offer-zero-data-retention-with-enterprise-frontier-safeguards</guid>
+      <category>Product updates</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to evaluate new models: four best practices from six teams</title>
+      <link>https://claude.com/resources/articles/how-teams-evaluate-new-models</link>
+      <description>Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.</description>
+      <guid isPermaLink="false">https://claude.com/blog/how-teams-evaluate-new-models</guid>
+      <category>Best practices</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How T-Mobile uses Claude to reimagine the customer experience</title>
+      <link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
+      <description>From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.</description>
+      <guid isPermaLink="false">https://claude.com/blog/how-t-mobile-uses-claude</guid>
+      <category>Enterprise announcements</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
