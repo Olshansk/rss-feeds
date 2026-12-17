@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:02:33 +0000</lastBuildDate>
     <item>
       <title>Sign in to plugins with your Claude account</title>
       <link>https://claude.com/changelog/sign-in-with-claude-is-now-available</link>
@@ -397,6 +397,16 @@
       <guid isPermaLink="false">changelog-microsoft-365-write-tools-turning-on</guid>
       <category>Generally available</category>
       <category>Claude</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>MCP Tasks is now available in beta on Claude Managed Agents</title>
+      <link>https://claude.com/changelog/mcp-tasks-on-claude-managed-agents</link>
+      <description>In beta, an MCP server can now run a long call as an MCP Task for up to 24 hours while your agent keeps working.</description>
+      <guid isPermaLink="false">changelog-mcp-tasks-on-claude-managed-agents</guid>
+      <category>Beta</category>
+      <category>Claude Managed Agents</category>
+      <category>Claude Platform</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
