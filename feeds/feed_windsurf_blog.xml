@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:05:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:04:41 +0000</lastBuildDate>
+    <item>
+      <title>Neon vs Opus: we measured what benchmarks can’t tell you</title>
+      <link>https://devin.ai/blog/neon-vs-opus</link>
+      <description>Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.</description>
+      <guid isPermaLink="false">https://devin.ai/blog/neon-vs-opus</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Outcomes and Budgets</title>
       <link>https://devin.ai/blog/outcomes-and-budgets</link>

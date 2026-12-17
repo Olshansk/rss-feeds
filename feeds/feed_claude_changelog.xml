@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:02:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:02:47 +0000</lastBuildDate>
+    <item>
+      <title>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</title>
+      <link>https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta</link>
+      <description>Companies building products on Claude can now offer their eligible customers zero data retention with Enterprise Frontier Safeguards, now in beta.</description>
+      <guid isPermaLink="false">changelog-enterprise-frontier-safeguards-for-platforms-beta</guid>
+      <category>Beta</category>
+      <category>Claude Platform</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Dictate with quick write</title>
       <link>https://claude.com/changelog/dictate-with-quick-write</link>
@@ -36,6 +45,15 @@
       <category>Generally available</category>
       <category>Claude Platform</category>
       <category>Claude Managed Agents</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Connect multiple Google accounts</title>
+      <link>https://claude.com/changelog/connect-multiple-google-accounts</link>
+      <description>You can now connect more than one Gmail, Google Calendar, or Google Drive account, so you can search all your inboxes or find a time that works across your calendars in a single chat.</description>
+      <guid isPermaLink="false">changelog-multiple-accounts-per-connector</guid>
+      <category>Beta</category>
+      <category>Claude</category>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

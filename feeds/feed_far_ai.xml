@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 10 Nov 2026 23:03:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:03:23 +0000</lastBuildDate>
     <item>
       <title>Exposing the Systematic Vulnerability of Open-Weight Models to Prefill Attacks</title>
       <link>https://www.far.ai/research/prefill-level-jailbreak-a-black-box-risk-analysis-of-large-language-models</link>
@@ -50,6 +50,13 @@
       <description>GPT-4o was as effective at increasing conspiracy beliefs ("bunking") as decreasing them ("debunking"), and OpenAI's guardrails did little to prevent this.</description>
       <guid isPermaLink="false">https://www.far.ai/research/large-language-models-can-effectively-convince-people-to-believe-conspiracies</guid>
       <pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Preference Learning with Lie Detectors can Induce Honesty or Evasion</title>
+      <link>https://www.far.ai/research/preference-learning-with-lie-detectors-can-induce-honesty-or-evasion</link>
+      <description>Can training against lie detectors make AI more honest—or will they just become better at deceiving us? We find that under the right conditions—a high detector true positive rate, off-policy post-training methods, and high KL regularization—lie detectors reduce deception.</description>
+      <guid isPermaLink="false">https://www.far.ai/research/preference-learning-with-lie-detectors-can-induce-honesty-or-evasion</guid>
+      <pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Auditing Games for Sandbagging</title>
@@ -155,13 +162,6 @@
       <description>[Blog] Prior work found that training language models to write insecure code causes broad misalignment across unrelated tasks. We hypothesize that constrained optimization methods like LoRA force models to become generally misaligned in order to produce insecure code, rather than misalignment being a side effect. Testing across LoRA ranks 2-512, we found peak misalignment at intermediate ranks (~50), suggesting parameter constraints drive personality modification rather than skill acquisition and may pose unique safety risks.</description>
       <guid isPermaLink="false">https://www.far.ai/research/why-does-training-on-insecure-code-make-models-broadly-misaligned</guid>
       <pubDate>Mon, 16 Jun 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Preference Learning with Lie Detectors can Induce Honesty or Evasion</title>
-      <link>https://www.far.ai/research/preference-learning-with-lie-detectors-can-induce-honesty-or-evasion</link>
-      <description>Can training against lie detectors make AI more honest—or will they just become better at deceiving us? We find that under the right conditions—a high detector true positive rate, off-policy post-training methods, and high KL regularization—lie detectors reduce deception.</description>
-      <guid isPermaLink="false">https://www.far.ai/research/preference-learning-with-lie-detectors-can-induce-honesty-or-evasion</guid>
-      <pubDate>Wed, 04 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Accidental Misalignment: Fine-Tuning Language Models Induces Unexpected Vulnerability</title>
