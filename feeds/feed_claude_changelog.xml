@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:02:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:02:32 +0000</lastBuildDate>
+    <item>
+      <title>Smart Reports MCP is now available in beta</title>
+      <link>https://claude.com/changelog/smart-reports-mcp</link>
+      <description>Smart Reports MCP lets Claude Enterprise admins ask Claude in a chat how their organization uses Claude.</description>
+      <guid isPermaLink="false">changelog-labels-sessions-for-admins</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</title>
       <link>https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta</link>
