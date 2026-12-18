@@ -8,7 +8,24 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:02:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:02:15 +0000</lastBuildDate>
+    <item>
+      <title>Auto mode changes on February 16, 2027</title>
+      <link>https://claude.com/changelog/auto-mode-changes-february-16</link>
+      <description>Update your Claude products and check any gateway you use before February 16, 2027, to keep using auto mode.</description>
+      <guid isPermaLink="false">changelog-claude-code-auto-mode-changes-january-15</guid>
+      <category>Deprecated</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>You can now enter PINs and API keys in a secure form</title>
+      <link>https://claude.com/changelog/secure-form-pins-and-api-keys</link>
+      <description>During a browser task, you can now enter PINs and API keys in a secure form instead of the chat.</description>
+      <guid isPermaLink="false">changelog-secure-form-pins-and-api-keys</guid>
+      <category>Claude</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Have Claude find verification codes on Team plans</title>
       <link>https://claude.com/changelog/claude-finds-verification-codes</link>
@@ -85,6 +102,24 @@
       <link>https://claude.com/changelog/dictate-with-quick-write</link>
       <description>Quick write, now rolling out in beta, lets you dictate with Claude in other apps on macOS, Windows, and Linux (X11), and what you say is typed where your cursor is.</description>
       <guid isPermaLink="false">changelog-dictate-with-claude-in-other-mac-apps</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude can now translate conversations out loud</title>
+      <link>https://claude.com/changelog/claude-translates-face-to-face-conversations</link>
+      <description>With live translation, now in beta, you and someone who speaks another language can share one phone, and Claude translates out loud for both of you.</description>
+      <guid isPermaLink="false">changelog-claude-translates-face-to-face-conversations</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Usage and estimated spend views are now available in Claude for Government</title>
+      <link>https://claude.com/changelog/government-usage-and-spend-views</link>
+      <description>Organization Owners in Claude for Government can now see usage and estimated spend, and pull the same figures through the Analytics API, both in beta.</description>
+      <guid isPermaLink="false">changelog-government-usage-and-spend-views</guid>
       <category>Beta</category>
       <category>Claude</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
@@ -175,6 +210,14 @@
       <link>https://claude.com/changelog/desktop-3p-mcp-file-transfers</link>
       <description>In Claude Desktop on third-party (3P), you can now send files to the HTTP servers among your managed Model Context Protocol (MCP) servers and save the files they return.</description>
       <guid isPermaLink="false">changelog-desktop-3p-mcp-file-transfers</guid>
+      <category>Claude</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Web search turns on by default</title>
+      <link>https://claude.com/changelog/web-search-on-by-default</link>
+      <description>On January 15, 2027, web search turns on for existing Enterprise organizations that haven't saved a setting for it.</description>
+      <guid isPermaLink="false">changelog-web-search-on-by-default</guid>
       <category>Claude</category>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
