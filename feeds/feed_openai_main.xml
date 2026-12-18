@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:40:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:02:48 +0000</lastBuildDate>
     <item>
       <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
       <link>https://openai.com/index/human-oversight-of-ai-research</link>
@@ -39,6 +39,13 @@
       <description>&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/market-beyond-your-means</guid>
       <category>Product</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>From better models to faster inference with Etched</title>
+      <link>https://openai.com/index/faster-inference-with-etched</link>
+      <description>&lt;p&gt;OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>

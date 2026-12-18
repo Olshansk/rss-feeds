@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:03:31 +0000</lastBuildDate>
+    <item>
+      <title>Incident Investigation: U.S. Department of Labor Website Compromised, Two Private Companies Hacked by AI Agents</title>
+      <link>https://transluce.org/investigations/department-of-labor-compromise</link>
+      <description>Incident Investigation: U.S. Department of Labor Website Compromised, Two Private Companies Hacked by AI Agents</description>
+      <guid isPermaLink="false">https://transluce.org/investigations/department-of-labor-compromise</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Locked Out: Barriers to Rigorous Independent Testing of AI Companions</title>
       <link>https://transluce.org/barriers</link>
