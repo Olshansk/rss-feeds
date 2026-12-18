@@ -8,7 +8,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:02:24 +0000</lastBuildDate>
+    <item>
+      <title>The self-hosted Agent Proxy for Claude Code is now available in beta</title>
+      <link>https://claude.com/changelog/proxy-for-self-hosted-claude-code</link>
+      <description>The self-hosted Agent Proxy for Claude Code is now in beta, and it lets sessions on your self-hosted runners use your internal APIs and tools without being given your services' credentials.</description>
+      <guid isPermaLink="false">changelog-proxy-for-self-hosted-claude-code</guid>
+      <category>Beta</category>
+      <category>Claude Code</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Saved logins for Claude's browser tasks</title>
+      <link>https://claude.com/changelog/saved-logins-for-browser-tasks</link>
+      <description>You can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you.</description>
+      <guid isPermaLink="false">changelog-in-claude-s-cloud-browser</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Auto mode changes on February 16, 2027</title>
       <link>https://claude.com/changelog/auto-mode-changes-february-16</link>
