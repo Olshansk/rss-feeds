@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:02:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:04:14 +0000</lastBuildDate>
     <item>
       <title>Global post-election report</title>
       <link>https://openai.com/index/global-post-election-report</link>
@@ -10131,7 +10131,7 @@ Stack Overflow and OpenAI today announced a new API partnership that will empowe
       <link>https://openai.com/index/bug-bounty-program</link>
       <description>&lt;p&gt;This initiative is essential to our commitment to develop safe and advanced AI. As we create technology and services that are secure, reliable, and trustworthy, we need your help.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/bug-bounty-program</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Tue, 11 Apr 2023 07:00:00 +0000</pubDate>
     </item>
     <item>
