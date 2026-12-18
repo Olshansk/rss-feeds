@@ -8,7 +8,24 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:06:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:02:50 +0000</lastBuildDate>
+    <item>
+      <title>Have Claude find verification codes on Team plans</title>
+      <link>https://claude.com/changelog/claude-finds-verification-codes</link>
+      <description>On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK.</description>
+      <guid isPermaLink="false">changelog-claude-finds-verification-codes</guid>
+      <category>Claude</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Project tags is now generally available</title>
+      <link>https://claude.com/changelog/project-tags-is-now-generally-available</link>
+      <description>Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.</description>
+      <guid isPermaLink="false">changelog-project-tags-is-now-generally-available</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Sheets is now generally available</title>
       <link>https://claude.com/changelog/claude-sheets-is-generally-available</link>
@@ -68,6 +85,15 @@
       <link>https://claude.com/changelog/dictate-with-quick-write</link>
       <description>Quick write, now rolling out in beta, lets you dictate with Claude in other apps on macOS, Windows, and Linux (X11), and what you say is typed where your cursor is.</description>
       <guid isPermaLink="false">changelog-dictate-with-claude-in-other-mac-apps</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>More voice and dictation languages</title>
+      <link>https://claude.com/changelog/more-voice-and-dictation-languages</link>
+      <description>Voice mode and dictation now work in more languages, in beta on all plans.</description>
+      <guid isPermaLink="false">changelog-more-voice-and-dictation-languages</guid>
       <category>Beta</category>
       <category>Claude</category>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
@@ -272,6 +298,14 @@
       <link>https://claude.com/changelog/claude-docs-links-open-without-an-account</link>
       <description>Most new Claude Docs you share by link can now open for people who don't have a Claude account.</description>
       <guid isPermaLink="false">changelog-claude-docs-links-open-without-an-account</guid>
+      <category>Claude</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your library is now available</title>
+      <link>https://claude.com/changelog/your-library</link>
+      <description>Your library now keeps chats and artifacts together on Free, Pro, Max, and Ultra plans, on the web and Claude Desktop.</description>
+      <guid isPermaLink="false">changelog-your-library</guid>
       <category>Claude</category>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>

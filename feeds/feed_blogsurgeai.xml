@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:02:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:02:47 +0000</lastBuildDate>
+    <item>
+      <title>Gemini Helium: Close to Gemini 4 Neon at Hydrogen’s Price</title>
+      <link>https://www.surgehq.ai/blog/gemini-helium</link>
+      <description>Google’s Gemini Helium on 13 Surge benchmarks: #3 on our Tuesday@Work Index, #1 on DAYJOB: Healthcare and GDP.xlsx, behind on HANDBOOK.md.</description>
+      <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-helium</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Reward Hacking Starts in the Environment</title>
       <link>https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</link>
@@ -484,13 +491,6 @@
       <description>Data-centric AI requires radically rethinking the data that goes into your models. Surge AI provides data labelers with the skills you need to get context-sensitive labels.</description>
       <guid isPermaLink="false">https://www.surgehq.ai/blog/why-context-aware-datasets-are-crucial-for-data-centric-ai</guid>
       <pubDate>Fri, 19 Nov 2021 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gemini Helium: Close to Gemini 4 Neon at Hydrogen’s Price</title>
-      <link>https://www.surgehq.ai/blog/gemini-helium</link>
-      <description>Google’s Gemini Helium on 13 Surge benchmarks: #3 on our Tuesday@Work Index, #1 on DAYJOB: Healthcare and GDP.xlsx, behind on HANDBOOK.md.</description>
-      <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-helium</guid>
-      <pubDate>Fri, 18 Dec 2020 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Better Judgment, Not Just Better Tool Use: What Nemotron Learned From RL</title>
