@@ -8,12 +8,20 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:02:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:03:20 +0000</lastBuildDate>
     <item>
       <title>Self evolving AI in practice: Six emerging enterprise patterns</title>
       <link>https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</link>
       <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2_.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.</description>
       <guid isPermaLink="false">https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</guid>
+      <category>AI</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Go agentic across robotics domains with Gemini Helium and Google Antigravity</title>
+      <link>https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</guid>
       <category>AI</category>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -72,14 +80,6 @@
       <guid isPermaLink="false">https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/</guid>
       <category>AI</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)</title>
-      <link>https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image.2e16d0ba.fill-800x400.jpg" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/</guid>
-      <category>AI</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Bringing Health AI to the Edge with MedGemma 2</title>

@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:04:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:03:23 +0000</lastBuildDate>
+    <item>
+      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <description>&lt;p&gt;GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live-1-2</guid>
+      <category>Release</category>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Global post-election report</title>
       <link>https://openai.com/index/global-post-election-report</link>
@@ -8133,7 +8141,7 @@
       <link>https://openai.com/index/sharing-the-latest-model-spec</link>
       <description>Sharing the latest Model Spec</description>
       <guid isPermaLink="false">https://openai.com/index/sharing-the-latest-model-spec</guid>
-      <category>Safety</category>
+      <category>Safety and Alignment</category>
       <pubDate>Wed, 12 Feb 2025 13:00:00 +0000</pubDate>
     </item>
     <item>
@@ -9913,7 +9921,7 @@ Stack Overflow and OpenAI today announced a new API partnership that will empowe
     <item>
       <title>ChatGPT can now see, hear, and speak</title>
       <link>https://openai.com/index/chatgpt-can-now-see-hear-and-speak</link>
-      <description>ChatGPT can now see, hear, and speak</description>
+      <description>&lt;p&gt;We are beginning to roll out new voice and image capabilities in ChatGPT. They offer a new, more intuitive type of interface by allowing you to have a voice conversation or show ChatGPT what you’re talking about.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-can-now-see-hear-and-speak</guid>
       <category>Product</category>
       <pubDate>Mon, 25 Sep 2023 07:00:00 +0000</pubDate>
