@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:02:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:02:35 +0000</lastBuildDate>
+    <item>
+      <title>Morgan Stanley works with Claude to investigate financial differences and help fund administration</title>
+      <link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
+      <description>Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.</description>
+      <guid isPermaLink="false">https://claude.com/blog/morgan-stanley-works-with-claude</guid>
+      <category>Enterprise announcements</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The path to an AI-native SDLC: where and how to start</title>
       <link>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</link>
