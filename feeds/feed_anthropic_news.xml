@@ -13,7 +13,15 @@
       <link>https://www.anthropic.com/news</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:34:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:34:22 +0000</lastBuildDate>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+      <category>News</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing Claude Conjectures</title>
       <link>https://www.anthropic.com/conjectures</link>
