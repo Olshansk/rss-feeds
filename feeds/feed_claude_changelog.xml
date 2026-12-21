@@ -8,7 +8,47 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:02:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:02:20 +0000</lastBuildDate>
+    <item>
+      <title>Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/better-time-estimates</link>
+      <description>Claude Opus 5.6 and Claude Sonnet 5.6 now give more realistic estimates of how long their own work will take.</description>
+      <guid isPermaLink="false">changelog-better-time-estimates</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 requires data retention by default</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
+      <description>If you have zero data retention (ZDR), check whether you're eligible to keep it before switching.</description>
+      <guid isPermaLink="false">changelog-claude-opus-5-6-data-retention</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thinking is always on in Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on</link>
+      <description>Claude Sonnet 5.6 always has thinking on, so update any requests that skip up-front thinking before you switch.</description>
+      <guid isPermaLink="false">changelog-claude-sonnet-5-6-thinking-always-on</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/structured-outputs-v2</link>
+      <description>Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models.</description>
+      <guid isPermaLink="false">changelog-structured-outputs-v2</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/thinking-summaries-no-longer-stream</link>
+      <description>On Claude Opus 5.6 and Claude Sonnet 5.6, each summary of Claude's thinking now arrives all at once.</description>
+      <guid isPermaLink="false">changelog-thinking-summaries-no-longer-stream</guid>
+      <category>Claude Platform</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing Claude 3D Builds, now in beta</title>
       <link>https://claude.com/changelog/design-3d-parts-in-claude</link>

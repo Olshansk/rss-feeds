@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:03:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:03:19 +0000</lastBuildDate>
     <item>
       <title>Introducing OpenAI Voyager</title>
       <link>https://openai.com/index/voyager</link>
@@ -32,6 +32,14 @@
       <guid isPermaLink="false">https://openai.com/index/next-generation-game-development</guid>
       <category>Publication</category>
       <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <description>&lt;p&gt;Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+      <category>Product</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Web-based agent collaboration with dots</title>
@@ -271,6 +279,14 @@
       <guid isPermaLink="false">https://openai.com/index/reconstructing-molecular-structures-with-ai</guid>
       <category>Research</category>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Firmware Vulnerability Research With Codex</title>
+      <link>https://openai.com/business/learn/firmware-vulnerability-research-with-codex</link>
+      <description>&lt;p&gt;Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/business/learn/firmware-vulnerability-research-with-codex</guid>
+      <category>Guides</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>

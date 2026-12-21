@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:03:12 +0000</lastBuildDate>
+    <item>
+      <title>Upgrade to Airflow 3 or Migrate to Dagster? We Timed Both</title>
+      <link>https://dagster.io/blog/what-breaks-in-an-airflow-3-upgrade</link>
+      <description>We timed an Airflow 3 upgrade against a migration to Dagster with an AI agent and a migration skill. The migration to assets took 20 minutes to the upgrade's 14, and the upgrade's worst breaks raised no error at all.</description>
+      <guid isPermaLink="false">https://dagster.io/blog/what-breaks-in-an-airflow-3-upgrade</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>What’s changed for dbt v2 in Dagster</title>
       <link>https://dagster.io/blog/dbt-v2-dagster-update</link>
