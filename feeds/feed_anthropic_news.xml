@@ -13,12 +13,20 @@
       <link>https://www.anthropic.com/news</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:34:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:34:19 +0000</lastBuildDate>
     <item>
       <title>Updating Claude’s constitution</title>
       <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
       <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
       <guid isPermaLink="false">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+      <category>News</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <description>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
       <category>News</category>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
