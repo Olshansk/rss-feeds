@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:02:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:03:10 +0000</lastBuildDate>
+    <item>
+      <title>Using decision models with A2UI</title>
+      <link>https://developers.googleblog.com/using-decision-models-with-a2ui/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/01-banner_1.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/using-decision-models-with-a2ui/</guid>
+      <category>Mobile</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps</title>
       <link>https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</link>
@@ -72,14 +80,6 @@
       <guid isPermaLink="false">https://developers.googleblog.com/publish-more-apps-google-ai-studio/</guid>
       <category>Web</category>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tuning evaluation metrics to your agent's domain</title>
-      <link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_y1_w2_cards_calm_icons_1600x9.2e16d0ba.fill-800x400.png" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</guid>
-      <category>AI</category>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog</title>
