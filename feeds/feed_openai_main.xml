@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:03:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:03:08 +0000</lastBuildDate>
     <item>
       <title>Introducing OpenAI Voyager</title>
       <link>https://openai.com/index/voyager</link>
@@ -32,6 +32,15 @@
       <guid isPermaLink="false">https://openai.com/index/next-generation-game-development</guid>
       <category>Publication</category>
       <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Web-based agent collaboration with dots</title>
+      <link>https://developers.openai.com/blog/webmcp-with-dots</link>
+      <description>Using WebMCP to help a customer’s dot return to your site and finish booking an appointment on the customer’s terms.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/webmcp-with-dots</guid>
+      <category>Developer</category>
+      <category>General</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>

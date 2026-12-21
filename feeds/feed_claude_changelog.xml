@@ -8,7 +8,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:02:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:02:27 +0000</lastBuildDate>
+    <item>
+      <title>Introducing Claude 3D Builds, now in beta</title>
+      <link>https://claude.com/changelog/design-3d-parts-in-claude</link>
+      <description>Describe an object you want to make, and Claude designs a 3D model you can refine, test, and build.</description>
+      <guid isPermaLink="false">changelog-design-3d-parts-in-claude</guid>
+      <category>Beta</category>
+      <category>Claude</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6</link>
+      <description>Claude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available.</description>
+      <guid isPermaLink="false">changelog-claude-opus-5-6-and-sonnet-5-6</guid>
+      <category>Generally available</category>
+      <category>Claude</category>
+      <category>Claude Platform</category>
+      <category>Claude Code</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Admin API now returns Claude Academy enrollments</title>
       <link>https://claude.com/changelog/academy-enrollments-in-the-admin-api</link>
