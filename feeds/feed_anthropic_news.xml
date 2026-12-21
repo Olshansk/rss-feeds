@@ -13,7 +13,15 @@
       <link>https://www.anthropic.com/news</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:34:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:34:18 +0000</lastBuildDate>
+    <item>
+      <title>Updating Claude’s constitution</title>
+      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+      <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+      <category>News</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Expanding our safeguards on AI research</title>
       <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
