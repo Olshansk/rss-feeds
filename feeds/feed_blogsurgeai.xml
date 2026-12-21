@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:07:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:04:00 +0000</lastBuildDate>
+    <item>
+      <title>We Gave Five AI Agents a $200k Post-Training Budget. One Had to Improve Itself.</title>
+      <link>https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</link>
+      <description>We spent $106,472 testing whether five AI agents could post-train a smaller language model. We even asked one to improve itself. Here’s what happened.</description>
+      <guid isPermaLink="false">https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Amazon’s Ergo Beat Opus 5.5 on DeepSWE. On Our Coding Benchmark, It Finished 26th of 27.</title>
       <link>https://www.surgehq.ai/blog/amazon-ergo-coding-benchmarks</link>
