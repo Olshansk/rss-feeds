@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:02:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:02:18 +0000</lastBuildDate>
     <item>
       <title>Projects can now message each other</title>
       <link>https://claude.com/changelog/projects-can-message-each-other</link>
@@ -363,6 +363,14 @@
       <description>In Claude Desktop on third-party (3P), you can now send files to the HTTP servers among your managed Model Context Protocol (MCP) servers and save the files they return.</description>
       <guid isPermaLink="false">changelog-desktop-3p-mcp-file-transfers</guid>
       <category>Claude</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Console API keys can now only view and test telemetry destinations</title>
+      <link>https://claude.com/changelog/api-keys-view-telemetry-destinations</link>
+      <description>To add, change, or delete a telemetry destination, you now use the Console, an admin sign-in to the ant CLI, or a service account's admin token instead of a Console API key.</description>
+      <guid isPermaLink="false">changelog-api-keys-view-telemetry-destinations</guid>
+      <category>Claude Platform</category>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
