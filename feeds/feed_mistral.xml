@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:03:11 +0000</lastBuildDate>
+    <item>
+      <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
+      <link>https://mistral.ai/news/mistral-discovery</link>
+      <description>Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.</description>
+      <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery/</guid>
+      <category>News</category>
+      <pubDate>Tue, 22 Dec 2026 12:00:42 +0000</pubDate>
+    </item>
     <item>
       <title>Mistral 5. Nano and Flash</title>
       <link>https://mistral.ai/news/mistral-5</link>
