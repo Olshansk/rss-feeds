@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:03:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:07:27 +0000</lastBuildDate>
+    <item>
+      <title>Updates for developers building with voice</title>
+      <link>https://developers.openai.com/blog/updates-audio-models</link>
+      <description>New audio model snapshots and broader access to Custom Voices for production voice apps.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/updates-audio-models</guid>
+      <category>Audio</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Web-based agent collaboration with dots</title>
       <link>https://developers.openai.com/blog/webmcp-with-dots</link>
@@ -343,14 +351,6 @@
       <guid isPermaLink="false">https://developers.openai.com/blog/openai-for-developers-2025</guid>
       <category>General</category>
       <pubDate>Tue, 30 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Updates for developers building with voice</title>
-      <link>https://developers.openai.com/blog/updates-audio-models</link>
-      <description>New audio model snapshots and broader access to Custom Voices for production voice apps.</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/updates-audio-models</guid>
-      <category>Audio</category>
-      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

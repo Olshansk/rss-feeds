@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:03:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:07:28 +0000</lastBuildDate>
+    <item>
+      <title>Updates for developers building with voice</title>
+      <link>https://developers.openai.com/blog/updates-audio-models</link>
+      <description>New audio model snapshots and broader access to Custom Voices for production voice apps.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/updates-audio-models</guid>
+      <category>Developer</category>
+      <category>Audio</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Introducing OpenAI Voyager</title>
       <link>https://openai.com/index/voyager</link>
@@ -5719,15 +5728,6 @@
       <description>&lt;p&gt;OpenAI is strengthening ChatGPT Atlas against prompt injection attacks using automated red teaming trained with reinforcement learning. This proactive discover-and-patch loop helps identify novel exploits early and harden the browser agent’s defenses as AI becomes more agentic.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/hardening-atlas-against-prompt-injection</guid>
       <category>Security</category>
-      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Updates for developers building with voice</title>
-      <link>https://developers.openai.com/blog/updates-audio-models</link>
-      <description>New audio model snapshots and broader access to Custom Voices for production voice apps.</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/updates-audio-models</guid>
-      <category>Developer</category>
-      <category>Audio</category>
       <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
