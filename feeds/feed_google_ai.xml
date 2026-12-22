@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:03:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:03:39 +0000</lastBuildDate>
+    <item>
+      <title>Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU</title>
+      <link>https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/</link>
+      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image_ZRBMWft.2e16d0ba.fill-800x400.jpg" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip—outperforming colocated setups by +15% to +62% throughput.</description>
+      <guid isPermaLink="false">https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/</guid>
+      <category>AI</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Using decision models with A2UI</title>
       <link>https://developers.googleblog.com/using-decision-models-with-a2ui/</link>
@@ -80,14 +88,6 @@
       <guid isPermaLink="false">https://developers.googleblog.com/publish-more-apps-google-ai-studio/</guid>
       <category>Web</category>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog</title>
-      <link>https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</link>
-      <description>&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/discovery_islands_header_comic.2e16d0ba.fill-800x400.jpg" alt="Featured image" /&gt;&lt;br/&gt;&lt;br/&gt;Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.</description>
-      <guid isPermaLink="false">https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</guid>
-      <category>AI</category>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

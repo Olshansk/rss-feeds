@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:02:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:02:59 +0000</lastBuildDate>
     <item>
       <title>Projects can now message each other</title>
       <link>https://claude.com/changelog/projects-can-message-each-other</link>
@@ -95,6 +95,15 @@
       <guid isPermaLink="false">changelog-academy-enrollments-in-the-admin-api</guid>
       <category>Generally available</category>
       <category>Claude</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The experimental advisor in Claude Code turns off in January</title>
+      <link>https://claude.com/changelog/claude-code-advisor-turns-off-by-default</link>
+      <description>Starting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic's own API and apps, and for now you can turn it back on with an environment variable.</description>
+      <guid isPermaLink="false">changelog-claude-code-advisor-turns-off-by-default</guid>
+      <category>Deprecated</category>
+      <category>Claude Code</category>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
