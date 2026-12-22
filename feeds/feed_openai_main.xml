@@ -8,7 +8,23 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:03:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:03:11 +0000</lastBuildDate>
+    <item>
+      <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <description>&lt;p&gt;Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/chatgpt-financial-services-updates</guid>
+      <category>Product</category>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>An update on OpenAI’s approach to safety cases</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <description>&lt;p&gt;OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/openai-safety-cases-update</guid>
+      <category>Safety and Alignment</category>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Opening an OpenAI Office in Canada</title>
       <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
