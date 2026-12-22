@@ -8,12 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:07:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:02:59 +0000</lastBuildDate>
     <item>
       <title>Upgrade to Airflow 3 or Migrate to Dagster? We Timed Both</title>
       <link>https://dagster.io/blog/what-breaks-in-an-airflow-3-upgrade</link>
       <description>We timed an Airflow 3 upgrade against a migration to Dagster with an AI agent and a migration skill. The migration to assets took 20 minutes to the upgrade's 14, and the upgrade's worst breaks raised no error at all.</description>
       <guid isPermaLink="false">https://dagster.io/blog/what-breaks-in-an-airflow-3-upgrade</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How I caught a $60 mistake testing Airflow and Dagster locally</title>
+      <link>https://dagster.io/blog/testing-airflow-vs-dagster-locally</link>
+      <description>Run the same three orders through Airflow 3 and Dagster locally. See why a Python test passed, how a refund slipped into the total, and which check caught it.</description>
+      <guid isPermaLink="false">https://dagster.io/blog/testing-airflow-vs-dagster-locally</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
