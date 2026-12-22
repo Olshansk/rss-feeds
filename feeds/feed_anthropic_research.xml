@@ -13,12 +13,20 @@
       <link>https://www.anthropic.com/research</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:34:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:43:17 +0000</lastBuildDate>
     <item>
       <title>Sharing our current approach to aligning Claude</title>
       <link>https://www.anthropic.com/research/aligning-claude</link>
       <description>We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.</description>
       <guid isPermaLink="false">https://www.anthropic.com/research/aligning-claude</guid>
+      <category>Research</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How AI is changing AI research</title>
+      <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
+      <description>We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/ai-changing-ai-research</guid>
       <category>Research</category>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
