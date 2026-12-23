@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:02:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:06:56 +0000</lastBuildDate>
     <item>
       <title>Upgrade to Airflow 3 or Migrate to Dagster? We Timed Both</title>
       <link>https://dagster.io/blog/what-breaks-in-an-airflow-3-upgrade</link>
@@ -21,6 +21,13 @@
       <link>https://dagster.io/blog/testing-airflow-vs-dagster-locally</link>
       <description>Run the same three orders through Airflow 3 and Dagster locally. See why a Python test passed, how a refund slipped into the total, and which check caught it.</description>
       <guid isPermaLink="false">https://dagster.io/blog/testing-airflow-vs-dagster-locally</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Trouble With Teaching Computers Things</title>
+      <link>https://dagster.io/blog/context-engineering-for-ai-agents</link>
+      <description>I changed my company's free trial from 30 days to 14. Claude kept offering 30. Here's what the experiment taught me about RAG, context engineering, and Dagster.</description>
+      <guid isPermaLink="false">https://dagster.io/blog/context-engineering-for-ai-agents</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
