@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:40:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:03:14 +0000</lastBuildDate>
+    <item>
+      <title>Animating worlds</title>
+      <link>https://openai.com/index/animating-worlds</link>
+      <description>&lt;p&gt;A deeper preview of how artists can use AI to create and refine fully editable animations.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/animating-worlds</guid>
+      <category>Research</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
       <link>https://openai.com/index/human-oversight-of-ai-research</link>
