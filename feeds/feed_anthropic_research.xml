@@ -13,7 +13,15 @@
       <link>https://www.anthropic.com/research</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:34:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:34:06 +0000</lastBuildDate>
+    <item>
+      <title>Tools for building a golden library for all of mathematics</title>
+      <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+      <description>Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/research/tools-for-a-golden-library</guid>
+      <category>Research</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Will Claude discover dark matter? No, but it can help (a lot)</title>
       <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
