@@ -8,7 +8,56 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:02:59 +0000</lastBuildDate>
+    <item>
+      <title>Telling FIBS: Probes Effectively Detect Sabotage and Catch Unverbalized Deception</title>
+      <link>https://www.far.ai/research/telling-fibs-probes-effectively-detect-sabotage-and-catch-unverbalized-deception</link>
+      <description>Probes trained on FIBS, the largest deception dataset to date, outperform black-box monitors at catching sabotage in agentic coding tasks, and can detect deception that a model never states in its output.</description>
+      <guid isPermaLink="false">https://www.far.ai/research/telling-fibs-probes-effectively-detect-sabotage-and-catch-unverbalized-deception</guid>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Persuasion as a Threat to Human Control</title>
+      <link>https://www.far.ai/research/ai-persuasion-as-a-threat-to-human-control</link>
+      <description>A framework and five scenarios for how AI persuasion could undermine human control, with a blueprint for assessing the risk.</description>
+      <guid isPermaLink="false">https://www.far.ai/research/ai-persuasion-as-a-threat-to-human-control</guid>
+      <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Security Leaderboard: Methodology, Results and Minimal Standard</title>
+      <link>https://www.far.ai/research/ai-security-leaderboard-methodology-results-and-minimal-standard</link>
+      <description>An independent leaderboard that tests frontier models’ safeguards against the FAR.AI Minimal Standard for Safeguards, covering CBRNE misuse and offensive cyber.</description>
+      <guid isPermaLink="false">https://www.far.ai/research/ai-security-leaderboard-methodology-results-and-minimal-standard</guid>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The 2026 Singapore Consensus on Global AI Safety Research Priorities</title>
+      <link>https://www.far.ai/research/the-2026-singapore-consensus-on-global-ai-safety-research-priorities</link>
+      <description>The second International Scientific Exchange on AI Safety brought together over 100 contributors from 13 countries to agree on the top technical AI safety research priorities for 2026.</description>
+      <guid isPermaLink="false">https://www.far.ai/research/the-2026-singapore-consensus-on-global-ai-safety-research-priorities</guid>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Position: Preparing for AI Systems That Deceive Developers</title>
+      <link>https://www.far.ai/research/position-preparing-for-ai-systems-that-deceive-developers</link>
+      <description>AI deception aimed at developers should be treated as a distinct risk category, because it undermines developers’ ability to find and fix every other risk.</description>
+      <guid isPermaLink="false">https://www.far.ai/research/position-preparing-for-ai-systems-that-deceive-developers</guid>
+      <pubDate>Sun, 05 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scaling Trends for Lie Detector Oversight in Preference Learning</title>
+      <link>https://www.far.ai/research/scaling-trends-for-lie-detector-oversight-in-preference-learning</link>
+      <description>Scaling lie-detector oversight from 1B to 405B parameters cuts undetected deception from 34% to 14%, though distribution shift can drive false positives too high.</description>
+      <guid isPermaLink="false">https://www.far.ai/research/scaling-trends-for-lie-detector-oversight-in-preference-learning</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Evaluating using Mock Tool Calls to Quarantine Untrusted Prompt Inputs</title>
+      <link>https://www.far.ai/research/evaluating-using-mock-tool-calls-to-quarantine-untrusted-prompt-inputs</link>
+      <description>Wrapping untrusted content in a mock tool call generally does not make LLM-as-a-Judge tasks more robust to attacks, and can make them worse.</description>
+      <guid isPermaLink="false">https://www.far.ai/research/evaluating-using-mock-tool-calls-to-quarantine-untrusted-prompt-inputs</guid>
+      <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Exposing the Systematic Vulnerability of Open-Weight Models to Prefill Attacks</title>
       <link>https://www.far.ai/research/prefill-level-jailbreak-a-black-box-risk-analysis-of-large-language-models</link>
