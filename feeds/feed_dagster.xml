@@ -8,12 +8,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:02:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:03:01 +0000</lastBuildDate>
     <item>
       <title>How to Use Dagster with Microsoft Azure</title>
       <link>https://dagster.io/blog/how-to-use-dagster-with-microsoft-azure</link>
       <description>Connect Azure Data Factory to Dagster. Follow a CSV into Blob Storage, catch missing data with a blocking asset check, and run the example on your laptop.</description>
       <guid isPermaLink="false">https://dagster.io/blog/how-to-use-dagster-with-microsoft-azure</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>I Already Have Azure Data Factory. What’s Dagster For?</title>
+      <link>https://dagster.io/blog/azure-data-factory-and-dagster</link>
+      <description>I simulated a successful Azure Data Factory copy on my laptop. Dagster caught a missing payment provider in a report that still added up to $200.</description>
+      <guid isPermaLink="false">https://dagster.io/blog/azure-data-factory-and-dagster</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
