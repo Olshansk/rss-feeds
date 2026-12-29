@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:07:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:03:06 +0000</lastBuildDate>
+    <item>
+      <title>How to make your 3D worlds sound better</title>
+      <link>https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better</link>
+      <description>Create immersive soundscapes with ChatGPT and Codex.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better</guid>
+      <category>Audio, Codex</category>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Updates for developers building with voice</title>
       <link>https://developers.openai.com/blog/updates-audio-models</link>
