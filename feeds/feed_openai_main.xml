@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:03:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:07:24 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI for Developers in 2025</title>
+      <link>https://developers.openai.com/blog/openai-for-developers-2025</link>
+      <description>A year-end roundup of the biggest model, API, and platform shifts for building production-grade agents.</description>
+      <guid isPermaLink="false">https://developers.openai.com/blog/openai-for-developers-2025</guid>
+      <category>Developer</category>
+      <category>General</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>How to make your 3D worlds sound better</title>
       <link>https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better</link>
@@ -5762,15 +5771,6 @@
       <description>&lt;p&gt;Applications are now open for OpenAI Grove Cohort 2, a 5-week founder program designed for individuals at any stage, from pre-idea to product. Participants receive $50K in API credits, early access to AI tools, and hands-on mentorship from the OpenAI team.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/openai-grove</guid>
       <pubDate>Fri, 02 Jan 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI for Developers in 2025</title>
-      <link>https://developers.openai.com/blog/openai-for-developers-2025</link>
-      <description>A year-end roundup of the biggest model, API, and platform shifts for building production-grade agents.</description>
-      <guid isPermaLink="false">https://developers.openai.com/blog/openai-for-developers-2025</guid>
-      <category>Developer</category>
-      <category>General</category>
-      <pubDate>Tue, 30 Dec 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>One in a million: celebrating the customers shaping AI’s future</title>
