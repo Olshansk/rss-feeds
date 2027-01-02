@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Dagster Blog</title>
@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:03:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 20:02:49 +0000</lastBuildDate>
+    <item>
+      <title>Security update: Dagster+ and Dagster PyPI packages, January 2, 2027</title>
+      <link>https://dagster.io/blog/security-update-january-2-2027</link>
+      <description>An attacker published malicious versions of 16 Dagster packages to PyPI on January 2, 2027. See which versions are affected and what to do if you installed one.</description>
+      <guid isPermaLink="false">https://dagster.io/blog/security-update-january-2-2027</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>How to Use Dagster with Microsoft Azure</title>
       <link>https://dagster.io/blog/how-to-use-dagster-with-microsoft-azure</link>
